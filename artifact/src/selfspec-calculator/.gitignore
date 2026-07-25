@@ -1,0 +1,16 @@
+.venv/
+.venv-figures/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+reference/
+inputs/
+out/
+
+.claude
+.codex
+.github
+.opencode

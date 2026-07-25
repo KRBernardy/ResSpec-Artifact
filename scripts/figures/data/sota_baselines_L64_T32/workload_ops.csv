@@ -1,0 +1,4 @@
+model,model_path,prompt_len,generated_tokens,linear_macs,attention_qk_macs,attention_pv_macs,attention_softmax_ops,attention_ops,transformer_block_ops
+qwen3-0.6b,examples/model_qwen3_0p6b.yaml,64,32,12213813248,72941568,72941568,1139712,147022848,12360836096
+llama-3.2-1b,examples/model_llama3_2_1b.yaml,64,32,34359738368,83361792,83361792,1302528,168026112,34527764480
+qwen3-1.7b,examples/model_qwen3_1p7b.yaml,64,32,48855252992,145883136,145883136,1139712,292905984,49148158976

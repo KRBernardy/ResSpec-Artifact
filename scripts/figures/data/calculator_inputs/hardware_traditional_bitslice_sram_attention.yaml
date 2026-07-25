@@ -1,0 +1,44 @@
+# Superseded exploratory conventional ReRAM + SRAM-CIM attention baseline.
+#
+# This 4-bit DAC / 12-bit ADC point is too punitive for a traditional
+# bit-sliced bit-plane baseline. Prefer
+# hardware_traditional_bitslice_1bdac_6badc_sram_attention.yaml for paper
+# comparisons.
+#
+# Literature anchor:
+# - X-Former: In-Memory Acceleration of Transformers, IEEE TVLSI 2023.
+# - Transformer Hetero-CiM, ASP-DAC 2025 / IMW 2024:
+#   MLC ReRAM CiM for linear/FC layers and SRAM CiM for self-attention.
+#
+# This is a calculator-side matched-workload baseline, not an author simulator.
+
+reuse_policy: reread
+library: science_adi9405_v1_neurosim
+
+soc:
+  schedule: serialized
+  # One SRAM/digital-CIM attention lane per max target-model head.
+  attention_cim_units: 32
+  attention_cim_mac_lanes_per_unit: 1
+  softmax_units: 1
+  elementwise_units: 1
+  attention_kv_bits: 16
+  verify_activation_bits: 12
+  attention_cim_storage_bits_per_element: 16
+
+memory:
+  kv_cache:
+    max_context_tokens: 8192
+    hbm:
+      value_bytes_per_elem: 1
+      scale_bytes: 2
+      scales_per_token_per_head: 2
+
+analog:
+  xbar_size: 128
+  # Shared-column readout for conventional bit-sliced full reconstruction.
+  num_columns_per_adc: 128
+  dac_bits: 4
+  adc:
+    draft_bits: 4
+    residual_bits: 12

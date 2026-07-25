@@ -1,0 +1,92 @@
+{
+  "model.pth": {
+    "counts": [
+      181,
+      80,
+      66,
+      47,
+      24,
+      326
+    ],
+    "total_bursts": 724,
+    "mean_accepted": 2.8715469613259668,
+    "meta": {
+      "processed_prompts": 84,
+      "skipped_short_prompts": 16,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_onpolicylite_step50.pth": {
+    "counts": [
+      150,
+      57,
+      52,
+      40,
+      14,
+      362
+    ],
+    "total_bursts": 675,
+    "mean_accepted": 3.180740740740741,
+    "meta": {
+      "processed_prompts": 84,
+      "skipped_short_prompts": 16,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_klmix_awp_qkvout_step50.pth": {
+    "counts": [
+      121,
+      51,
+      61,
+      45,
+      19,
+      359
+    ],
+    "total_bursts": 656,
+    "mean_accepted": 3.3216463414634148,
+    "meta": {
+      "processed_prompts": 84,
+      "skipped_short_prompts": 16,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_klmix_accw_hybrid_step50.pth": {
+    "counts": [
+      129,
+      65,
+      48,
+      35,
+      18,
+      367
+    ],
+    "total_bursts": 662,
+    "mean_accepted": 3.282477341389728,
+    "meta": {
+      "processed_prompts": 84,
+      "skipped_short_prompts": 16,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_klmix_lr5e6_t2_step50.pth": {
+    "counts": [
+      126,
+      57,
+      48,
+      54,
+      19,
+      354
+    ],
+    "total_bursts": 658,
+    "mean_accepted": 3.2841945288753798,
+    "meta": {
+      "processed_prompts": 84,
+      "skipped_short_prompts": 16,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  }
+}

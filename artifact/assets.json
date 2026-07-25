@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "checkpoint_payload_bytes": 38347258898,
+  "checkpoint_payload_gib": 35.714,
+  "layout": "Place external files at destination paths relative to artifact/assets. Prompt and validation files marked bundled are already included.",
+  "public_retraining_inputs": {
+    "model": {
+      "repo_id": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "converted_checkpoint_sha256": "258af4b37cc2e9949b06c2904045b8dfc08431a9669d292b3325c6b3bd5dc362"
+    },
+    "dataset": {
+      "repo_id": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "configuration": "wikitext-103-raw-v1"
+    },
+    "entry_point": "./artifact/run.sh retrain",
+    "scope": "Optional training-provenance experiment; exact paper-result reproduction uses the archived evaluated checkpoints."
+  },
+  "files": [
+    {
+      "destination": "checkpoints/Qwen/Qwen3-0.6B/model.pth",
+      "bytes": 1503326967,
+      "sha256": "d186aefd0d36885794b0651153f0717b28afc90082fd39785b148411e0f6f1a4",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-0.6B/model_wikitext_clean_ft_ceonly_step50.pth",
+      "bytes": 1503370382,
+      "sha256": "5a48ee85061d305c1d112a72962d4dc6846cf3b35cdb5b81fb27c725aa046e6e",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-0.6B/model_wikitext_noise_ft_rel10_write_teacher_klmix_awp_qkvout_step50.pth",
+      "bytes": 1503378280,
+      "sha256": "77033a15e06de24fda0b0c764fe5f33b957581688a35c66eb44e5061fb7866f4",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-0.6B/model_instruction_noise_attnqk8pv4_rolloutmix_qkvout_step300.pth",
+      "bytes": 1503376403,
+      "sha256": "b84ab347560ee0d1901e3c343800ba66163a85fbec1393dc82e4f87df7e58802",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-0.6B/config.json",
+      "bytes": 726,
+      "sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-0.6B/tokenizer.json",
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/model.pth",
+      "bytes": 4063542007,
+      "sha256": "258af4b37cc2e9949b06c2904045b8dfc08431a9669d292b3325c6b3bd5dc362",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_clean_ft_ceonly_step400.pth",
+      "bytes": 4063585681,
+      "sha256": "6970893c458c74b43dccd5149cca0f830db88921472daa58c1db024871f047c0",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+      "bytes": 4063588750,
+      "sha256": "0c820d1eec7714199287d46d3075a87a47d50d321a1994073f55be2a1b100a6d",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400_frozen_noise_seed1234_sm80.pth",
+      "bytes": 4063593676,
+      "sha256": "66b21e35c83ca502a48b0c0706d009c072e6475a38ce527726e5b9f4041c511d",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400_frozen_noise_seed1234_sm80.pth.meta.json",
+      "bytes": 1099,
+      "sha256": "d6abd5c23acd8ca450760e31b08204a722284628313f0f55f953581b34382925",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/model_instruction_dolly_noise_attnqk8pv4_rolloutmix_qkvout_step300.pth",
+      "bytes": 4063593061,
+      "sha256": "d64c8bf8b94b80b56e944bb037cf27c9083b8d6c1dc2738a1f93108595a550cc",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/config.json",
+      "bytes": 726,
+      "sha256": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/Qwen/Qwen3-1.7B/tokenizer.json",
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/meta-llama/Llama-3.2-1B/model_wikitext_clean_ft_ceonly_step400.pth",
+      "bytes": 2997015221,
+      "sha256": "c2f87c46713705c3f4b062c5f940835b841225a785a1387d8282d12dbb86f912",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/meta-llama/Llama-3.2-1B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+      "bytes": 2997016890,
+      "sha256": "5cc1164d97767a2132d3425ecc02ec7baf9f8094e886b88d41f5f2abedcce3e0",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/meta-llama/Llama-3.2-1B/model_wikitext_noise_ft_rel10_adc8_12_selftarget_qkvout_step50.pth",
+      "bytes": 2997018141,
+      "sha256": "405e5cf4cd446200580d3acf6f4ebfe53c057310a5a0434e1f5c04cd8dbdbf00",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/meta-llama/Llama-3.2-1B/model_instruction_noise_attnqk8pv4_rolloutmix_qkvout_step300.pth",
+      "bytes": 2997017903,
+      "sha256": "0103442c02048bca8016bd18ea221050440580e521c23062eb8243c58d1addb4",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/meta-llama/Llama-3.2-1B/config.json",
+      "bytes": 843,
+      "sha256": "bfb5d39c327ee5c3a65e3574596ff30b052a445cfc59a25bdf3b4c0c5a44f4d2",
+      "tier": "core"
+    },
+    {
+      "destination": "checkpoints/meta-llama/Llama-3.2-1B/tokenizer.model",
+      "bytes": 2183982,
+      "sha256": "82e9d31979e92ab929cd544440f129d9ecd797b69e327f80f17e1c50d5551b55",
+      "tier": "core"
+    },
+    {
+      "destination": "prompts/wikitext103_test_prompts_300.txt",
+      "bytes": 198201,
+      "sha256": "7f518ce6592bbe025ecfcd7d347ccfafb87a34557fff4adb587e5a0893b24c4d",
+      "tier": "bundled"
+    },
+    {
+      "destination": "prompts/mt_bench_firstturn_chat_n80.jsonl",
+      "bytes": 38027,
+      "sha256": "ac9a93accf321fa7429422d840f7912b758e2817117da758390af751173b623b",
+      "tier": "bundled"
+    },
+    {
+      "destination": "prompts/mt_bench_firstturn_chat_n80.meta.json",
+      "bytes": 441,
+      "sha256": "a635193d0abd028e525698b3ff4b934969815d7914c36a0f1b8b137ac41b8e9c",
+      "tier": "bundled"
+    },
+    {
+      "destination": "prompts/prompts_longctx_min4096_n100.txt",
+      "bytes": 1879629,
+      "sha256": "ec0407eb7e0b9f562ea37d0dc3a1ea72914afb72d77efc279cb7f76c1da613cd",
+      "tier": "bundled"
+    },
+    {
+      "destination": "prompts/prompts_longctx_min4096_n100.meta.json",
+      "bytes": 29345,
+      "sha256": "4988e571cc2821f55dc335f69808d791d3c91a6104eca5e404ddf4d6f260e5bf",
+      "tier": "bundled"
+    },
+    {
+      "destination": "datasets/Salesforce__wikitext/wikitext-103-raw-v1/validation-00000-of-00001.parquet",
+      "bytes": 657209,
+      "sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+      "tier": "bundled"
+    }
+  ],
+  "optional_retraining_files": [
+    {
+      "destination": "datasets/Salesforce__wikitext/wikitext-103-raw-v1/train-00000-of-00002.parquet",
+      "bytes": 156987808,
+      "sha256": "74da360f23826045b3e6ac6375411fdb15f003030aa74f2596ed08b857cb9212"
+    },
+    {
+      "destination": "datasets/Salesforce__wikitext/wikitext-103-raw-v1/train-00001-of-00002.parquet",
+      "bytes": 157088770,
+      "sha256": "ba090ac30dbf5461e8dcbdd1a1b8e6f3cf9c2c756d64f0c1220450acd514f720"
+    },
+    {
+      "destination": "datasets/instruction_tuning/databricks_dolly_15k/train.parquet",
+      "bytes": 6908979,
+      "sha256": "26175e606692604ebe6d1d8254b2cc9858ad04c4789f095496f1a5d5624c75fa"
+    },
+    {
+      "destination": "datasets/instruction_tuning/databricks_dolly_15k/validation.parquet",
+      "bytes": 360926,
+      "sha256": "17717160f18553098bc5ec7aa729fcda24b6fb0351a79f09468ec14b8a48fe6a"
+    },
+    {
+      "destination": "datasets/instruction_tuning/databricks_dolly_15k/meta.json",
+      "bytes": 694,
+      "sha256": "a4ebb4fd97ee73ae2b28320a9932d098b38f1b059965bae4bcd071dd5a3d1ca9"
+    }
+  ]
+}

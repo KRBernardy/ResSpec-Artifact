@@ -1,0 +1,43 @@
+# X-Former-workload calibration variant of the current bit-sliced ReRAM + SRAM-CIM attention baseline.
+# It keeps the same backend/source library as the paper baseline but uses INT8 activation/KV/attention storage
+# to match X-Former's BERT evaluation precision more closely.
+reuse_policy: reread
+library: song_analog_sramcim_2025_v1
+library_file: historical/selfspec-calculator/examples/library_hyflexpim_song_2025.json
+
+soc:
+  schedule: layer-pipelined
+  attention_cim_units: 128
+  attention_cim_mac_lanes_per_unit: 273
+  softmax_units: 2048
+  elementwise_units: 2048
+  kv_prompt_reuse_per_burst: true
+  draft_kv_memory_overlap: full
+  attention_kv_bits: 8
+  draft_attention_k_bits: 8
+  draft_attention_v_bits: 8
+  attention_cim_storage_bits_per_element: 8
+  draft_activation_bits: 8
+  verify_activation_bits: 8
+
+memory:
+  fabric:
+    read_bandwidth_GBps: 1000.0
+    write_bandwidth_GBps: 1000.0
+  kv_cache:
+    max_context_tokens: 8192
+    hbm:
+      value_bytes_per_elem: 1
+      scale_bytes: 2
+      scales_per_token_per_head: 2
+
+analog:
+  xbar_size: 128
+  num_columns_per_adc: 128
+  dac_bits: 1
+  adc:
+    num_columns_per_adc:
+      draft: 16
+      residual: 32
+    draft_bits: 8
+    residual_bits: 8

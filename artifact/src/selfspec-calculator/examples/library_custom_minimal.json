@@ -1,0 +1,73 @@
+{
+  "puma_like_v1": {
+    "adc": {
+      "4": {
+        "energy_pj_per_conversion": 0.123,
+        "latency_ns_per_conversion": 0.04,
+        "area_mm2_per_unit": 0.0012
+      },
+      "12": {
+        "energy_pj_per_conversion": 0.456,
+        "latency_ns_per_conversion": 0.12,
+        "area_mm2_per_unit": 0.0019
+      }
+    },
+    "dac": {
+      "4": {
+        "energy_pj_per_conversion": 0.004,
+        "latency_ns_per_conversion": 0.01,
+        "area_mm2_per_unit": 1.67e-7
+      }
+    },
+    "array": {
+      "energy_pj_per_activation": 0.0022,
+      "latency_ns_per_activation": 0.015,
+      "area_mm2_per_weight": 1e-9
+    },
+    "digital": {
+      "attention": {
+        "energy_pj_per_mac": 0.0004,
+        "latency_ns_per_mac": 0.0007
+      },
+      "features": {
+        "attention_qk": {
+          "energy_pj_per_mac": 0.0004,
+          "latency_ns_per_mac": 0.0007
+        },
+        "attention_softmax": {
+          "energy_pj_per_mac": 0.00005,
+          "latency_ns_per_mac": 0.00005
+        },
+        "attention_pv": {
+          "energy_pj_per_mac": 0.0004,
+          "latency_ns_per_mac": 0.0007
+        },
+        "ffn_activation": {
+          "energy_pj_per_mac": 0.00002,
+          "latency_ns_per_mac": 0.00002
+        },
+        "ffn_gate_multiply": {
+          "energy_pj_per_mac": 0.00002,
+          "latency_ns_per_mac": 0.00002
+        },
+        "kv_cache_update": {
+          "energy_pj_per_mac": 0.0001,
+          "latency_ns_per_mac": 0.0001
+        }
+      },
+      "softmax": {
+        "energy_pj_per_mac": 0.00005,
+        "latency_ns_per_mac": 0.00005
+      },
+      "elementwise": {
+        "energy_pj_per_mac": 0.00002,
+        "latency_ns_per_mac": 0.00002
+      },
+      "kv_cache": {
+        "energy_pj_per_mac": 0.0001,
+        "latency_ns_per_mac": 0.0001
+      },
+      "digital_overhead_area_mm2_per_layer": 0.01
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "acceptance_rate": 0.9387533875338754,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=338.21us/tok; thr=2956.75 tok/s; tok/J=143.08; area=1654.41mm^2",
+      "input_file": "qwen3_1p7b_L1024_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json",
+      "k": 9,
+      "model": "Qwen3-1.7B",
+      "output_file": "qwen3_1p7b_L1024_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json"
+    },
+    {
+      "acceptance_rate": 0.9711286089238845,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=56.15us/tok; thr=17807.96 tok/s; tok/J=968.80; area=1654.41mm^2",
+      "input_file": "qwen3_1p7b_L128_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json",
+      "k": 6,
+      "model": "Qwen3-1.7B",
+      "output_file": "qwen3_1p7b_L128_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json"
+    },
+    {
+      "acceptance_rate": 0.9733766233766235,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=642.33us/tok; thr=1556.82 tok/s; tok/J=74.88; area=1654.41mm^2",
+      "input_file": "qwen3_1p7b_L2048_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json",
+      "k": 10,
+      "model": "Qwen3-1.7B",
+      "output_file": "qwen3_1p7b_L2048_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json"
+    },
+    {
+      "acceptance_rate": 0.9698162729658794,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=96.25us/tok; thr=10389.12 tok/s; tok/J=538.87; area=1654.41mm^2",
+      "input_file": "qwen3_1p7b_L256_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json",
+      "k": 6,
+      "model": "Qwen3-1.7B",
+      "output_file": "qwen3_1p7b_L256_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json"
+    },
+    {
+      "acceptance_rate": 0.8878600823045267,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=184.53us/tok; thr=5419.21 tok/s; tok/J=264.83; area=1654.41mm^2",
+      "input_file": "qwen3_1p7b_L512_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json",
+      "k": 9,
+      "model": "Qwen3-1.7B",
+      "output_file": "qwen3_1p7b_L512_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json"
+    },
+    {
+      "acceptance_rate": 0.9615384615384616,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=36.27us/tok; thr=27569.98 tok/s; tok/J=1642.48; area=1654.41mm^2",
+      "input_file": "qwen3_1p7b_L64_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json",
+      "k": 3,
+      "model": "Qwen3-1.7B",
+      "output_file": "qwen3_1p7b_L64_k2to3to4to5to6to7to8to9to10_draftadc6_verifyadc10_delta.json"
+    }
+  ]
+}

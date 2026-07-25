@@ -1,0 +1,10 @@
+{
+  "model.pth": {
+    "loss": 12.874737644195557,
+    "ppl": 390326.0625
+  },
+  "model_wikitext_noise_ft_rel10_write_cons_step400.pth": {
+    "loss": 7.766295433044434,
+    "ppl": 2359.71337890625
+  }
+}

@@ -1,0 +1,6 @@
+torch
+sentencepiece
+tiktoken
+blobfile
+safetensors
+huggingface_hub

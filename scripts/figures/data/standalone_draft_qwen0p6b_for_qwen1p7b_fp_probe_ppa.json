@@ -1,0 +1,165 @@
+{
+  "area": {
+    "assumptions": [
+      "Target verifier area removes ResSpec's target-side draft ADC.",
+      "Separate draft engine uses the draft model config and removes its residual/verifier ADC path.",
+      "The estimate keeps the same calibrated hardware library and SRAM-CIM attention model."
+    ],
+    "draft_engine_area_without_residual_adc_mm2": 1137.2582089501725,
+    "draft_engine_increment_vs_target_verify_pct": 48.26056325432158,
+    "draft_model_full_area_mm2": 1433.7227488080819,
+    "standalone_area_vs_full_respec_pct": 138.9031634518325,
+    "standalone_target_plus_draft_area_mm2": 3493.7541390890206,
+    "target_draft_adc_area_mm2": 158.7485410934795,
+    "target_draft_adc_share_of_full_respec_pct": 6.311455721665961,
+    "target_full_respec_area_mm2": 2515.2444712323277,
+    "target_verify_only_area_mm2": 2356.495930138848
+  },
+  "best_by_throughput": {
+    "acceptance_ratio": 0.034482758620689655,
+    "expected_committed_tokens": 1.0344827586206897,
+    "k": 1,
+    "mean_accepted": 0.034482758620689655,
+    "notes": [
+      "Verifier latency/energy are charged to the target model.",
+      "Draft latency/energy are charged to the separate draft model.",
+      "Leakage is area-scaled from the calibrated hardware leakage power."
+    ],
+    "speedup_vs_target_only": 1.0829655766209088,
+    "standalone": {
+      "burst_latency_ns": 71540.76425717805,
+      "dynamic_energy_pj_per_burst": 988336715.0268497,
+      "energy_pj_per_token": 978699810.2522078,
+      "latency_ns_per_token": 69156.07211527211,
+      "leakage_energy_pj_per_burst": 24111364.544399716,
+      "throughput_tokens_per_s": 14460.046231850183,
+      "tokens_per_joule": 1021.7637620081925
+    },
+    "target_only_baseline": {
+      "energy_pj_per_token": 565910505.7790201,
+      "latency_ns_per_token": 74893.6455151528,
+      "throughput_tokens_per_s": 13352.267647295599,
+      "tokens_per_joule": 1767.0638551292166
+    },
+    "tokens_per_joule_ratio_vs_target_only": 0.5782268473447305
+  },
+  "best_by_tokens_per_joule": {
+    "acceptance_ratio": 0.034482758620689655,
+    "expected_committed_tokens": 1.0344827586206897,
+    "k": 1,
+    "mean_accepted": 0.034482758620689655,
+    "notes": [
+      "Verifier latency/energy are charged to the target model.",
+      "Draft latency/energy are charged to the separate draft model.",
+      "Leakage is area-scaled from the calibrated hardware leakage power."
+    ],
+    "speedup_vs_target_only": 1.0829655766209088,
+    "standalone": {
+      "burst_latency_ns": 71540.76425717805,
+      "dynamic_energy_pj_per_burst": 988336715.0268497,
+      "energy_pj_per_token": 978699810.2522078,
+      "latency_ns_per_token": 69156.07211527211,
+      "leakage_energy_pj_per_burst": 24111364.544399716,
+      "throughput_tokens_per_s": 14460.046231850183,
+      "tokens_per_joule": 1021.7637620081925
+    },
+    "target_only_baseline": {
+      "energy_pj_per_token": 565910505.7790201,
+      "latency_ns_per_token": 74893.6455151528,
+      "throughput_tokens_per_s": 13352.267647295599,
+      "tokens_per_joule": 1767.0638551292166
+    },
+    "tokens_per_joule_ratio_vs_target_only": 0.5782268473447305
+  },
+  "draft_model": "examples/model_qwen3_0p6b.yaml",
+  "hardware": "examples/hardware_hyflexpim_song_2025.yaml",
+  "points": [
+    {
+      "acceptance_ratio": 0.034482758620689655,
+      "expected_committed_tokens": 1.0344827586206897,
+      "k": 1,
+      "mean_accepted": 0.034482758620689655,
+      "notes": [
+        "Verifier latency/energy are charged to the target model.",
+        "Draft latency/energy are charged to the separate draft model.",
+        "Leakage is area-scaled from the calibrated hardware leakage power."
+      ],
+      "speedup_vs_target_only": 1.0829655766209088,
+      "standalone": {
+        "burst_latency_ns": 71540.76425717805,
+        "dynamic_energy_pj_per_burst": 988336715.0268497,
+        "energy_pj_per_token": 978699810.2522078,
+        "latency_ns_per_token": 69156.07211527211,
+        "leakage_energy_pj_per_burst": 24111364.544399716,
+        "throughput_tokens_per_s": 14460.046231850183,
+        "tokens_per_joule": 1021.7637620081925
+      },
+      "target_only_baseline": {
+        "energy_pj_per_token": 565910505.7790201,
+        "latency_ns_per_token": 74893.6455151528,
+        "throughput_tokens_per_s": 13352.267647295599,
+        "tokens_per_joule": 1767.0638551292166
+      },
+      "tokens_per_joule_ratio_vs_target_only": 0.5782268473447305
+    },
+    {
+      "acceptance_ratio": 0.03070175438596491,
+      "expected_committed_tokens": 1.0614035087719298,
+      "k": 2,
+      "mean_accepted": 0.06140350877192982,
+      "notes": [
+        "Verifier latency/energy are charged to the target model.",
+        "Draft latency/energy are charged to the separate draft model.",
+        "Leakage is area-scaled from the calibrated hardware leakage power."
+      ],
+      "speedup_vs_target_only": 0.9585054211735151,
+      "standalone": {
+        "burst_latency_ns": 82933.67609458105,
+        "dynamic_energy_pj_per_burst": 1471313412.8340588,
+        "energy_pj_per_token": 1412530215.8900962,
+        "latency_ns_per_token": 78135.86012216727,
+        "leakage_energy_pj_per_burst": 27951114.5580609,
+        "throughput_tokens_per_s": 12798.220924892568,
+        "tokens_per_joule": 707.9494574704421
+      },
+      "target_only_baseline": {
+        "energy_pj_per_token": 565910505.7790201,
+        "latency_ns_per_token": 74893.6455151528,
+        "throughput_tokens_per_s": 13352.267647295599,
+        "tokens_per_joule": 1767.0638551292166
+      },
+      "tokens_per_joule_ratio_vs_target_only": 0.40063603554308075
+    },
+    {
+      "acceptance_ratio": 0.019736842105263157,
+      "expected_committed_tokens": 1.0789473684210527,
+      "k": 4,
+      "mean_accepted": 0.07894736842105263,
+      "notes": [
+        "Verifier latency/energy are charged to the target model.",
+        "Draft latency/energy are charged to the separate draft model.",
+        "Leakage is area-scaled from the calibrated hardware leakage power."
+      ],
+      "speedup_vs_target_only": 0.7632507977183678,
+      "standalone": {
+        "burst_latency_ns": 105871.23129329509,
+        "dynamic_energy_pj_per_burst": 2407612145.7345934,
+        "energy_pj_per_token": 2264516296.0360518,
+        "latency_ns_per_token": 98124.55583281007,
+        "leakage_energy_pj_per_burst": 35681752.6200941,
+        "throughput_tokens_per_s": 10191.12893314752,
+        "tokens_per_joule": 441.595409028613
+      },
+      "target_only_baseline": {
+        "energy_pj_per_token": 565910505.7790201,
+        "latency_ns_per_token": 74893.6455151528,
+        "throughput_tokens_per_s": 13352.267647295599,
+        "tokens_per_joule": 1767.0638551292166
+      },
+      "tokens_per_joule_ratio_vs_target_only": 0.24990348127307563
+    }
+  ],
+  "prompt_length": 64,
+  "sim_json": "standalone_draft_qwen0p6b_for_qwen1p7b_fp_probe.json",
+  "target_model": "examples/model_qwen3_1p7b.yaml"
+}

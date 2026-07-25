@@ -1,0 +1,21 @@
+scope,stage,latency_ns,latency_us,share_pct,note
+exposed_burst,draft_phase,159440.94781354832,159.44094781354832,50.77154580499143,Effective draft phase after modeled draft/KV overlap.
+exposed_burst,verify_phase,154599.0184265801,154.5990184265801,49.22845419500857,Exposed pipelined verify fill plus steady intervals plus tail.
+Td_burst_stage,qkv,5363.949953387076,5.363949953387076,2.1088661392954835,Burst-summed raw draft-stage share; numeric Td label uses exposed_burst/draft_phase.
+Td_burst_stage,wo,5363.949953387076,5.363949953387076,2.1088661392954835,Burst-summed raw draft-stage share; numeric Td label uses exposed_burst/draft_phase.
+Td_burst_stage,ffn,10727.899906774152,10.727899906774151,4.217732278590967,Burst-summed raw draft-stage share; numeric Td label uses exposed_burst/draft_phase.
+Td_burst_stage,attention_matmul,133111.608,133.111608,52.3335536867036,QK plus PV draft attention.
+Td_burst_stage,softmax,245.7,0.2457,0.09659829322190348,Burst-summed raw draft-stage share; numeric Td label uses exposed_burst/draft_phase.
+Td_burst_stage,elementwise,2755.199999999998,2.755199999999998,1.0832218863857888,Burst-summed raw draft-stage share; numeric Td label uses exposed_burst/draft_phase.
+Td_burst_stage,kv_misc,96783.0123,96.7830123,38.050227576511,KV cache plus buffers/add plus control.
+Tv_k0_stage,qkv,3398.0583812474533,3.398058381247453,4.537174878435382,Matched K=0 verifier token stage share including memory traffic.
+Tv_k0_stage,wo,3398.0583812474533,3.398058381247453,4.537174878435382,Matched K=0 verifier token stage share including memory traffic.
+Tv_k0_stage,ffn,6796.116762494907,6.796116762494907,9.074349756870764,Matched K=0 verifier token stage share including memory traffic.
+Tv_k0_stage,attention_matmul,41743.83304,41.74383304,55.73881506473133,QK plus PV verifier attention.
+Tv_k0_stage,softmax,29.119999999999983,0.02911999999999998,0.03888274191915452,Matched K=0 verifier token stage share including memory traffic.
+Tv_k0_stage,elementwise,344.3999999999998,0.3443999999999998,0.4598534541668277,Matched K=0 verifier token stage share including memory traffic.
+Tv_k0_stage,kv_misc,19184.058950163,19.184058950163,25.61374922544116,KV cache plus buffers/add plus control.
+Tp_exposed,kv_misc,13188.6949,13.1886949,100.0,Mean steady exposed interval over additional verify positions; memory/KV interval dominates per-layer compute.
+Tp_detail,verify_fill,60196.49091498981,60.19649091498981,,First verifier position pays serial fill latency.
+Tp_detail,steady_sum,92320.86429999999,92.3208643,,Sum of exposed steady intervals for additional verified positions.
+Tp_detail,tail,2081.6632115902858,2.081663211590286,,Expected bonus/tail latency after setup and full-accept probability.

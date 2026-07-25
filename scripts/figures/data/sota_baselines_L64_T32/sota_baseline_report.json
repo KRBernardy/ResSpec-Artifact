@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-04-29T06:48:41.353246+00:00",
+  "generated_tokens": 32,
+  "model_paths": [
+    "examples/model_qwen3_0p6b.yaml",
+    "examples/model_llama3_2_1b.yaml",
+    "examples/model_qwen3_1p7b.yaml"
+  ],
+  "notes": [
+    "Operation counts are derived from selfspec-calculator ModelConfig YAMLs so they match the calculator workload abstraction.",
+    "Rows marked scoped_projection have a deliberately limited scope that matches a published baseline metric.",
+    "Rows marked lower_bound_projection are peak analytical runs and need event-model validation before final paper claims."
+  ],
+  "prompt_len": 64,
+  "rows": [
+    {
+      "area_mm2": 4.95,
+      "baseline": "HARDSEA",
+      "basis": "HARDSEA TVLSI 2024 Table V average throughput 802.1 GOPS and average energy efficiency 821.3 GOPS/W at 300 MHz, 0.9 V.",
+      "caveats": [
+        "Attention-only row; linear layers, layernorm, residual paths, and LM head are outside this scope.",
+        "Uses the calculator workload dimensions rather than HARDSEA's BERT/GPT-2 benchmark shapes."
+      ],
+      "effective_power_w": 0.9766224278582735,
+      "energy_j": 0.0001790123560209424,
+      "generated_tokens": 32,
+      "latency_s": 0.0001832974043136766,
+      "model": "qwen3-0.6b",
+      "operations": 147022848.0,
+      "prompt_len": 64,
+      "scope": "attention_qk_softmax_pv",
+      "status": "scoped_projection",
+      "throughput_tokens_per_s": 174579.66805268254,
+      "tokens_per_joule": 178758.61036238397
+    },
+    {
+      "area_mm2": 0.64,
+      "baseline": "PIM-GPT",
+      "basis": "PIM-GPT hardware configuration: 8 channels, 16 banks/channel, one MAC unit per bank, 16 BF16 multipliers per MAC unit at 1 GHz, plus 8*149.29 mW PIM MAC power and 304.59 mW ASIC power.",
+      "caveats": [
+        "Peak compute lower bound; excludes DRAM row timing, refresh, row-buffer effects, I/O, and scheduling stalls.",
+        "Includes calculator transformer-block work only; LM head is excluded unless modeled separately.",
+        "Area is the published ASIC core area only; DRAM/PIM die area is not included."
+      ],
+      "effective_power_w": 1.49891,
+      "energy_j": 0.009046767984695,
+      "generated_tokens": 32,
+      "latency_s": 0.0060355645,
+      "model": "qwen3-0.6b",
+      "operations": 12360836096.0,
+      "prompt_len": 64,
+      "scope": "transformer_block_peak_no_lm_head",
+      "status": "lower_bound_projection",
+      "throughput_tokens_per_s": 5301.906723057968,
+      "tokens_per_joule": 3537.1748290811106
+    },
+    {
+      "area_mm2": 11.24,
+      "baseline": "HyFlexPIM",
+      "basis": "HyFlexPIM ISCA 2025 Table 2 analog RRAM module: 24 PUs, 512 arrays per PU, 64x128 array size, 100 ns conversion cycle, and 22,336.59 mW total analog-module power.",
+      "caveats": [
+        "Analog linear-layer lower bound; excludes digital RRAM attention, SFU, SVD/rank mapping, and movement.",
+        "Does not reproduce HyFlexPIM's accuracy recovery, SLC/MLC assignment, or process scaling flow.",
+        "Area is the published analog RRAM module total only; digital RRAM module area is not included."
+      ],
+      "effective_power_w": 22.33659,
+      "energy_j": 0.000271017292,
+      "generated_tokens": 32,
+      "latency_s": 1.2133333333333333e-05,
+      "model": "qwen3-0.6b",
+      "operations": 12213813248.0,
+      "prompt_len": 64,
+      "scope": "linear_layers_analog_peak",
+      "status": "lower_bound_projection",
+      "throughput_tokens_per_s": 2637362.6373626376,
+      "tokens_per_joule": 118073.64675461373
+    },
+    {
+      "area_mm2": 4.95,
+      "baseline": "HARDSEA",
+      "basis": "HARDSEA TVLSI 2024 Table V average throughput 802.1 GOPS and average energy efficiency 821.3 GOPS/W at 300 MHz, 0.9 V.",
+      "caveats": [
+        "Attention-only row; linear layers, layernorm, residual paths, and LM head are outside this scope.",
+        "Uses the calculator workload dimensions rather than HARDSEA's BERT/GPT-2 benchmark shapes."
+      ],
+      "effective_power_w": 0.9766224278582735,
+      "energy_j": 0.0002045855497382199,
+      "generated_tokens": 32,
+      "latency_s": 0.00020948274778705896,
+      "model": "llama-3.2-1b",
+      "operations": 168026112.0,
+      "prompt_len": 64,
+      "scope": "attention_qk_softmax_pv",
+      "status": "scoped_projection",
+      "throughput_tokens_per_s": 152757.20954609723,
+      "tokens_per_joule": 156413.78406708594
+    },
+    {
+      "area_mm2": 0.64,
+      "baseline": "PIM-GPT",
+      "basis": "PIM-GPT hardware configuration: 8 channels, 16 banks/channel, one MAC unit per bank, 16 BF16 multipliers per MAC unit at 1 GHz, plus 8*149.29 mW PIM MAC power and 304.59 mW ASIC power.",
+      "caveats": [
+        "Peak compute lower bound; excludes DRAM row timing, refresh, row-buffer effects, I/O, and scheduling stalls.",
+        "Includes calculator transformer-block work only; LM head is excluded unless modeled separately.",
+        "Area is the published ASIC core area only; DRAM/PIM die area is not included."
+      ],
+      "effective_power_w": 1.49891,
+      "energy_j": 0.0252705134066,
+      "generated_tokens": 32,
+      "latency_s": 0.01685926,
+      "model": "llama-3.2-1b",
+      "operations": 34527764480.0,
+      "prompt_len": 64,
+      "scope": "transformer_block_peak_no_lm_head",
+      "status": "lower_bound_projection",
+      "throughput_tokens_per_s": 1898.0667004364366,
+      "tokens_per_joule": 1266.2979768207808
+    },
+    {
+      "area_mm2": 11.24,
+      "baseline": "HyFlexPIM",
+      "basis": "HyFlexPIM ISCA 2025 Table 2 analog RRAM module: 24 PUs, 512 arrays per PU, 64x128 array size, 100 ns conversion cycle, and 22,336.59 mW total analog-module power.",
+      "caveats": [
+        "Analog linear-layer lower bound; excludes digital RRAM attention, SFU, SVD/rank mapping, and movement.",
+        "Does not reproduce HyFlexPIM's accuracy recovery, SLC/MLC assignment, or process scaling flow.",
+        "Area is the published analog RRAM module total only; digital RRAM module area is not included."
+      ],
+      "effective_power_w": 22.33659,
+      "energy_j": 0.000762422272,
+      "generated_tokens": 32,
+      "latency_s": 3.4133333333333334e-05,
+      "model": "llama-3.2-1b",
+      "operations": 34359738368.0,
+      "prompt_len": 64,
+      "scope": "linear_layers_analog_peak",
+      "status": "lower_bound_projection",
+      "throughput_tokens_per_s": 937500.0,
+      "tokens_per_joule": 41971.491619804096
+    },
+    {
+      "area_mm2": 4.95,
+      "baseline": "HARDSEA",
+      "basis": "HARDSEA TVLSI 2024 Table V average throughput 802.1 GOPS and average energy efficiency 821.3 GOPS/W at 300 MHz, 0.9 V.",
+      "caveats": [
+        "Attention-only row; linear layers, layernorm, residual paths, and LM head are outside this scope.",
+        "Uses the calculator workload dimensions rather than HARDSEA's BERT/GPT-2 benchmark shapes."
+      ],
+      "effective_power_w": 0.9766224278582735,
+      "energy_j": 0.0003566370193595519,
+      "generated_tokens": 32,
+      "latency_s": 0.0003651738985163945,
+      "model": "qwen3-1.7b",
+      "operations": 292905984.0,
+      "prompt_len": 64,
+      "scope": "attention_qk_softmax_pv",
+      "status": "scoped_projection",
+      "throughput_tokens_per_s": 87629.48318597683,
+      "tokens_per_joule": 89727.08457878417
+    },
+    {
+      "area_mm2": 0.64,
+      "baseline": "PIM-GPT",
+      "basis": "PIM-GPT hardware configuration: 8 channels, 16 banks/channel, one MAC unit per bank, 16 BF16 multipliers per MAC unit at 1 GHz, plus 8*149.29 mW PIM MAC power and 304.59 mW ASIC power.",
+      "caveats": [
+        "Peak compute lower bound; excludes DRAM row timing, refresh, row-buffer effects, I/O, and scheduling stalls.",
+        "Includes calculator transformer-block work only; LM head is excluded unless modeled separately.",
+        "Area is the published ASIC core area only; DRAM/PIM die area is not included."
+      ],
+      "effective_power_w": 1.49891,
+      "energy_j": 0.035971028794295,
+      "generated_tokens": 32,
+      "latency_s": 0.0239981245,
+      "model": "qwen3-1.7b",
+      "operations": 49148158976.0,
+      "prompt_len": 64,
+      "scope": "transformer_block_peak_no_lm_head",
+      "status": "lower_bound_projection",
+      "throughput_tokens_per_s": 1333.4375359207759,
+      "tokens_per_joule": 889.6048034376819
+    },
+    {
+      "area_mm2": 11.24,
+      "baseline": "HyFlexPIM",
+      "basis": "HyFlexPIM ISCA 2025 Table 2 analog RRAM module: 24 PUs, 512 arrays per PU, 64x128 array size, 100 ns conversion cycle, and 22,336.59 mW total analog-module power.",
+      "caveats": [
+        "Analog linear-layer lower bound; excludes digital RRAM attention, SFU, SVD/rank mapping, and movement.",
+        "Does not reproduce HyFlexPIM's accuracy recovery, SLC/MLC assignment, or process scaling flow.",
+        "Area is the published analog RRAM module total only; digital RRAM module area is not included."
+      ],
+      "effective_power_w": 22.33659,
+      "energy_j": 0.001084069168,
+      "generated_tokens": 32,
+      "latency_s": 4.853333333333333e-05,
+      "model": "qwen3-1.7b",
+      "operations": 48855252992.0,
+      "prompt_len": 64,
+      "scope": "linear_layers_analog_peak",
+      "status": "lower_bound_projection",
+      "throughput_tokens_per_s": 659340.6593406594,
+      "tokens_per_joule": 29518.411688653432
+    }
+  ],
+  "workloads": [
+    {
+      "attention_ops": 147022848.0,
+      "attention_pv_macs": 72941568.0,
+      "attention_qk_macs": 72941568.0,
+      "attention_softmax_ops": 1139712.0,
+      "generated_tokens": 32,
+      "linear_macs": 12213813248.0,
+      "model": "qwen3-0.6b",
+      "model_path": "examples/model_qwen3_0p6b.yaml",
+      "prompt_len": 64,
+      "transformer_block_ops": 12360836096.0
+    },
+    {
+      "attention_ops": 168026112.0,
+      "attention_pv_macs": 83361792.0,
+      "attention_qk_macs": 83361792.0,
+      "attention_softmax_ops": 1302528.0,
+      "generated_tokens": 32,
+      "linear_macs": 34359738368.0,
+      "model": "llama-3.2-1b",
+      "model_path": "examples/model_llama3_2_1b.yaml",
+      "prompt_len": 64,
+      "transformer_block_ops": 34527764480.0
+    },
+    {
+      "attention_ops": 292905984.0,
+      "attention_pv_macs": 145883136.0,
+      "attention_qk_macs": 145883136.0,
+      "attention_softmax_ops": 1139712.0,
+      "generated_tokens": 32,
+      "linear_macs": 48855252992.0,
+      "model": "qwen3-1.7b",
+      "model_path": "examples/model_qwen3_1p7b.yaml",
+      "prompt_len": 64,
+      "transformer_block_ops": 49148158976.0
+    }
+  ]
+}

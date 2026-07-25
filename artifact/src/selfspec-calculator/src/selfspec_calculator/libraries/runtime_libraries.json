@@ -1,0 +1,841 @@
+{
+  "puma_like_v1": {
+    "adc": {
+      "3": {
+        "area_mm2_per_unit": 0.0012,
+        "energy_pj_per_conversion": 0.07,
+        "latency_ns_per_conversion": 0.03
+      },
+      "4": {
+        "area_mm2_per_unit": 0.0012,
+        "energy_pj_per_conversion": 0.09,
+        "latency_ns_per_conversion": 0.04
+      },
+      "5": {
+        "area_mm2_per_unit": 0.0013,
+        "energy_pj_per_conversion": 0.11,
+        "latency_ns_per_conversion": 0.05
+      },
+      "8": {
+        "area_mm2_per_unit": 0.0015,
+        "energy_pj_per_conversion": 0.18,
+        "latency_ns_per_conversion": 0.08
+      },
+      "10": {
+        "area_mm2_per_unit": 0.0017,
+        "energy_pj_per_conversion": 0.26,
+        "latency_ns_per_conversion": 0.1
+      },
+      "11": {
+        "area_mm2_per_unit": 0.0018,
+        "energy_pj_per_conversion": 0.31,
+        "latency_ns_per_conversion": 0.11
+      },
+      "12": {
+        "area_mm2_per_unit": 0.0019,
+        "energy_pj_per_conversion": 0.37,
+        "latency_ns_per_conversion": 0.12
+      },
+      "13": {
+        "area_mm2_per_unit": 0.002,
+        "energy_pj_per_conversion": 0.44,
+        "latency_ns_per_conversion": 0.135
+      },
+      "16": {
+        "area_mm2_per_unit": 0.0024,
+        "energy_pj_per_conversion": 0.66,
+        "latency_ns_per_conversion": 0.18
+      }
+    },
+    "array": {
+      "area_mm2_per_weight": 1e-09,
+      "energy_pj_per_activation": 0.0022,
+      "latency_ns_per_activation": 0.015
+    },
+    "dac": {
+      "1": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0035,
+        "latency_ns_per_conversion": 0.01
+      },
+      "2": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0037,
+        "latency_ns_per_conversion": 0.01
+      },
+      "4": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.004,
+        "latency_ns_per_conversion": 0.01
+      },
+      "8": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0045,
+        "latency_ns_per_conversion": 0.01
+      },
+      "12": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.005,
+        "latency_ns_per_conversion": 0.01
+      },
+      "16": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0055,
+        "latency_ns_per_conversion": 0.01
+      }
+    },
+    "digital": {
+      "attention": {
+        "energy_pj_per_mac": 0.0004,
+        "latency_ns_per_mac": 0.0007
+      },
+      "digital_overhead_area_mm2_per_layer": 0.01,
+      "elementwise": {
+        "energy_pj_per_mac": 2e-05,
+        "latency_ns_per_mac": 2e-05
+      },
+      "kv_cache": {
+        "energy_pj_per_mac": 0.0001,
+        "latency_ns_per_mac": 0.0001
+      },
+      "softmax": {
+        "energy_pj_per_mac": 5e-05,
+        "latency_ns_per_mac": 5e-05
+      }
+    }
+  },
+  "puma_like_v2": {
+    "adc": {
+      "3": {
+        "area_mm2_per_unit": 0.0011,
+        "energy_pj_per_conversion": 0.06,
+        "latency_ns_per_conversion": 0.028
+      },
+      "4": {
+        "area_mm2_per_unit": 0.0011,
+        "energy_pj_per_conversion": 0.08,
+        "latency_ns_per_conversion": 0.036
+      },
+      "5": {
+        "area_mm2_per_unit": 0.0012,
+        "energy_pj_per_conversion": 0.1,
+        "latency_ns_per_conversion": 0.045
+      },
+      "8": {
+        "area_mm2_per_unit": 0.0014,
+        "energy_pj_per_conversion": 0.16,
+        "latency_ns_per_conversion": 0.072
+      },
+      "10": {
+        "area_mm2_per_unit": 0.0016,
+        "energy_pj_per_conversion": 0.23,
+        "latency_ns_per_conversion": 0.092
+      },
+      "11": {
+        "area_mm2_per_unit": 0.0017,
+        "energy_pj_per_conversion": 0.27,
+        "latency_ns_per_conversion": 0.102
+      },
+      "12": {
+        "area_mm2_per_unit": 0.0018,
+        "energy_pj_per_conversion": 0.33,
+        "latency_ns_per_conversion": 0.113
+      },
+      "13": {
+        "area_mm2_per_unit": 0.0019,
+        "energy_pj_per_conversion": 0.39,
+        "latency_ns_per_conversion": 0.124
+      },
+      "16": {
+        "area_mm2_per_unit": 0.0022,
+        "energy_pj_per_conversion": 0.59,
+        "latency_ns_per_conversion": 0.166
+      }
+    },
+    "array": {
+      "area_mm2_per_weight": 9e-10,
+      "energy_pj_per_activation": 0.0019,
+      "latency_ns_per_activation": 0.013
+    },
+    "dac": {
+      "1": {
+        "area_mm2_per_unit": 1.5e-07,
+        "energy_pj_per_conversion": 0.0032,
+        "latency_ns_per_conversion": 0.009
+      },
+      "2": {
+        "area_mm2_per_unit": 1.5e-07,
+        "energy_pj_per_conversion": 0.0034,
+        "latency_ns_per_conversion": 0.009
+      },
+      "4": {
+        "area_mm2_per_unit": 1.5e-07,
+        "energy_pj_per_conversion": 0.0037,
+        "latency_ns_per_conversion": 0.009
+      },
+      "8": {
+        "area_mm2_per_unit": 1.5e-07,
+        "energy_pj_per_conversion": 0.0042,
+        "latency_ns_per_conversion": 0.009
+      },
+      "12": {
+        "area_mm2_per_unit": 1.5e-07,
+        "energy_pj_per_conversion": 0.0047,
+        "latency_ns_per_conversion": 0.009
+      },
+      "16": {
+        "area_mm2_per_unit": 1.5e-07,
+        "energy_pj_per_conversion": 0.0052,
+        "latency_ns_per_conversion": 0.009
+      }
+    },
+    "digital": {
+      "attention": {
+        "energy_pj_per_mac": 0.00035,
+        "latency_ns_per_mac": 0.0006
+      },
+      "digital_overhead_area_mm2_per_layer": 0.009,
+      "elementwise": {
+        "energy_pj_per_mac": 1.8e-05,
+        "latency_ns_per_mac": 1.8e-05
+      },
+      "kv_cache": {
+        "energy_pj_per_mac": 9e-05,
+        "latency_ns_per_mac": 9e-05
+      },
+      "softmax": {
+        "energy_pj_per_mac": 4.5e-05,
+        "latency_ns_per_mac": 4.5e-05
+      }
+    }
+  },
+  "science_soc_v1": {
+    "adc": {
+      "3": {
+        "area_mm2_per_unit": 0.0012,
+        "energy_pj_per_conversion": 0.07,
+        "latency_ns_per_conversion": 0.03
+      },
+      "4": {
+        "area_mm2_per_unit": 0.0012,
+        "energy_pj_per_conversion": 0.09,
+        "latency_ns_per_conversion": 0.04
+      },
+      "5": {
+        "area_mm2_per_unit": 0.0013,
+        "energy_pj_per_conversion": 0.11,
+        "latency_ns_per_conversion": 0.05
+      },
+      "8": {
+        "area_mm2_per_unit": 0.0015,
+        "energy_pj_per_conversion": 0.18,
+        "latency_ns_per_conversion": 0.08
+      },
+      "10": {
+        "area_mm2_per_unit": 0.0017,
+        "energy_pj_per_conversion": 0.26,
+        "latency_ns_per_conversion": 0.1
+      },
+      "11": {
+        "area_mm2_per_unit": 0.0018,
+        "energy_pj_per_conversion": 0.31,
+        "latency_ns_per_conversion": 0.11
+      },
+      "12": {
+        "area_mm2_per_unit": 0.0019,
+        "energy_pj_per_conversion": 0.37,
+        "latency_ns_per_conversion": 0.12
+      },
+      "13": {
+        "area_mm2_per_unit": 0.002,
+        "energy_pj_per_conversion": 0.44,
+        "latency_ns_per_conversion": 0.135
+      },
+      "16": {
+        "area_mm2_per_unit": 0.0024,
+        "energy_pj_per_conversion": 0.66,
+        "latency_ns_per_conversion": 0.18
+      }
+    },
+    "analog_periphery": {
+      "io_buffers": {
+        "area_mm2_per_unit": 0.0004,
+        "energy_pj_per_op": 0.0004,
+        "latency_ns_per_op": 0.0005
+      },
+      "mux": {
+        "area_mm2_per_unit": 0.0002,
+        "energy_pj_per_op": 0.0002,
+        "latency_ns_per_op": 0.0003
+      },
+      "snh": {
+        "area_mm2_per_unit": 0.0005,
+        "energy_pj_per_op": 0.0005,
+        "latency_ns_per_op": 0.001
+      },
+      "subarray_switches": {
+        "area_mm2_per_unit": 0.0001,
+        "energy_pj_per_op": 0.0001,
+        "latency_ns_per_op": 0.0002
+      },
+      "tia": {
+        "area_mm2_per_unit": 0.001,
+        "energy_pj_per_op": 0.001,
+        "latency_ns_per_op": 0.002
+      },
+      "write_drivers": {
+        "area_mm2_per_unit": 0.0003,
+        "energy_pj_per_op": 0.0003,
+        "latency_ns_per_op": 0.0004
+      }
+    },
+    "array": {
+      "area_mm2_per_weight": 1e-09,
+      "energy_pj_per_activation": 0.0022,
+      "latency_ns_per_activation": 0.015
+    },
+    "dac": {
+      "1": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0035,
+        "latency_ns_per_conversion": 0.01
+      },
+      "2": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0037,
+        "latency_ns_per_conversion": 0.01
+      },
+      "4": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.004,
+        "latency_ns_per_conversion": 0.01
+      },
+      "8": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0045,
+        "latency_ns_per_conversion": 0.01
+      },
+      "12": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.005,
+        "latency_ns_per_conversion": 0.01
+      },
+      "16": {
+        "area_mm2_per_unit": 1.67e-07,
+        "energy_pj_per_conversion": 0.0055,
+        "latency_ns_per_conversion": 0.01
+      }
+    },
+    "digital": {
+      "attention": {
+        "energy_pj_per_mac": 0.0004,
+        "latency_ns_per_mac": 0.0007
+      },
+      "digital_overhead_area_mm2_per_layer": 0.01,
+      "elementwise": {
+        "energy_pj_per_mac": 2e-05,
+        "latency_ns_per_mac": 2e-05
+      },
+      "kv_cache": {
+        "energy_pj_per_mac": 0.0001,
+        "latency_ns_per_mac": 0.0001
+      },
+      "softmax": {
+        "energy_pj_per_mac": 5e-05,
+        "latency_ns_per_mac": 5e-05
+      }
+    },
+    "memory": {
+      "fabric": {
+        "area_mm2": 1.0,
+        "read_bandwidth_GBps": 2000.0,
+        "read_energy_pj_per_byte": 0.01,
+        "read_latency_ns": 10.0,
+        "write_bandwidth_GBps": 2000.0,
+        "write_energy_pj_per_byte": 0.01,
+        "write_latency_ns": 10.0
+      },
+      "hbm": {
+        "area_mm2": 10.0,
+        "read_bandwidth_GBps": 1000.0,
+        "read_energy_pj_per_byte": 1.0,
+        "read_latency_ns": 100.0,
+        "write_bandwidth_GBps": 1000.0,
+        "write_energy_pj_per_byte": 2.0,
+        "write_latency_ns": 200.0
+      },
+      "sram": {
+        "area_mm2": 2.0,
+        "read_bandwidth_GBps": 2000.0,
+        "read_energy_pj_per_byte": 0.1,
+        "read_latency_ns": 5.0,
+        "write_bandwidth_GBps": 2000.0,
+        "write_energy_pj_per_byte": 0.2,
+        "write_latency_ns": 5.0
+      }
+    },
+    "soc": {
+      "buffers_add": {
+        "energy_pj_per_op": 0.01,
+        "latency_ns_per_op": 0.02
+      },
+      "control": {
+        "energy_pj_per_burst": 0.0,
+        "energy_pj_per_token": 1.0,
+        "latency_ns_per_burst": 0.0,
+        "latency_ns_per_token": 2.0
+      },
+      "verify_setup": {
+        "energy_pj_per_burst": 0.0,
+        "latency_ns_per_burst": 0.0
+      }
+    }
+  },
+  "science_adi9405_v1_neurosim": {
+    "adc": {
+      "1": {
+        "area_mm2_per_unit": 0.000472784375,
+        "energy_pj_per_conversion": 0.703974609375,
+        "latency_ns_per_conversion": 3.2868515625
+      },
+      "2": {
+        "area_mm2_per_unit": 0.000713578125,
+        "energy_pj_per_conversion": 0.7316015625,
+        "latency_ns_per_conversion": 3.30043359375
+      },
+      "3": {
+        "area_mm2_per_unit": 0.000965334375,
+        "energy_pj_per_conversion": 0.7706884765625,
+        "latency_ns_per_conversion": 3.324328125
+      },
+      "4": {
+        "area_mm2_per_unit": 0.0012805875,
+        "energy_pj_per_conversion": 0.83214599609375,
+        "latency_ns_per_conversion": 3.3684765625
+      },
+      "5": {
+        "area_mm2_per_unit": 0.001712775,
+        "energy_pj_per_conversion": 0.946708984375,
+        "latency_ns_per_conversion": 3.453421875
+      },
+      "6": {
+        "area_mm2_per_unit": 0.002375603125,
+        "energy_pj_per_conversion": 1.17165283203125,
+        "latency_ns_per_conversion": 3.62078515625
+      },
+      "7": {
+        "area_mm2_per_unit": 0.00435021875,
+        "energy_pj_per_conversion": 1.61945556640625,
+        "latency_ns_per_conversion": 3.9538671875
+      },
+      "8": {
+        "area_mm2_per_unit": 0.00659796875,
+        "energy_pj_per_conversion": 2.514013671875,
+        "latency_ns_per_conversion": 4.6190625
+      },
+      "9": {
+        "area_mm2_per_unit": 0.012855875,
+        "energy_pj_per_conversion": 4.3026123046875,
+        "latency_ns_per_conversion": 5.94890625
+      },
+      "10": {
+        "area_mm2_per_unit": 0.025589,
+        "energy_pj_per_conversion": 7.879541015625,
+        "latency_ns_per_conversion": 8.608359375
+      },
+      "11": {
+        "area_mm2_per_unit": 0.0531146875,
+        "energy_pj_per_conversion": 15.0332763671875,
+        "latency_ns_per_conversion": 13.927109375
+      },
+      "12": {
+        "area_mm2_per_unit": 0.107434375,
+        "energy_pj_per_conversion": 29.340576171875,
+        "latency_ns_per_conversion": 24.56453125
+      },
+      "13": {
+        "area_mm2_per_unit": 0.217914375,
+        "energy_pj_per_conversion": 57.95556640625,
+        "latency_ns_per_conversion": 45.839453125
+      },
+      "14": {
+        "area_mm2_per_unit": 0.44255625,
+        "energy_pj_per_conversion": 115.18505859375,
+        "latency_ns_per_conversion": 88.3890625
+      },
+      "15": {
+        "area_mm2_per_unit": 0.899203125,
+        "energy_pj_per_conversion": 229.64404296875,
+        "latency_ns_per_conversion": 173.48828125
+      },
+      "16": {
+        "area_mm2_per_unit": 1.827228125,
+        "energy_pj_per_conversion": 458.56201171875,
+        "latency_ns_per_conversion": 343.68671875
+      }
+    },
+    "analog_periphery": {
+      "io_buffers": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      },
+      "mux": {
+        "area_mm2_per_unit": 0.0016374499108280757,
+        "energy_pj_per_op": 0.2506414844617848,
+        "latency_ns_per_op": 0.824970558102714
+      },
+      "snh": {
+        "area_mm2_per_unit": 0.0008563875,
+        "energy_pj_per_op": 0.507938232421875,
+        "latency_ns_per_op": 1.97982421875
+      },
+      "subarray_switches": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      },
+      "tia": {
+        "area_mm2_per_unit": 0.0008563875,
+        "energy_pj_per_op": 0.507938232421875,
+        "latency_ns_per_op": 1.97982421875
+      },
+      "write_drivers": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      }
+    },
+    "array": {
+      "area_mm2_per_array": 0.03876455,
+      "area_mm2_per_weight": 2.3660003662109376e-06,
+      "arrays_per_weight": 4,
+      "energy_pj_per_activation": 0.0025,
+      "latency_ns_per_activation": 10.0
+    },
+    "dac": {
+      "1": {
+        "area_mm2_per_unit": 0.0001355422766719243,
+        "energy_pj_per_conversion": 0.5206998241319651,
+        "latency_ns_per_conversion": 0.9019435043972803
+      },
+      "2": {
+        "area_mm2_per_unit": 0.0002071047766719243,
+        "energy_pj_per_conversion": 1.2894881542100904,
+        "latency_ns_per_conversion": 0.9015724106472744
+      },
+      "3": {
+        "area_mm2_per_unit": 0.0002570735266719242,
+        "energy_pj_per_conversion": 2.0573170116319655,
+        "latency_ns_per_conversion": 0.9015880356472916
+      },
+      "4": {
+        "area_mm2_per_unit": 0.0003257922766719242,
+        "energy_pj_per_conversion": 2.82642663077259,
+        "latency_ns_per_conversion": 0.9016036606472804
+      },
+      "5": {
+        "area_mm2_per_unit": 0.00040857352667192414,
+        "energy_pj_per_conversion": 3.5936148631944653,
+        "latency_ns_per_conversion": 0.9016192856472973
+      },
+      "6": {
+        "area_mm2_per_unit": 0.00046191727667192414,
+        "energy_pj_per_conversion": 4.3553802440538405,
+        "latency_ns_per_conversion": 0.9016349106472858
+      },
+      "7": {
+        "area_mm2_per_unit": 0.0005325891516719241,
+        "energy_pj_per_conversion": 5.124808222569465,
+        "latency_ns_per_conversion": 0.9016505356473032
+      },
+      "8": {
+        "area_mm2_per_unit": 0.0006040500891719243,
+        "energy_pj_per_conversion": 5.887219355381966,
+        "latency_ns_per_conversion": 0.9016661606472633
+      },
+      "9": {
+        "area_mm2_per_unit": 0.0007359172766719241,
+        "energy_pj_per_conversion": 6.6639915721788405,
+        "latency_ns_per_conversion": 0.9016856918973086
+      },
+      "10": {
+        "area_mm2_per_unit": 0.0008019641516719242,
+        "energy_pj_per_conversion": 7.434371943272591,
+        "latency_ns_per_conversion": 0.9016466293973087
+      },
+      "11": {
+        "area_mm2_per_unit": 0.0008699172766719241,
+        "energy_pj_per_conversion": 8.20475426749134,
+        "latency_ns_per_conversion": 0.9016700668972975
+      },
+      "12": {
+        "area_mm2_per_unit": 0.0009144172766719244,
+        "energy_pj_per_conversion": 8.975126581944465,
+        "latency_ns_per_conversion": 0.9016700668972859
+      },
+      "13": {
+        "area_mm2_per_unit": 0.0009745657141719244,
+        "energy_pj_per_conversion": 9.745835078038215,
+        "latency_ns_per_conversion": 0.9017091293972743
+      },
+      "14": {
+        "area_mm2_per_unit": 0.0010192375891719244,
+        "energy_pj_per_conversion": 10.516235224522589,
+        "latency_ns_per_conversion": 0.9017091293972637
+      },
+      "15": {
+        "area_mm2_per_unit": 0.0010896672766719244,
+        "energy_pj_per_conversion": 11.286919062413215,
+        "latency_ns_per_conversion": 0.9017091293972521
+      },
+      "16": {
+        "area_mm2_per_unit": 0.0011351829016719244,
+        "energy_pj_per_conversion": 12.023475703038216,
+        "latency_ns_per_conversion": 0.9017481918972974
+      }
+    },
+    "digital": {
+      "attention": {
+        "energy_pj_per_mac": 5.9854,
+        "latency_ns_per_mac": 2.08
+      },
+      "digital_overhead_area_mm2_per_layer": 0.022741,
+      "elementwise": {
+        "energy_pj_per_mac": 3.6208,
+        "latency_ns_per_mac": 2.05
+      },
+      "kv_cache": {
+        "energy_pj_per_mac": 10.2172,
+        "latency_ns_per_mac": 2.13
+      },
+      "softmax": {
+        "energy_pj_per_mac": 3.4208,
+        "latency_ns_per_mac": 2.08
+      }
+    },
+    "memory": {
+      "fabric": {
+        "area_mm2": 0.01464,
+        "read_bandwidth_GBps": 16.0,
+        "read_energy_pj_per_byte": 0.08246875,
+        "read_latency_ns": 2.0,
+        "write_bandwidth_GBps": 16.0,
+        "write_energy_pj_per_byte": 0.08246875,
+        "write_latency_ns": 2.0
+      },
+      "hbm": {
+        "area_mm2": 5916.6,
+        "read_bandwidth_GBps": 256.0,
+        "read_energy_pj_per_byte": 28.571428571428573,
+        "read_latency_ns": 29.634600163,
+        "write_bandwidth_GBps": 256.0,
+        "write_energy_pj_per_byte": 28.571428571428573,
+        "write_latency_ns": 29.634600163
+      },
+      "sram": {
+        "area_mm2": 18.5478,
+        "capacity_bytes": 2097152,
+        "read_bandwidth_GBps": 22.09227667815005,
+        "read_energy_pj_per_byte": 16.65390625,
+        "read_latency_ns": 3.80895,
+        "write_bandwidth_GBps": 22.09227667815005,
+        "write_energy_pj_per_byte": 18.19015625,
+        "write_latency_ns": 3.80895
+      },
+      "attention_cim_sram": {
+        "area_mm2": 18.5478,
+        "capacity_bytes": 2097152,
+        "read_bandwidth_GBps": 22.09227667815005,
+        "read_energy_pj_per_byte": 16.65390625,
+        "read_latency_ns": 3.80895,
+        "write_bandwidth_GBps": 22.09227667815005,
+        "write_energy_pj_per_byte": 18.19015625,
+        "write_latency_ns": 3.80895
+      }
+    },
+    "soc": {
+      "buffers_add": {
+        "energy_pj_per_op": 0.709,
+        "latency_ns_per_op": 2.0,
+        "area_mm2_per_unit": 0.000779
+      },
+      "control": {
+        "energy_pj_per_token": 0.1178,
+        "latency_ns_per_token": 1.96,
+        "energy_pj_per_burst": 0.7604,
+        "latency_ns_per_burst": 1.85
+      },
+      "verify_setup": {
+        "energy_pj_per_burst": 0.1724,
+        "latency_ns_per_burst": 1.99
+      },
+      "attention_cim_mac_area_mm2_per_unit": 0.00428
+    },
+    "source_map": {
+      "adc.*": "neurosim (65nm, MLSA+VSA sweep): ../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM main output swept with levelOutput=2^bits for bits 1..16; normalized as area_mm2_per_unit=chip_adc_area_um2/(32*1e6), energy_pj_per_conversion=chip_adc_energy_pj/4096, latency_ns_per_conversion=chip_adc_latency_ns/256",
+      "array.area_mm2_per_array": "neurosim (65nm): ../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM main output (Chip total CIM array area) divided by modeled array count",
+      "array.area_mm2_per_weight": "neurosim (65nm): ../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM main output (Chip total CIM array area) with synthetic layer weight count",
+      "array.arrays_per_weight": "design-assumption: each logical weight uses 4 cells in 4 arrays",
+      "array.energy_pj_per_activation": "science-paper: reference/science.adi9405_sm.pdf V^2/R*t derivation (0.05V, 10kOhm, 10ns)",
+      "array.latency_ns_per_activation": "science-paper: reference/science.adi9405_sm.pdf (10 ns per VMM)",
+      "analog_periphery.tia.*": "neurosim-proxy (65nm): ADC bucket split from ../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM main output",
+      "analog_periphery.snh.*": "neurosim-proxy (65nm): ADC bucket split from ../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM main output",
+      "analog_periphery.io_buffers.*": "absorbed-into-dac: packed into dac.* NeuroSim-derived DAC-like path to avoid double counting",
+      "analog_periphery.mux.*": "neurosim-proxy (65nm): output-side mux split restored from Other-periphery bucket; kept separate from dac.* to match ADC routing boundary",
+      "analog_periphery.subarray_switches.*": "absorbed-into-dac: packed into dac.* NeuroSim-derived DAC-like path to avoid double counting",
+      "analog_periphery.write_drivers.*": "absorbed-into-dac: packed into dac.* NeuroSim-derived DAC-like path to avoid double counting",
+      "dac.*": "neurosim-packed-dac (65nm): sweep numBitInput=1..16 using ../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM main with /tmp/ns_*_fill2 inputs; packed DAC-like latency/energy from (OtherPeriphery - buffer - IC), then minus restored mux proxy to avoid double counting; area similarly minus mux area proxy",
+      "memory.sram.*": "cacti: ../cacti with reference/cacti/science_adi9405_v1_sram.cfg (cache type=ram, 2MiB, 64B block, 65nm); converted read/write nJ per access to pJ/byte by dividing by 64B; bandwidth from block_size/cycle_time; area from data-array area; reserved for the speculative KV SRAM buffer path",
+      "memory.attention_cim_sram.*": "cacti-proxy: same CACTI SRAM profile as memory.sram, but used as a separate local-attention SRAM-CIM dynamic/area model so QK/PV SRAM energy is not conflated with the KV buffer role",
+      "memory.fabric.*": "design-compiler: reference/final_ppa_summary.csv row memory_fabric_axi_dma; area_mm2 from Area(mm2), latency_ns from Delay(ns); energy_pj_per_byte from Energy(pJ/cycle)/(DATA_W/8) with DATA_W=256 from reference/dc_rtl/memory_fabric_axi_dma.v; bandwidth_GBps=(DATA_W/8)/Delay(ns)",
+      "memory.hbm.area_mm2": "cacti-dram-proxy (8GiB profile): ../cacti with reference/cacti/science_adi9405_v1_dram.cfg (cache type=main memory, comm-dram cell, 2GiB proxy, 64B block, 65nm); area scaled 4x from 2GiB CACTI data-array area to represent 8GiB capacity",
+      "memory.hbm.read_energy_pj_per_byte": "science-paper assumption: reference/science.adi9405_sm.pdf comparison assumption 35 GB/s/W, converted as 1000/35 pJ per byte",
+      "memory.hbm.write_energy_pj_per_byte": "science-paper assumption: reference/science.adi9405_sm.pdf comparison assumption 35 GB/s/W, using the same per-byte energy prior for writes",
+      "memory.hbm.read_bandwidth_GBps": "ramulator2 (HBM2 config): derived from ../ramulator2/src/dram/impl/HBM2.cpp and reference/ramulator2/hbm2_read.yaml as channel_count(8) * pseudochannels_per_channel(2) * channel_width_bits(64)/8 * data_rate(2000 MT/s)/1000 = 256 GB/s peak",
+      "memory.hbm.write_bandwidth_GBps": "ramulator2 (HBM2 config): derived from ../ramulator2/src/dram/impl/HBM2.cpp and reference/ramulator2/hbm2_write.yaml using the same 256 GB/s peak interface bandwidth",
+      "memory.hbm.read_latency_ns": "ramulator2 (HBM2): weighted average of avg_read_latency_0..7 from reference/ramulator2/hbm2_read.out.yaml multiplied by tCK=1ns",
+      "memory.hbm.write_latency_ns": "ramulator2-derived assumption: set equal to read latency because Generic controller exports avg_read_latency only (no avg_write_latency stat)",
+      "leakage_power.arrays_nw": "neurosim (65nm): analog-only share of chip leakage power from ../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM main output (reference/neurosim/science_adi9405_v1_neurosim_65nm_fill2.out.txt), allocated by area share",
+      "leakage_power.adc_*_nw": "neurosim (65nm): ADC share of analog-only chip leakage power from NeuroSim fill2 output, split equally into draft/residual",
+      "leakage_power.tia/snh_nw": "neurosim-proxy (65nm): remaining other-periphery share of analog-only chip leakage power from NeuroSim fill2 output after packed-DAC absorption",
+      "leakage_power.sram_nw": "legacy aggregate SRAM leakage field kept at 0.0 after splitting the KV SRAM buffer from the attention-local SRAM-CIM role",
+      "leakage_power.kv_sram_nw": "cacti-sram (2MiB profile): Total leakage power 2520.84 mW converted to 2520840000 nW for the memory.sram KV-buffer macro",
+      "leakage_power.attention_cim_sram_nw": "explicit total attention-local SRAM-CIM leakage override; omitted in this library so the estimator derives leakage by scaling the CACTI KV SRAM leakage density by model-dependent attention_cim_sram area",
+      "leakage_power.hbm_nw": "cacti-dram-proxy (8GiB profile): ../cacti with reference/cacti/science_adi9405_v1_dram.cfg; uses 2GiB \"Total leakage power of a bank (mW)\" scaled by 4x for 8GiB then converted to nW",
+      "digital.attention.*": "design-compiler: reference/final_ppa_summary.csv row attention_cim_mac; energy_pj_per_mac from Energy(pJ/cycle), latency_ns_per_mac from Delay(ns), assuming 1 op/cycle",
+      "digital.softmax.*": "design-compiler: reference/final_ppa_summary.csv row softmax_unit; energy/latency mapped as per-op (1 op/cycle assumption)",
+      "digital.elementwise.*": "design-compiler: reference/final_ppa_summary.csv row ffn_elementwise_unit; quantize_dequantize is not modeled as a standalone block in the current SRAM-CIM backend",
+      "digital.kv_cache.*": "design-compiler: reference/final_ppa_summary.csv row kv_cache_datapath; energy/latency mapped as per-op (1 op/cycle assumption)",
+      "digital.digital_overhead_area_mm2_per_layer": "design-compiler: sum of module areas in reference/final_ppa_summary.csv excluding attention_cim_mac (softmax, ffn_elementwise, kv_cache_datapath, quantize_dequantize, buffers_add, control_scheduler, verify_setup, dma_descriptor_setup)",
+      "soc.attention_cim_mac_area_mm2_per_unit": "design-compiler: reference/final_ppa_summary.csv row attention_cim_mac Area(mm2)",
+      "soc.buffers_add.*": "design-compiler: reference/final_ppa_summary.csv row buffers_add_unit only; modeled as the post-ADC adder/accumulator rather than a folded buffer+quantize block",
+      "soc.control.*": "design-compiler: reference/final_ppa_summary.csv; token terms from control_scheduler_unit, burst terms from dma_descriptor_setup_unit",
+      "soc.verify_setup.*": "design-compiler: reference/final_ppa_summary.csv row verify_setup_unit mapped to per-burst setup energy/latency",
+      "leakage_power.attention_engine_nw": "design-compiler: reference/final_ppa_summary.csv row attention_cim_mac Leakage(nW)",
+      "leakage_power.softmax_unit_nw": "design-compiler: reference/final_ppa_summary.csv row softmax_unit Leakage(nW)",
+      "leakage_power.elementwise_unit_nw": "design-compiler: reference/final_ppa_summary.csv row ffn_elementwise_unit Leakage(nW)",
+      "leakage_power.kv_cache_nw": "design-compiler: reference/final_ppa_summary.csv row kv_cache_datapath Leakage(nW)",
+      "leakage_power.buffers_add_nw": "design-compiler: reference/final_ppa_summary.csv row buffers_add_unit only",
+      "leakage_power.control_nw": "design-compiler: reference/final_ppa_summary.csv; control_scheduler_unit + verify_setup_unit + dma_descriptor_setup_unit leakage folded into control_nw",
+      "leakage_power.dac_nw": "derived-neurosim-packed-dac: prior packed dac_nw minus restored mux_nw (mux kept as separate output-side routing block)",
+      "leakage_power.io_buffers_nw": "absorbed-into-dac: set to 0.0 to avoid double counting with leakage_power.dac_nw",
+      "leakage_power.mux_nw": "neurosim-proxy (65nm): restored output-side mux leakage split from analog-only chip leakage share",
+      "leakage_power.subarray_switches_nw": "absorbed-into-dac: set to 0.0 to avoid double counting with leakage_power.dac_nw",
+      "leakage_power.write_drivers_nw": "absorbed-into-dac: set to 0.0 to avoid double counting with leakage_power.dac_nw",
+      "leakage_power.fabric_nw": "design-compiler: reference/final_ppa_summary.csv row memory_fabric_axi_dma Leakage(nW)"
+    },
+    "source_notes": {
+      "neurosim_run_used": "./main /tmp/ns_net_fill2.csv 1 1 128 128 /tmp/ns_w_fill2.csv /tmp/ns_i_fill2.csv",
+      "neurosim_technode_nm": 65,
+      "neurosim_output_used": "reference/neurosim/science_adi9405_v1_neurosim_65nm_fill2.out.txt",
+      "neurosim_adc_sweep_mode": "MLSA+VSA (SARADC=false, currentMode=false), levelOutput=2^bits for bits 1..16",
+      "neurosim_adc_sweep_output": "reference/neurosim/science_adi9405_v1_neurosim_65nm_adc_sweep_mlsa_vsa.json",
+      "neurosim_repo": "../DNN_NeuroSim_V1.4/Inference_pytorch/NeuroSIM",
+      "cacti_repo": "../cacti",
+      "cacti_runs_used": [
+        "./cacti -infile reference/cacti/science_adi9405_v1_sram.cfg",
+        "./cacti -infile reference/cacti/science_adi9405_v1_dram.cfg"
+      ],
+      "cacti_configs_used": [
+        "reference/cacti/science_adi9405_v1_sram.cfg",
+        "reference/cacti/science_adi9405_v1_dram.cfg"
+      ],
+      "cacti_outputs_used": [
+        "reference/cacti/science_adi9405_v1_sram.out.txt",
+        "reference/cacti/science_adi9405_v1_dram.out.txt"
+      ],
+      "cacti_hbm_capacity_profile": "8GiB target via 2GiB CACTI proxy (4x area scaling due CACTI size limit in this build)",
+      "target_models": [
+        "qwen3-0.6b",
+        "qwen3-1.7b",
+        "llama-3.2-1b"
+      ],
+      "paper_refs": [
+        "reference/Programming memristor arrays with arbitrarily high precision for analog computing  Science.pdf",
+        "reference/science.adi9405_sm.pdf"
+      ],
+      "ramulator2_repo": "../ramulator2",
+      "ramulator2_build_command": "cd ../ramulator2 && mkdir -p build && cd build && cmake .. && make -j",
+      "ramulator2_runs_used": [
+        "../ramulator2/build/ramulator2 -f reference/ramulator2/hbm2_read.yaml",
+        "../ramulator2/build/ramulator2 -f reference/ramulator2/hbm2_write.yaml"
+      ],
+      "ramulator2_configs_used": [
+        "reference/ramulator2/hbm2_read.yaml",
+        "reference/ramulator2/hbm2_write.yaml"
+      ],
+      "ramulator2_outputs_used": [
+        "reference/ramulator2/hbm2_read.out.yaml",
+        "reference/ramulator2/hbm2_write.out.yaml"
+      ],
+      "ramulator2_hbm2_tx_bytes": 16,
+      "ramulator2_hbm2_tck_ns": 1.0,
+      "ramulator2_hbm2_weighted_avg_read_latency_cycles": 29.634600163,
+      "ramulator2_hbm2_compat_notes": [
+        "Patched ../ramulator2/src/dram_controller/impl/refresh/all_bank_refresh.cpp to tolerate DRAM models without rank level.",
+        "Used OpenRowPolicy in HBM2 configs because ClosedRowPolicy requires rank and close-row request unsupported by HBM2 model in this repo.",
+        "HBM2/HBM3 models in this Ramulator2 revision do not expose DRAMPower energy statistics; HBM dynamic energy uses the paper's 35 GB/s/W assumption while leakage remains from the CACTI capacity proxy.",
+        "Do not derive HBM bandwidth from the tiny sequential test traces; use the configured HBM2 interface geometry and rate from the Ramulator2 model."
+      ],
+      "ramulator2_hbm2_peak_bandwidth_GBps": 256.0,
+      "leakage_derivation": "Schema stores leakage in nW. CACTI leakage converted from mW to nW. NeuroSim leakage (uW) converted to nW.",
+      "dc_csv_used": "reference/final_ppa_summary.csv",
+      "dc_mapping_assumptions": [
+        "Energy(pJ/cycle) is mapped to per-op energy with 1 operation per cycle assumption.",
+        "Delay(ns) is used as per-op latency proxy.",
+        "quantize_dequantize_unit is not modeled as a standalone block in the current SRAM-CIM backend.",
+        "verify_setup_unit leakage is folded into leakage_power.control_nw because schema has no standalone verify_setup leakage field.",
+        "dma_descriptor_setup_unit is mapped to soc.control.*_per_burst; memory_fabric_axi_dma uses DATA_W=256 for per-byte and bandwidth conversion."
+      ],
+      "neurosim_dac_sweep_mode": "packed-DAC sweep (MLSA default in repo): numBitInput=bits 1..16 with fixed synapseBit=1, subarray=128x128, /tmp/ns_net_fill2.csv + /tmp/ns_w_fill2.csv + /tmp/ns_i_fill2.csv",
+      "neurosim_dac_sweep_output": "reference/neurosim/science_adi9405_v1_neurosim_65nm_dac_sweep_packed.json",
+      "neurosim_dac_sweep_outputs_txt_pattern": "reference/neurosim/science_adi9405_v1_neurosim_65nm_dac{bits}b_packed.out.txt",
+      "neurosim_dac_packing_rule": "packed_dac_energy=OtherPeripheryEnergy-bufferEnergy-icEnergy; packed_dac_latency=OtherPeripheryLatency-bufferLatency-icLatency; packed_dac_area=OtherPeripheryArea",
+      "neurosim_dac_normalization": {
+        "area_denominator_units": 128,
+        "energy_denominator_conversions": 4096,
+        "latency_denominator_ops": 256
+      },
+      "neurosim_dac_mux_split": "Mux is treated as ADC-side/output routing, not DAC. Applied fixed mux proxy subtraction from dac.* and moved mux leakage back to leakage_power.mux_nw.",
+      "dc_fabric_mapping": {
+        "module": "memory_fabric_axi_dma",
+        "data_width_bits": 256,
+        "bytes_per_cycle": 32.0,
+        "energy_pj_per_byte_formula": "Energy(pJ/cycle)/(DATA_W/8)",
+        "bandwidth_gbps_formula": "(DATA_W/8)/Delay(ns)"
+      },
+      "dc_control_burst_mapping": {
+        "module": "dma_descriptor_setup_unit",
+        "maps_to": [
+          "soc.control.energy_pj_per_burst",
+          "soc.control.latency_ns_per_burst"
+        ],
+        "energy_source": "Energy(pJ/cycle)",
+        "latency_source": "Delay(ns)"
+      }
+    },
+    "leakage_power": {
+      "arrays_nw": 91.12174474446854,
+      "dac_nw": 251.4134112694286,
+      "adc_draft_nw": 32.20902527793195,
+      "adc_residual_nw": 32.20902527793195,
+      "tia_nw": 3.915587264949687,
+      "snh_nw": 3.915587264949687,
+      "mux_nw": 7.486772072025123,
+      "io_buffers_nw": 0.0,
+      "subarray_switches_nw": 0.0,
+      "write_drivers_nw": 0.0,
+      "attention_engine_nw": 62.789,
+      "softmax_unit_nw": 40.4176,
+      "elementwise_unit_nw": 48.6942,
+      "kv_cache_nw": 109.9762,
+      "buffers_add_nw": 82.1292,
+      "control_nw": 32.677099999999996,
+      "sram_nw": 0.0,
+      "kv_sram_nw": 2520840000.0,
+      "hbm_nw": 242635600.0,
+      "fabric_nw": 143.5084
+    }
+  }
+}

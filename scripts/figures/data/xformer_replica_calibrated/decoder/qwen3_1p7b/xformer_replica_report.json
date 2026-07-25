@@ -1,0 +1,68 @@
+{
+  "calibration": {
+    "name": "table_iv_bert_base_l512",
+    "reference_sequence_length": 512,
+    "sequence_block": 64,
+    "sequence_blocked_effective_tops_2op_per_mac": 98.64746213877551,
+    "sequence_blocked_latency_ms": 0.98,
+    "source": "X-Former Table IV, BERT-base GLUE sequence length 512",
+    "traditional_effective_tops_2op_per_mac": 12.175631347103273,
+    "traditional_latency_ms": 7.94
+  },
+  "generated_at": "2026-06-14T11:13:05.428152+00:00",
+  "model_knobs": {
+    "activation_bits": 12,
+    "d_ff": 6144,
+    "d_model": 2048,
+    "draft_policy": {
+      "default": {
+        "ffn": "draft",
+        "qkv": "draft",
+        "wo": "draft"
+      },
+      "per_layer": {}
+    },
+    "ffn_expansion": 4.0,
+    "ffn_type": "swiglu",
+    "n_heads": 16,
+    "n_kv_heads": 8,
+    "n_layers": 28,
+    "name": "qwen3-1.7b"
+  },
+  "notes": [
+    "This latency-only report first reproduces X-Former's published BERT-base sequence-512 latency by construction, then provides requested workloads under the selected approximation.",
+    "Encoder BERT points are reproduction targets; decoder points are only favorable scaling sanity checks unless stage-level decoder timing is enabled."
+  ],
+  "points": [
+    {
+      "context_length": 48,
+      "dataflow": "sequence_blocked",
+      "decode_tokens": 32,
+      "metrics": {
+        "effective_tops_2op_per_mac": 98.64746213877551,
+        "latency_ms": 0.9190435680591483,
+        "latency_ms_per_token": 0.028720111501848385,
+        "sequences_per_s": null,
+        "tokens_per_s": 34818.80632446853
+      },
+      "notes": [
+        "Decoder latency is a first-order upper-bound scaling from BERT-calibrated X-Former effective throughput; it is not a stage-level decoder timing extension.",
+        "KV-cache movement is not charged, so this should only be used as a favorable sanity check until a stage-level X-Former decoder timing model is implemented."
+      ],
+      "sequence_block": null,
+      "sequence_length": null,
+      "workload": {
+        "attention_pv_macs": 116523008.0,
+        "attention_qk_macs": 116523008.0,
+        "attention_softmax_ops": 910336.0,
+        "context_length": 48,
+        "decode_tokens": 32,
+        "linear_macs": 45097156608.0,
+        "model": "qwen3-1.7b",
+        "total_macs": 45330202624.0,
+        "total_ops_2op_per_mac_plus_softmax": 90661315584.0
+      },
+      "workload_type": "decoder"
+    }
+  ]
+}

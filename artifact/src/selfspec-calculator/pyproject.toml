@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "selfspec-calculator"
+version = "0.1.0"
+description = "Self-speculating analog inference performance (PPA) calculator"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.6",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+ppa-calculator = "selfspec_calculator.cli:main"
+ppa-k-sweep = "selfspec_calculator.k_sweep_cli:main"
+ppa-batch-inputs = "selfspec_calculator.batch_inputs_cli:main"
+ppa-sota-baselines = "selfspec_calculator.sota_baselines_cli:main"
+ppa-hyflexpim = "selfspec_calculator.hyflexpim_cli:main"
+ppa-encoder = "selfspec_calculator.encoder_cli:main"
+ppa-xformer-replica = "selfspec_calculator.xformer_replica_cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+selfspec_calculator = ["libraries/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

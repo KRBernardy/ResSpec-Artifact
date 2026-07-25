@@ -1,0 +1,306 @@
+{
+  "best_by_prompt_length": [
+    {
+      "best_throughput": {
+        "baseline": {
+          "energy_pj_per_token": 2381998598.0900097,
+          "latency_ns_per_token": 8088207.582961605,
+          "throughput_tokens_per_s": 123.63678722917206,
+          "tokens_per_joule": 419.8155283558284
+        },
+        "expected_accepted_tokens": 4.682269866688328,
+        "expected_committed_tokens": 5.682269866688328,
+        "k": 6,
+        "l_prompt": 64,
+        "speculative": {
+          "energy_pj_per_token": 1836274066.4827147,
+          "latency_ns_per_token": 3967875.953782802,
+          "throughput_tokens_per_s": 252.02400771794368,
+          "tokens_per_joule": 544.5810177537642
+        },
+        "synthetic_histogram": {
+          "4": 0.317730133311672,
+          "5": 0.682269866688328
+        },
+        "throughput_speedup_vs_baseline": 2.038422490312646,
+        "tokens_per_joule_speedup_vs_baseline": 1.2971912208358969
+      },
+      "best_tokens_per_joule": {
+        "baseline": {
+          "energy_pj_per_token": 2381998598.0900097,
+          "latency_ns_per_token": 8088207.582961605,
+          "throughput_tokens_per_s": 123.63678722917206,
+          "tokens_per_joule": 419.8155283558284
+        },
+        "expected_accepted_tokens": 2.7087245080546962,
+        "expected_committed_tokens": 3.7087245080546962,
+        "k": 3,
+        "l_prompt": 64,
+        "speculative": {
+          "energy_pj_per_token": 1716989163.2761986,
+          "latency_ns_per_token": 4121644.5874453117,
+          "throughput_tokens_per_s": 242.62159892340998,
+          "tokens_per_joule": 582.4148581647966
+        },
+        "synthetic_histogram": {
+          "2": 0.2912754919453038,
+          "3": 0.7087245080546962
+        },
+        "throughput_speedup_vs_baseline": 1.9623738562025939,
+        "tokens_per_joule_speedup_vs_baseline": 1.3873113756553372
+      },
+      "l_prompt": 64
+    }
+  ],
+  "generated_at": "2026-04-07T03:51:50.146552+00:00",
+  "paths": {
+    "hardware": "examples/hardware_hyflexpim_song_2025.yaml",
+    "model": "historical/examples/model_llama3_2_1b.yaml",
+    "stats": "inputs/.tmp_refined_llama3p2_1b_hyflexpim_verify10_20260407_markedexact_predexact_rerun1/k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+  },
+  "points": [
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 0.931494496588783,
+      "expected_committed_tokens": 1.931494496588783,
+      "k": 1,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 1916125467.491785,
+        "latency_ns_per_token": 5424891.31195025,
+        "throughput_tokens_per_s": 184.33549033455193,
+        "tokens_per_joule": 521.8864928031062
+      },
+      "synthetic_histogram": {
+        "0": 0.06850550341121697,
+        "1": 0.931494496588783
+      },
+      "throughput_speedup_vs_baseline": 1.4909437107328687,
+      "tokens_per_joule_speedup_vs_baseline": 1.2431328942191109
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 1.8339544571923427,
+      "expected_committed_tokens": 2.833954457192343,
+      "k": 2,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 1774885482.8456676,
+        "latency_ns_per_token": 4544481.105404269,
+        "throughput_tokens_per_s": 220.0471245904854,
+        "tokens_per_joule": 563.4166314756845
+      },
+      "synthetic_histogram": {
+        "1": 0.16604554280765726,
+        "2": 0.8339544571923427
+      },
+      "throughput_speedup_vs_baseline": 1.779786821721661,
+      "tokens_per_joule_speedup_vs_baseline": 1.3420576263156763
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 2.7087245080546962,
+      "expected_committed_tokens": 3.7087245080546962,
+      "k": 3,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 1716989163.2761986,
+        "latency_ns_per_token": 4121644.5874453117,
+        "throughput_tokens_per_s": 242.62159892340998,
+        "tokens_per_joule": 582.4148581647966
+      },
+      "synthetic_histogram": {
+        "2": 0.2912754919453038,
+        "3": 0.7087245080546962
+      },
+      "throughput_speedup_vs_baseline": 1.9623738562025939,
+      "tokens_per_joule_speedup_vs_baseline": 1.3873113756553372
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 3.397894798920226,
+      "expected_committed_tokens": 4.397894798920226,
+      "k": 4,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 1754104143.639023,
+        "latency_ns_per_token": 4024589.93561139,
+        "throughput_tokens_per_s": 248.47251918799185,
+        "tokens_per_joule": 570.0915784426708
+      },
+      "synthetic_histogram": {
+        "3": 0.602105201079774,
+        "4": 0.39789479892022594
+      },
+      "throughput_speedup_vs_baseline": 2.0096973138538887,
+      "tokens_per_joule_speedup_vs_baseline": 1.3579573406333625
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 4.0012489983912465,
+      "expected_committed_tokens": 5.0012489983912465,
+      "k": 5,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 1813489983.0224857,
+        "latency_ns_per_token": 4022972.8699264107,
+        "throughput_tokens_per_s": 248.57239467744466,
+        "tokens_per_joule": 551.4229520768193
+      },
+      "synthetic_histogram": {
+        "4": 0.9987510016087535,
+        "5": 0.0012489983912464808
+      },
+      "throughput_speedup_vs_baseline": 2.010505127545033,
+      "tokens_per_joule_speedup_vs_baseline": 1.3134886988016383
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 4.682269866688328,
+      "expected_committed_tokens": 5.682269866688328,
+      "k": 6,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 1836274066.4827147,
+        "latency_ns_per_token": 3967875.953782802,
+        "throughput_tokens_per_s": 252.02400771794368,
+        "tokens_per_joule": 544.5810177537642
+      },
+      "synthetic_histogram": {
+        "4": 0.317730133311672,
+        "5": 0.682269866688328
+      },
+      "throughput_speedup_vs_baseline": 2.038422490312646,
+      "tokens_per_joule_speedup_vs_baseline": 1.2971912208358969
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 4.9498580168191815,
+      "expected_committed_tokens": 5.9498580168191815,
+      "k": 7,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 1984397597.7165236,
+        "latency_ns_per_token": 4198366.056296932,
+        "throughput_tokens_per_s": 238.18790133846167,
+        "tokens_per_joule": 503.93126919258276
+      },
+      "synthetic_histogram": {
+        "4": 0.05014198318081853,
+        "5": 0.9498580168191815
+      },
+      "throughput_speedup_vs_baseline": 1.9265131897754564,
+      "tokens_per_joule_speedup_vs_baseline": 1.2003635767504515
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 5.462610623672893,
+      "expected_committed_tokens": 6.462610623672893,
+      "k": 8,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 2040820438.2697413,
+        "latency_ns_per_token": 4242760.479460734,
+        "throughput_tokens_per_s": 235.69560545333982,
+        "tokens_per_joule": 489.9990127734241
+      },
+      "synthetic_histogram": {
+        "5": 0.5373893763271074,
+        "6": 0.46261062367289263
+      },
+      "throughput_speedup_vs_baseline": 1.90635498329843,
+      "tokens_per_joule_speedup_vs_baseline": 1.167176961491785
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 5.986771007410995,
+      "expected_committed_tokens": 6.986771007410995,
+      "k": 9,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 2086827200.9033906,
+        "latency_ns_per_token": 4274567.316897352,
+        "throughput_tokens_per_s": 233.94180647173408,
+        "tokens_per_joule": 479.1963606603836
+      },
+      "synthetic_histogram": {
+        "5": 0.013228992589004562,
+        "6": 0.9867710074109954
+      },
+      "throughput_speedup_vs_baseline": 1.892169893076416,
+      "tokens_per_joule_speedup_vs_baseline": 1.1414450593028684
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 2381998598.0900097,
+        "latency_ns_per_token": 8088207.582961605,
+        "throughput_tokens_per_s": 123.63678722917206,
+        "tokens_per_joule": 419.8155283558284
+      },
+      "expected_accepted_tokens": 6.382212880311178,
+      "expected_committed_tokens": 7.382212880311178,
+      "k": 10,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 2164673475.5132637,
+        "latency_ns_per_token": 4377823.3726884015,
+        "throughput_tokens_per_s": 228.42401688442368,
+        "tokens_per_joule": 461.9634375863043
+      },
+      "synthetic_histogram": {
+        "6": 0.6177871196888223,
+        "7": 0.3822128803111777
+      },
+      "throughput_speedup_vs_baseline": 1.8475408654951453,
+      "tokens_per_joule_speedup_vs_baseline": 1.1003962606994184
+    }
+  ],
+  "prompt_lengths": [
+    64
+  ]
+}

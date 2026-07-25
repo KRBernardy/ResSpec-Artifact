@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "acceptance_rate": 0.6949481865284974,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=6029.12us/tok; thr=165.86 tok/s; tok/J=470.34; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 1,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.583947583947584,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=5701.68us/tok; thr=175.39 tok/s; tok/J=447.13; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 2,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.4876314162028448,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=5890.92us/tok; thr=169.75 tok/s; tok/J=403.62; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.42347956131605186,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=6185.52us/tok; thr=161.67 tok/s; tok/J=365.81; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.37590618336886994,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=6537.30us/tok; thr=152.97 tok/s; tok/J=333.45; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 5,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.3277295733911786,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=7076.61us/tok; thr=141.31 tok/s; tok/J=299.16; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 6,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.2803379416282642,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=7820.08us/tok; thr=127.88 tok/s; tok/J=264.39; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 7,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.2560240963855422,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=8315.24us/tok; thr=120.26 tok/s; tok/J=243.81; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 8,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.22984267453294002,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=8972.69us/tok; thr=111.45 tok/s; tok/J=222.21; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 9,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.22258440046565772,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=9215.24us/tok; thr=108.52 tok/s; tok/J=213.27; area=1689.39mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8659058487874465,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=5486.15us/tok; thr=182.28 tok/s; tok/J=516.79; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 1,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8100198412698413,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4731.16us/tok; thr=211.36 tok/s; tok/J=538.93; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 2,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7685984381422113,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4404.85us/tok; thr=227.02 tok/s; tok/J=540.03; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7031468531468531,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4389.06us/tok; thr=227.84 tok/s; tok/J=515.91; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6535603715170278,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4431.40us/tok; thr=225.66 tok/s; tok/J=492.39; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 5,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6327054794520548,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4398.76us/tok; thr=227.34 tok/s; tok/J=481.84; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 6,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.5770609318996416,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4621.38us/tok; thr=216.39 tok/s; tok/J=447.99; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 7,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.5518642447418738,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4706.86us/tok; thr=212.46 tok/s; tok/J=431.35; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 8,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.5350462023890016,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4761.80us/tok; thr=210.00 tok/s; tok/J=419.38; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 9,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.5139240506329114,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4870.79us/tok; thr=205.31 tok/s; tok/J=404.20; area=1719.91mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9132665406370019,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=5368.47us/tok; thr=186.27 tok/s; tok/J=528.00; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 1,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8739349780957424,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4536.31us/tok; thr=220.44 tok/s; tok/J=562.40; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 2,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8472834652276511,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4140.65us/tok; thr=241.51 tok/s; tok/J=575.24; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7935991558688011,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4041.88us/tok; thr=247.41 tok/s; tok/J=561.29; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7503301287059467,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4016.65us/tok; thr=248.96 tok/s; tok/J=544.54; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 5,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.724714618224751,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=3983.62us/tok; thr=251.03 tok/s; tok/J=533.56; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 6,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6485502167767514,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4247.74us/tok; thr=235.42 tok/s; tok/J=488.96; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 7,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6371966750327034,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4225.39us/tok; thr=236.66 tok/s; tok/J=482.19; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 8,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6162609921654352,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4277.79us/tok; thr=233.77 tok/s; tok/J=468.60; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 9,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.5867314529248968,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=4404.88us/tok; thr=227.02 tok/s; tok/J=448.74; area=1766.72mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9234996180024496,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=5375.79us/tok; thr=186.02 tok/s; tok/J=527.07; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 1,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.914092613211556,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=4456.29us/tok; thr=224.40 tok/s; tok/J=573.19; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 2,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8784636031515269,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=4091.05us/tok; thr=244.44 tok/s; tok/J=583.76; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8308463475996172,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=3966.44us/tok; thr=252.12 tok/s; tok/J=574.17; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8011389972567506,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=3881.73us/tok; thr=257.62 tok/s; tok/J=566.19; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 5,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.77905555979197,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=3827.69us/tok; thr=261.25 tok/s; tok/J=558.43; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 6,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6912626123882862,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=4112.96us/tok; thr=243.13 tok/s; tok/J=508.20; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 7,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6703305293232511,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=4136.13us/tok; thr=241.77 tok/s; tok/J=496.03; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 8,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6498667326602572,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=4179.57us/tok; thr=239.26 tok/s; tok/J=483.20; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 9,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6287176332916116,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=4245.79us/tok; thr=235.53 tok/s; tok/J=469.24; area=1906.16mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.931494496588783,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=5424.89us/tok; thr=184.34 tok/s; tok/J=521.89; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 1,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9169772285961714,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4544.48us/tok; thr=220.05 tok/s; tok/J=563.42; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 2,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9029081693515654,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4121.64us/tok; thr=242.62 tok/s; tok/J=582.41; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8494736997300565,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4024.59us/tok; thr=248.47 tok/s; tok/J=570.09; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8002497996782493,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4022.97us/tok; thr=248.57 tok/s; tok/J=551.42; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 5,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7803783111147213,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=3967.88us/tok; thr=252.02 tok/s; tok/J=544.58; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 6,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7071225738313116,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4198.37us/tok; thr=238.19 tok/s; tok/J=503.93; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 7,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6828263279591116,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4242.76us/tok; thr=235.70 tok/s; tok/J=490.00; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 8,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6651967786012217,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4274.57us/tok; thr=233.94 tok/s; tok/J=479.20; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 9,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6382212880311178,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4377.82us/tok; thr=228.42 tok/s; tok/J=461.96; area=2064.89mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_predexactadc8_verify12_draftdac8_k1to10_s100.json"
+    }
+  ]
+}

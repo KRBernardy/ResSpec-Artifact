@@ -1,0 +1,18 @@
+{
+  "model.pth": {
+    "loss": 10.061557817459107,
+    "ppl": 23424.96875
+  },
+  "model_wikitext_noise_ft_rel10_write_cons_step400.pth": {
+    "loss": 3.6884706139564516,
+    "ppl": 39.98365020751953
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_klmix_lr5e6_t2_step25.pth": {
+    "loss": 9.451109218597413,
+    "ppl": 12722.265625
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_klmix_lr5e6_t2_step50.pth": {
+    "loss": 9.196438550949097,
+    "ppl": 9861.9462890625
+  }
+}

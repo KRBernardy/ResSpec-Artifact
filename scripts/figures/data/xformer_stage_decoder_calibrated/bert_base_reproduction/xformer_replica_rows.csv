@@ -1,0 +1,3 @@
+workload_type,dataflow,sequence_length,context_length,decode_tokens,latency_ms,latency_ms_per_token,sequences_per_s,tokens_per_s,effective_tops_2op_per_mac,total_ops_2op_per_mac_plus_softmax,timing_model,stage_latencies_ms
+encoder,traditional,512,,,7.940000000000001,,125.94458438287153,,12.175631347103273,96674512896.0,effective_tops,{}
+encoder,sequence_blocked,512,,,0.98,,1020.4081632653061,,98.64746213877551,96674512896.0,effective_tops,{}

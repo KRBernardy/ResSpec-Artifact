@@ -1,0 +1,272 @@
+{
+  "calibration": {
+    "name": "table_iv_bert_base_l512",
+    "reference_sequence_length": 512,
+    "sequence_block": 64,
+    "sequence_blocked_effective_tops_2op_per_mac": 98.64746213877551,
+    "sequence_blocked_latency_ms": 0.98,
+    "source": "X-Former Table IV, BERT-base GLUE sequence length 512",
+    "traditional_effective_tops_2op_per_mac": 12.175631347103273,
+    "traditional_latency_ms": 7.94
+  },
+  "generated_at": "2026-06-14T11:13:04.104934+00:00",
+  "model_knobs": {
+    "activation_bits": 8,
+    "d_ff": 3072,
+    "d_model": 768,
+    "draft_policy": {
+      "default": {
+        "ffn": "draft",
+        "qkv": "draft",
+        "wo": "draft"
+      },
+      "per_layer": {}
+    },
+    "ffn_expansion": 4.0,
+    "ffn_type": "mlp",
+    "n_heads": 12,
+    "n_kv_heads": 12,
+    "n_layers": 12,
+    "name": "bert-base-xformer-workload"
+  },
+  "notes": [
+    "This latency-only report first reproduces X-Former's published BERT-base sequence-512 latency by construction, then provides requested workloads under the selected approximation.",
+    "Encoder BERT points are reproduction targets; decoder points are only favorable scaling sanity checks unless stage-level decoder timing is enabled."
+  ],
+  "points": [
+    {
+      "context_length": null,
+      "dataflow": "traditional",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 12.175631347103273,
+        "latency_ms": 0.9053510591565795,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 1104.5439113216423,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow."
+      ],
+      "sequence_block": null,
+      "sequence_length": 64,
+      "workload": {
+        "attention_pv_macs": 37748736.0,
+        "attention_qk_macs": 37748736.0,
+        "attention_softmax_ops": 589824.0,
+        "linear_macs": 5435817984.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": null,
+        "sequence_length": 64,
+        "total_macs": 5511315456.0,
+        "total_ops_2op_per_mac_plus_softmax": 11023220736.0
+      },
+      "workload_type": "encoder"
+    },
+    {
+      "context_length": null,
+      "dataflow": "sequence_blocked",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 98.64746213877551,
+        "latency_ms": 0.11174358160874658,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 8949.0598529529,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow."
+      ],
+      "sequence_block": 64,
+      "sequence_length": 64,
+      "workload": {
+        "attention_pv_macs": 37748736.0,
+        "attention_qk_macs": 37748736.0,
+        "attention_softmax_ops": 589824.0,
+        "linear_macs": 5435817984.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": 64,
+        "sequence_length": 64,
+        "total_macs": 5511315456.0,
+        "total_ops_2op_per_mac_plus_softmax": 11023220736.0
+      },
+      "workload_type": "encoder"
+    },
+    {
+      "context_length": null,
+      "dataflow": "traditional",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 12.175631347103273,
+        "latency_ms": 1.8356018156969935,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 544.7804591652638,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow."
+      ],
+      "sequence_block": null,
+      "sequence_length": 128,
+      "workload": {
+        "attention_pv_macs": 150994944.0,
+        "attention_qk_macs": 150994944.0,
+        "attention_softmax_ops": 2359296.0,
+        "linear_macs": 10871635968.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": null,
+        "sequence_length": 128,
+        "total_macs": 11173625856.0,
+        "total_ops_2op_per_mac_plus_softmax": 22349611008.0
+      },
+      "workload_type": "encoder"
+    },
+    {
+      "context_length": null,
+      "dataflow": "sequence_blocked",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 98.64746213877551,
+        "latency_ms": 0.22656042561499412,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 4413.833516094077,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow."
+      ],
+      "sequence_block": 64,
+      "sequence_length": 128,
+      "workload": {
+        "attention_pv_macs": 150994944.0,
+        "attention_qk_macs": 150994944.0,
+        "attention_softmax_ops": 2359296.0,
+        "linear_macs": 10871635968.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": 64,
+        "sequence_length": 128,
+        "total_macs": 11173625856.0,
+        "total_ops_2op_per_mac_plus_softmax": 22349611008.0
+      },
+      "workload_type": "encoder"
+    },
+    {
+      "context_length": null,
+      "dataflow": "traditional",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 12.175631347103273,
+        "latency_ms": 3.770802420929325,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 265.1955441763897,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow."
+      ],
+      "sequence_block": null,
+      "sequence_length": 256,
+      "workload": {
+        "attention_pv_macs": 603979776.0,
+        "attention_qk_macs": 603979776.0,
+        "attention_softmax_ops": 9437184.0,
+        "linear_macs": 21743271936.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": null,
+        "sequence_length": 256,
+        "total_macs": 22951231488.0,
+        "total_ops_2op_per_mac_plus_softmax": 45911900160.0
+      },
+      "workload_type": "encoder"
+    },
+    {
+      "context_length": null,
+      "dataflow": "sequence_blocked",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 98.64746213877551,
+        "latency_ms": 0.4654139008199921,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 2148.625123225035,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow."
+      ],
+      "sequence_block": 64,
+      "sequence_length": 256,
+      "workload": {
+        "attention_pv_macs": 603979776.0,
+        "attention_qk_macs": 603979776.0,
+        "attention_softmax_ops": 9437184.0,
+        "linear_macs": 21743271936.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": 64,
+        "sequence_length": 256,
+        "total_macs": 22951231488.0,
+        "total_ops_2op_per_mac_plus_softmax": 45911900160.0
+      },
+      "workload_type": "encoder"
+    },
+    {
+      "context_length": null,
+      "dataflow": "traditional",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 12.175631347103273,
+        "latency_ms": 7.940000000000001,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 125.94458438287153,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow.",
+        "This point is the primary X-Former Table IV reproduction target."
+      ],
+      "sequence_block": null,
+      "sequence_length": 512,
+      "workload": {
+        "attention_pv_macs": 2415919104.0,
+        "attention_qk_macs": 2415919104.0,
+        "attention_softmax_ops": 37748736.0,
+        "linear_macs": 43486543872.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": null,
+        "sequence_length": 512,
+        "total_macs": 48318382080.0,
+        "total_ops_2op_per_mac_plus_softmax": 96674512896.0
+      },
+      "workload_type": "encoder"
+    },
+    {
+      "context_length": null,
+      "dataflow": "sequence_blocked",
+      "decode_tokens": null,
+      "metrics": {
+        "effective_tops_2op_per_mac": 98.64746213877551,
+        "latency_ms": 0.98,
+        "latency_ms_per_token": null,
+        "sequences_per_s": 1020.4081632653061,
+        "tokens_per_s": null
+      },
+      "notes": [
+        "Latency is derived from X-Former's published BERT-base sequence-512 effective throughput for the selected dataflow.",
+        "This point is the primary X-Former Table IV reproduction target."
+      ],
+      "sequence_block": 64,
+      "sequence_length": 512,
+      "workload": {
+        "attention_pv_macs": 2415919104.0,
+        "attention_qk_macs": 2415919104.0,
+        "attention_softmax_ops": 37748736.0,
+        "linear_macs": 43486543872.0,
+        "model": "bert-base-xformer-workload",
+        "sequence_block": 64,
+        "sequence_length": 512,
+        "total_macs": 48318382080.0,
+        "total_ops_2op_per_mac_plus_softmax": 96674512896.0
+      },
+      "workload_type": "encoder"
+    }
+  ]
+}

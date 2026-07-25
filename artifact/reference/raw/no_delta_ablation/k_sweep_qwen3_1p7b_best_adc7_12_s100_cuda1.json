@@ -1,0 +1,291 @@
+{
+  "run_id": null,
+  "model": {
+    "checkpoint_path": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+    "draft_checkpoint_path": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+    "tokenizer_path": "checkpoints/Qwen/Qwen3-1.7B/tokenizer.json"
+  },
+  "dataset": {
+    "prompts_path": "out/wikitext103_test_prompts_300.txt",
+    "prompt_field": "prompt",
+    "limit": 100,
+    "shuffle": false,
+    "loaded_prompts": 100,
+    "prompt_length": 64
+  },
+  "knobs": {
+    "device": "cuda:0",
+    "draft_device": "cuda:0",
+    "max_new_tokens": 32,
+    "temperature": 0.0,
+    "top_k": 200,
+    "num_samples": 1,
+    "seed": 1234,
+    "attention_backend": "flex",
+    "read_noise_std": 0.0,
+    "draft_noise_std": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "draft_noise_level_stds": null,
+    "draft_noise_levels": null,
+    "draft_noise_seed": 1234,
+    "verify_adc_bits": 12,
+    "draft_adc_bits": 7,
+    "post_matmul_quant_bits": 0,
+    "draft_post_matmul_quant_bits": 0
+  },
+  "results_by_k": {
+    "2": {
+      "counts": [
+        16,
+        16,
+        896
+      ],
+      "total_bursts": 928,
+      "mean_accepted": 1.9482758620689655,
+      "acceptance_ratio": 0.9741379310344828,
+      "expected_committed_tokens_per_burst": 2.9482758620689653,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "3": {
+      "counts": [
+        9,
+        8,
+        9,
+        662
+      ],
+      "total_bursts": 688,
+      "mean_accepted": 2.9244186046511627,
+      "acceptance_ratio": 0.9748062015503876,
+      "expected_committed_tokens_per_burst": 3.9244186046511627,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "4": {
+      "counts": [
+        12,
+        9,
+        5,
+        10,
+        556
+      ],
+      "total_bursts": 592,
+      "mean_accepted": 3.839527027027027,
+      "acceptance_ratio": 0.9598817567567568,
+      "expected_committed_tokens_per_burst": 4.839527027027027,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "5": {
+      "counts": [
+        11,
+        14,
+        6,
+        5,
+        2,
+        471
+      ],
+      "total_bursts": 509,
+      "mean_accepted": 4.722986247544204,
+      "acceptance_ratio": 0.9445972495088408,
+      "expected_committed_tokens_per_burst": 5.722986247544204,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "6": {
+      "counts": [
+        6,
+        5,
+        2,
+        7,
+        9,
+        6,
+        395
+      ],
+      "total_bursts": 430,
+      "mean_accepted": 5.734883720930233,
+      "acceptance_ratio": 0.9558139534883722,
+      "expected_committed_tokens_per_burst": 6.734883720930233,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "7": {
+      "counts": [
+        7,
+        4,
+        7,
+        9,
+        2,
+        4,
+        2,
+        332
+      ],
+      "total_bursts": 367,
+      "mean_accepted": 6.564032697547684,
+      "acceptance_ratio": 0.9377189567925263,
+      "expected_committed_tokens_per_burst": 7.564032697547684,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "8": {
+      "counts": [
+        10,
+        7,
+        5,
+        2,
+        7,
+        2,
+        5,
+        2,
+        317
+      ],
+      "total_bursts": 357,
+      "mean_accepted": 7.397759103641457,
+      "acceptance_ratio": 0.9247198879551821,
+      "expected_committed_tokens_per_burst": 8.397759103641457,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "9": {
+      "counts": [
+        8,
+        7,
+        3,
+        5,
+        1,
+        4,
+        2,
+        2,
+        5,
+        303
+      ],
+      "total_bursts": 340,
+      "mean_accepted": 8.367647058823529,
+      "acceptance_ratio": 0.9297385620915032,
+      "expected_committed_tokens_per_burst": 9.367647058823529,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "10": {
+      "counts": [
+        8,
+        2,
+        5,
+        3,
+        3,
+        1,
+        2,
+        4,
+        6,
+        5,
+        239
+      ],
+      "total_bursts": 278,
+      "mean_accepted": 9.212230215827338,
+      "acceptance_ratio": 0.9212230215827338,
+      "expected_committed_tokens_per_burst": 10.212230215827338,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "11": {
+      "counts": [
+        6,
+        6,
+        2,
+        4,
+        0,
+        1,
+        5,
+        8,
+        4,
+        1,
+        2,
+        231
+      ],
+      "total_bursts": 270,
+      "mean_accepted": 10.055555555555555,
+      "acceptance_ratio": 0.9141414141414141,
+      "expected_committed_tokens_per_burst": 11.055555555555555,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    },
+    "12": {
+      "counts": [
+        9,
+        2,
+        3,
+        1,
+        1,
+        7,
+        7,
+        2,
+        2,
+        1,
+        2,
+        4,
+        223
+      ],
+      "total_bursts": 264,
+      "mean_accepted": 10.875,
+      "acceptance_ratio": 0.90625,
+      "expected_committed_tokens_per_burst": 11.875,
+      "meta": {
+        "processed_prompts": 84,
+        "skipped_short_prompts": 16,
+        "truncated_prompts": 82,
+        "num_samples_per_prompt": 1
+      }
+    }
+  },
+  "best_by_mean_accepted": {
+    "k": 12,
+    "mean_accepted": 10.875
+  },
+  "best_by_acceptance_ratio": {
+    "k": 3,
+    "acceptance_ratio": 0.9748062015503876
+  }
+}

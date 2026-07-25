@@ -1,0 +1,191 @@
+{
+  "attention_backend": "sdpa",
+  "cuda_visible_devices": "0",
+  "device": "cuda:0",
+  "limit": 100,
+  "models": [
+    {
+      "checkpoint_path": "checkpoints/Qwen/Qwen3-0.6B/model_wikitext_noise_ft_rel10_write_teacher_klmix_awp_qkvout_step50.pth",
+      "display_name": "Qwen3-0.6B",
+      "examples": 100,
+      "model_id": "qwen0p6b",
+      "modes": [
+        {
+          "loss": 5.597044614156087,
+          "mode": "fp",
+          "ppl": 269.6283728806809,
+          "target_top1_accuracy": 0.16291666666666665,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_verify10_delta_dac8": 0.760729193687439,
+          "total_tokens": 9600,
+          "verify_adc_bits": 0,
+          "verify_delta_dac_bits": 0,
+          "verify_delta_readout": false
+        },
+        {
+          "loss": 5.664644180933634,
+          "mode": "verify8_delta_dac8",
+          "ppl": 288.48531427710265,
+          "target_top1_accuracy": 0.1609375,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.7922916412353516,
+          "top1_agreement_vs_verify10_delta_dac8": 0.7840625047683716,
+          "total_tokens": 9600,
+          "verify_adc_bits": 8,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        },
+        {
+          "loss": 5.663460766474406,
+          "mode": "verify9_delta_dac8",
+          "ppl": 288.1441185127322,
+          "target_top1_accuracy": 0.16166666666666665,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.8027083277702332,
+          "top1_agreement_vs_verify10_delta_dac8": 0.7854166626930237,
+          "total_tokens": 9600,
+          "verify_adc_bits": 9,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        },
+        {
+          "loss": 5.679390373229981,
+          "mode": "verify10_delta_dac8",
+          "ppl": 292.77089453331354,
+          "target_top1_accuracy": 0.15916666666666668,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.760729193687439,
+          "top1_agreement_vs_verify10_delta_dac8": 1.0,
+          "total_tokens": 9600,
+          "verify_adc_bits": 10,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        }
+      ],
+      "tokenizer_path": "checkpoints/Qwen/Qwen3-0.6B/tokenizer.json"
+    },
+    {
+      "checkpoint_path": "checkpoints/meta-llama/Llama-3.2-1B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+      "display_name": "Llama-3.2-1B",
+      "examples": 100,
+      "model_id": "llama3p2_1b",
+      "modes": [
+        {
+          "loss": 4.1336556212107345,
+          "mode": "fp",
+          "ppl": 62.405637834799606,
+          "target_top1_accuracy": 0.3115625,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_verify10_delta_dac8": 0.8050000071525574,
+          "total_tokens": 9600,
+          "verify_adc_bits": 0,
+          "verify_delta_dac_bits": 0,
+          "verify_delta_readout": false
+        },
+        {
+          "loss": 4.730541845957438,
+          "mode": "verify8_delta_dac8",
+          "ppl": 113.35696772573945,
+          "target_top1_accuracy": 0.27177083333333335,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.7995833158493042,
+          "top1_agreement_vs_verify10_delta_dac8": 0.90625,
+          "total_tokens": 9600,
+          "verify_adc_bits": 8,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        },
+        {
+          "loss": 4.66671591758728,
+          "mode": "verify9_delta_dac8",
+          "ppl": 106.34791300180669,
+          "target_top1_accuracy": 0.2771875,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.8087499737739563,
+          "top1_agreement_vs_verify10_delta_dac8": 0.9127083420753479,
+          "total_tokens": 9600,
+          "verify_adc_bits": 9,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        },
+        {
+          "loss": 4.666143709818522,
+          "mode": "verify10_delta_dac8",
+          "ppl": 106.28707730678444,
+          "target_top1_accuracy": 0.2734375,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.8050000071525574,
+          "top1_agreement_vs_verify10_delta_dac8": 1.0,
+          "total_tokens": 9600,
+          "verify_adc_bits": 10,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        }
+      ],
+      "tokenizer_path": "checkpoints/meta-llama/Llama-3.2-1B/tokenizer.model"
+    },
+    {
+      "checkpoint_path": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+      "display_name": "Qwen3-1.7B",
+      "examples": 100,
+      "model_id": "qwen3_1p7b",
+      "modes": [
+        {
+          "loss": 7.7359459114074705,
+          "mode": "fp",
+          "ppl": 2289.1730353801904,
+          "target_top1_accuracy": 0.06520833333333333,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_verify10_delta_dac8": 0.956041693687439,
+          "total_tokens": 9600,
+          "verify_adc_bits": 0,
+          "verify_delta_dac_bits": 0,
+          "verify_delta_readout": false
+        },
+        {
+          "loss": 7.803750381469727,
+          "mode": "verify8_delta_dac8",
+          "ppl": 2449.772351507786,
+          "target_top1_accuracy": 0.061875,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.9559375047683716,
+          "top1_agreement_vs_verify10_delta_dac8": 0.9709374904632568,
+          "total_tokens": 9600,
+          "verify_adc_bits": 8,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        },
+        {
+          "loss": 7.800222485860189,
+          "mode": "verify9_delta_dac8",
+          "ppl": 2441.145037464198,
+          "target_top1_accuracy": 0.06229166666666667,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.9582291841506958,
+          "top1_agreement_vs_verify10_delta_dac8": 0.9746875166893005,
+          "total_tokens": 9600,
+          "verify_adc_bits": 9,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        },
+        {
+          "loss": 7.801261119842529,
+          "mode": "verify10_delta_dac8",
+          "ppl": 2443.681810817386,
+          "target_top1_accuracy": 0.06177083333333333,
+          "texts_evaluated": 100,
+          "top1_agreement_vs_fp": 0.956041693687439,
+          "top1_agreement_vs_verify10_delta_dac8": 1.0,
+          "total_tokens": 9600,
+          "verify_adc_bits": 10,
+          "verify_delta_dac_bits": 8,
+          "verify_delta_readout": true
+        }
+      ],
+      "tokenizer_path": "checkpoints/Qwen/Qwen3-1.7B/tokenizer.json"
+    }
+  ],
+  "prompts": "out/wikitext103_test_prompts_300.txt",
+  "run_id": "verify_quality_adc_sensitivity_20260610",
+  "seq_len": 96
+}

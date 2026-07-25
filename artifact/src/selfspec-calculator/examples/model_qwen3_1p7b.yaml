@@ -1,0 +1,14 @@
+name: qwen3-1.7b
+n_layers: 28
+d_model: 2048
+n_heads: 16
+n_kv_heads: 8
+activation_bits: 12
+ffn_type: swiglu
+d_ff: 6144
+
+draft_policy:
+  default:
+    qkv: draft
+    wo: draft
+    ffn: draft

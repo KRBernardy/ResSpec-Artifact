@@ -1,0 +1,113 @@
+{
+  "checkpoint_path": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+  "device": "cuda:0",
+  "prompt": {
+    "value": null,
+    "synthetic_length": 64
+  },
+  "prompt_length": 64,
+  "max_new_tokens": 32,
+  "num_samples": 10,
+  "attention_backend": "flex",
+  "read_noise_std": 0.0,
+  "power_sample_interval_s": 0.1,
+  "runs": [
+    {
+      "elapsed_s": 3.029846341814846,
+      "tokens_generated": 32,
+      "tokens_per_sec": 10.561591707925471,
+      "mean_power_watts": 83.8375,
+      "energy_joules": 254.01474268190216,
+      "tokens_per_joule": 0.1259769400080569,
+      "num_power_samples": 20
+    },
+    {
+      "elapsed_s": 3.521903538145125,
+      "tokens_generated": 32,
+      "tokens_per_sec": 9.085995585459273,
+      "mean_power_watts": 82.24043478260869,
+      "energy_joules": 289.64287823946296,
+      "tokens_per_joule": 0.11048087974579482,
+      "num_power_samples": 23
+    },
+    {
+      "elapsed_s": 3.4159740870818496,
+      "tokens_generated": 32,
+      "tokens_per_sec": 9.367752560247467,
+      "mean_power_watts": 83.17181818181818,
+      "energy_joules": 284.11277568457393,
+      "tokens_per_joule": 0.11263133072032937,
+      "num_power_samples": 22
+    },
+    {
+      "elapsed_s": 2.9912821329198778,
+      "tokens_generated": 32,
+      "tokens_per_sec": 10.697753865418193,
+      "mean_power_watts": 83.9385,
+      "energy_joules": 251.08373531409518,
+      "tokens_per_joule": 0.12744752247679184,
+      "num_power_samples": 20
+    },
+    {
+      "elapsed_s": 3.1293380013667047,
+      "tokens_generated": 32,
+      "tokens_per_sec": 10.22580494213931,
+      "mean_power_watts": 83.49333333333333,
+      "energy_joules": 261.2788608607774,
+      "tokens_per_joule": 0.12247450824983204,
+      "num_power_samples": 21
+    },
+    {
+      "elapsed_s": 3.8025838932953775,
+      "tokens_generated": 32,
+      "tokens_per_sec": 8.41533044318144,
+      "mean_power_watts": 82.51666666666667,
+      "energy_joules": 313.7765475950902,
+      "tokens_per_joule": 0.10198340266428732,
+      "num_power_samples": 24
+    },
+    {
+      "elapsed_s": 3.6057784180156887,
+      "tokens_generated": 32,
+      "tokens_per_sec": 8.874644054697642,
+      "mean_power_watts": 82.34958333333334,
+      "energy_joules": 296.9343503159178,
+      "tokens_per_joule": 0.10776792905891215,
+      "num_power_samples": 24
+    },
+    {
+      "elapsed_s": 3.0470208199694753,
+      "tokens_generated": 32,
+      "tokens_per_sec": 10.502061485855084,
+      "mean_power_watts": 85.05190476190475,
+      "energy_joules": 259.15492458758473,
+      "tokens_per_joule": 0.1234782632470686,
+      "num_power_samples": 21
+    },
+    {
+      "elapsed_s": 3.0044290060177445,
+      "tokens_generated": 32,
+      "tokens_per_sec": 10.650942304146762,
+      "mean_power_watts": 83.72947368421052,
+      "energy_joules": 251.5592593954415,
+      "tokens_per_joule": 0.1272066076077018,
+      "num_power_samples": 19
+    },
+    {
+      "elapsed_s": 2.995818824041635,
+      "tokens_generated": 32,
+      "tokens_per_sec": 10.681553818674876,
+      "mean_power_watts": 83.84947368421054,
+      "energy_joules": 251.19783164914162,
+      "tokens_per_joule": 0.12738963465534894,
+      "num_power_samples": 19
+    }
+  ],
+  "summary": {
+    "tokens_per_sec_mean": 9.906343076774553,
+    "tokens_per_sec_stdev": 0.831779364482933,
+    "tokens_per_joule_mean": 0.11868370184341238,
+    "tokens_per_joule_stdev": 0.00904300099972007,
+    "mean_power_watts_mean": 83.4178688428086
+  }
+}

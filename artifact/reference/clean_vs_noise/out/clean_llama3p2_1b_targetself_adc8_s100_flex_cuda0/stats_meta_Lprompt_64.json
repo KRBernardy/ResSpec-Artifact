@@ -1,0 +1,94 @@
+{
+  "aggregation": {
+    "num_samples_per_prompt": 1,
+    "processed_prompts": 83,
+    "skipped_short_prompts": 17,
+    "total_prompts_loaded": 100,
+    "truncated_prompts": 82
+  },
+  "created_at": "2026-04-02T03:35:06.892995Z",
+  "dataset": {
+    "format": ".txt",
+    "limit": 100,
+    "prompt_field": "prompt",
+    "prompts_path": "out/wikitext103_test_prompts_300.txt",
+    "shuffle": false
+  },
+  "env": {
+    "platform": "Linux-5.15.0-171-generic-x86_64-with-glibc2.35",
+    "python": "3.12.7"
+  },
+  "generation": {
+    "bos_included": true,
+    "max_new_tokens": 32,
+    "num_samples_per_prompt": 1,
+    "prompt_length": 64,
+    "prompt_length_policy": "truncate_or_skip_short",
+    "speculate_k": 5,
+    "temperature": 0.0,
+    "top_k": 200
+  },
+  "git": {
+    "commit": "bc5effe6531a349f89a72adfc0a10e45b693a033",
+    "dirty": true
+  },
+  "knobs": {
+    "attention_backend": "flex",
+    "device": "cuda:0",
+    "draft_adc_bits": 8,
+    "draft_adc_clip_scale": null,
+    "draft_adc_quant_domain": "absolute",
+    "draft_delta_dac_bits": 0,
+    "draft_delta_readout": false,
+    "draft_dequantize_int8": false,
+    "draft_device": "cuda:0",
+    "draft_fake_act_quant_int8": false,
+    "draft_noise_level_stds": null,
+    "draft_noise_levels": null,
+    "draft_noise_seed": 1234,
+    "draft_noise_std": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "draft_post_matmul_quant_bits": 0,
+    "int8_act_quant": false,
+    "post_matmul_quant_bits": 0,
+    "read_noise_std": 0.0,
+    "verify_adc_bits": 12,
+    "verify_adc_clip_scale": null,
+    "verify_adc_quant_domain": "absolute",
+    "verify_delta_dac_bits": 0,
+    "verify_delta_readout": false
+  },
+  "model": {
+    "checkpoint_path": "checkpoints/meta-llama/Llama-3.2-1B/model_wikitext_clean_ft_ceonly_step400.pth",
+    "draft_checkpoint_path": "checkpoints/meta-llama/Llama-3.2-1B/model_wikitext_clean_ft_ceonly_step400.pth",
+    "tokenizer_path": "checkpoints/meta-llama/Llama-3.2-1B/tokenizer.model"
+  },
+  "paths": {
+    "out_dir": "out/clean_llama3p2_1b_targetself_adc8_s100_flex_cuda0",
+    "prompts": "out/wikitext103_test_prompts_300.txt",
+    "stats": "out/clean_llama3p2_1b_targetself_adc8_s100_flex_cuda0/stats_Lprompt_64.json",
+    "stats_meta": "out/clean_llama3p2_1b_targetself_adc8_s100_flex_cuda0/stats_meta_Lprompt_64.json"
+  },
+  "run_id": "clean_llama3p2_1b_targetself_adc8_s100_flex_cuda0",
+  "seeds": {
+    "base_seed": 1234,
+    "scheme": "seed = base_seed + prompt_idx * num_samples + sample_idx"
+  },
+  "stats": {
+    "acceptance_probs": [
+      0.21641791044776118,
+      0.1865671641791045,
+      0.14676616915422885,
+      0.11069651741293532,
+      0.08208955223880597,
+      0.2574626865671642
+    ],
+    "counts_kind": "counts",
+    "k": 5,
+    "mean_accepted": 2.427860696517413,
+    "total_bursts": 804.0
+  }
+}

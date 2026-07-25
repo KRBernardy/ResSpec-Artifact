@@ -1,0 +1,16 @@
+{
+  "assistant_cue": "",
+  "count": 80,
+  "dedupe": true,
+  "input_field": "input",
+  "instruction_field": "instruction",
+  "limit": 80,
+  "out_jsonl": "out/instruction_workloads/mt_bench_firstturn_chat_n80.jsonl",
+  "preset": "mt_bench",
+  "seed": 1234,
+  "shuffle": true,
+  "skipped_records": 0,
+  "source": "out/instruction_workloads/raw/mt_bench_question.jsonl",
+  "source_url": null,
+  "system_prompt": "You are a helpful assistant."
+}

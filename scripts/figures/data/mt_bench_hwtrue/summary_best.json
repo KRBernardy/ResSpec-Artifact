@@ -1,0 +1,112 @@
+{
+  "rows": [
+    {
+      "acceptance_rate": 0.8112094395280236,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=17.62us/tok; thr=56750.45 tok/s; tok/J=2977.67; area=1089.90mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc5_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc5_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.8282085561497325,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=16.95us/tok; thr=59004.75 tok/s; tok/J=2935.80; area=1132.32mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc6_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc6_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.8202917771883289,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=17.11us/tok; thr=58436.56 tok/s; tok/J=2871.52; area=1258.69mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc7_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc7_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.8398648648648649,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=16.99us/tok; thr=58870.86 tok/s; tok/J=2833.33; area=1402.54mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc8_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_llama3p2_1b_delta_draftadc8_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.7009419152276295,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=23.20us/tok; thr=43096.08 tok/s; tok/J=4019.48; area=511.46mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc5_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc5_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.6823076923076923,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=23.57us/tok; thr=42429.35 tok/s; tok/J=3943.73; area=526.82mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc6_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc6_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.7059748427672956,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=23.27us/tok; thr=42975.67 tok/s; tok/J=3987.83; area=572.57mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc7_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc7_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.7197452229299364,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=23.24us/tok; thr=43036.37 tok/s; tok/J=3968.87; area=624.65mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc8_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen0p6b_delta_draftadc8_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.9534023668639053,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=30.49us/tok; thr=32802.32 tok/s; tok/J=1954.74; area=1592.98mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc5_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc5_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.9646017699115045,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=30.35us/tok; thr=32948.69 tok/s; tok/J=1958.47; area=1654.41mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc6_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc6_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.9602941176470589,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=30.52us/tok; thr=32762.13 tok/s; tok/J=1926.14; area=1837.43mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc7_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc7_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    },
+    {
+      "acceptance_rate": 0.948377581120944,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=30.93us/tok; thr=32336.26 tok/s; tok/J=1859.17; area=2045.76mm^2",
+      "input_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc8_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "mt_bench_hwtrue_instruction_k_sweep_qwen3_1p7b_delta_draftadc8_verifyadc10_deltadac8_draftdeltadac8_attnqk8pv4_s80_l48.json"
+    }
+  ]
+}

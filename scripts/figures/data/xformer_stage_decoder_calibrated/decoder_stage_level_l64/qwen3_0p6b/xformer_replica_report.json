@@ -1,0 +1,90 @@
+{
+  "calibration": {
+    "decoder_mode": "stage_level",
+    "kv_policy": "stream_per_layer",
+    "name": "table_iv_bert_base_l512",
+    "reference_sequence_length": 512,
+    "sequence_block": 64,
+    "sequence_blocked_effective_tops_2op_per_mac": 98.64746213877551,
+    "sequence_blocked_latency_ms": 0.98,
+    "source": "X-Former Table IV, BERT-base GLUE sequence length 512",
+    "stage_level_rates": {
+      "attention_ms_per_mac": 9.53094826804267e-10,
+      "attention_reference_latency_ms": 4.6052,
+      "kv_stream_ms_per_byte": 9.999999999999999e-10,
+      "projection_ms_per_mac": 5.11238604416082e-11,
+      "projection_reference_latency_ms": 2.2232000000000003,
+      "softmax_ms_per_op": 2.103381686740452e-09
+    },
+    "traditional_effective_tops_2op_per_mac": 12.175631347103273,
+    "traditional_latency_ms": 7.94
+  },
+  "generated_at": "2026-06-15T09:03:55.957302+00:00",
+  "model_knobs": {
+    "activation_bits": 12,
+    "d_ff": 3072,
+    "d_model": 1024,
+    "draft_policy": {
+      "default": {
+        "ffn": "draft",
+        "qkv": "draft",
+        "wo": "draft"
+      },
+      "per_layer": {}
+    },
+    "ffn_expansion": 4.0,
+    "ffn_type": "swiglu",
+    "n_heads": 16,
+    "n_kv_heads": 8,
+    "n_layers": 28,
+    "name": "qwen3-0.6b"
+  },
+  "notes": [
+    "Encoder BERT points reproduce X-Former's published latency targets.",
+    "Decoder points use the selected timing mode; stage_level is the intended X-Former decoder extension."
+  ],
+  "points": [
+    {
+      "context_length": 64,
+      "dataflow": "traditional",
+      "decode_tokens": 32,
+      "metrics": {
+        "effective_tops_2op_per_mac": 28.851843529264965,
+        "latency_ms": 0.7916819687737269,
+        "latency_ms_per_token": 0.024740061524178965,
+        "sequences_per_s": null,
+        "stage_latencies_ms": {
+          "kv_load": 0.07294156799999998,
+          "kv_write": 0.0009175039999999999,
+          "projection": 0.5763851851851852,
+          "pv": 0.06952023111979166,
+          "qk": 0.06952023111979166,
+          "softmax": 0.0023972493489583338
+        },
+        "tokens_per_s": 40420.27134907
+      },
+      "notes": [
+        "Decoder latency is computed from stage-level X-Former primitive timing calibrated to the BERT-base sequence-512 traditional point.",
+        "Autoregressive decode is target-only and serial across generated tokens; BERT sequence blocking is not applied to one-token generation.",
+        "KV policy: stream_per_layer."
+      ],
+      "sequence_block": null,
+      "sequence_length": null,
+      "timing_model": "stage_level",
+      "workload": {
+        "attention_pv_macs": 72941568.0,
+        "attention_qk_macs": 72941568.0,
+        "attention_softmax_ops": 1139712.0,
+        "context_length": 64,
+        "decode_tokens": 32,
+        "kv_cache_stream_bytes": 72941568.0,
+        "kv_cache_write_bytes": 917504.0,
+        "linear_macs": 11274289152.0,
+        "model": "qwen3-0.6b",
+        "total_macs": 11420172288.0,
+        "total_ops_2op_per_mac_plus_softmax": 22841484288.0
+      },
+      "workload_type": "decoder"
+    }
+  ]
+}

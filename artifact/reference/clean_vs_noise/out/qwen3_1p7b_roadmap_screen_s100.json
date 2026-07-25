@@ -1,0 +1,38 @@
+{
+  "model.pth": {
+    "counts": [
+      961,
+      57,
+      47,
+      45,
+      26,
+      197
+    ],
+    "total_bursts": 1333,
+    "mean_accepted": 1.0315078769692423,
+    "meta": {
+      "processed_prompts": 84,
+      "skipped_short_prompts": 16,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_cons_step400.pth": {
+    "counts": [
+      3,
+      10,
+      2,
+      3,
+      4,
+      484
+    ],
+    "total_bursts": 506,
+    "mean_accepted": 4.859683794466403,
+    "meta": {
+      "processed_prompts": 84,
+      "skipped_short_prompts": 16,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  }
+}

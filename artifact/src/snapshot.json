@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "simulator": {
+    "name": "selfspec-gpt",
+    "source_url": "https://github.com/pku-lemonade/selfspec-gpt",
+    "base_revision": "410c828609719a6b55b94d7dd2070dbfa448bb0f",
+    "snapshot_state": "base revision plus the paper experiment working tree",
+    "tree_sha256": "beb9c593f31dc9210ca13e1aee31ca069257a6ecff2410af2f6fe828ed2afe2d",
+    "file_count": 115,
+    "excluded": [
+      "checkpoints",
+      "datasets",
+      "generated out directories",
+      "Python caches",
+      "research notes and downloaded baseline references"
+    ],
+    "license": "BSD-3-Clause (see selfspec-gpt/LICENSE)",
+    "artifact_patch": "The GPU baseline resolves the logical CUDA device to its NVIDIA UUID, records visibility, writes atomically, and fails if power sampling is unavailable; model and simulator numerics are unchanged."
+  },
+  "calculator": {
+    "name": "selfspec-calculator",
+    "source_url": "https://github.com/pku-lemonade/selfspec-calculator",
+    "base_revision": "7bf9552d528795575d2477fcccd3621e675a08b0",
+    "snapshot_state": "base revision plus the paper calculator working tree",
+    "upstream_working_tree_sha256": "32412c29679403fe0364053d833d4891c9a85fd86f5acd6ca33db46636d02d06",
+    "tree_sha256": "70aed44c5e28b3e64645eef4ff6f76c7bf341d81e56d808ca770bfdd38edb2a5",
+    "file_count": 140,
+    "excluded": [
+      "generated out directories",
+      "Python caches",
+      "editor and agent metadata"
+    ],
+    "paper_library_note": "Paper numbers use artifact/config/library_hyflexpim_song_2025.paper.json, frozen before the June 18 kv_sram leakage update.",
+    "artifact_patch": "One strict floating-point test comparison has a 1e-9 portability tolerance; calculator implementation code is unchanged."
+  }
+}

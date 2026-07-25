@@ -1,0 +1,78 @@
+{
+  "checkpoint_path": "checkpoints/Qwen/Qwen3-1.7B/model.pth",
+  "teacher_checkpoint_path": null,
+  "teacher_device": null,
+  "output_path": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_clean_ft_ceonly_step400.pth",
+  "noisy_ce_weight": 1.0,
+  "consistency_weight": 0.0,
+  "distill_kl_weight": 0.0,
+  "distill_temperature": 1.0,
+  "acceptance_weight_mode": "none",
+  "acceptance_topk": 4,
+  "acceptance_keep_ratio": 0.5,
+  "acceptance_tau": 0.5,
+  "asam_rho": 0.0,
+  "asam_eta": 0.01,
+  "awp_lr": 0.0,
+  "awp_eps": 0.0,
+  "awp_eta": 0.001,
+  "train_parquet": [
+    "datasets/Salesforce__wikitext/wikitext-103-raw-v1/train-00000-of-00002.parquet",
+    "datasets/Salesforce__wikitext/wikitext-103-raw-v1/train-00001-of-00002.parquet"
+  ],
+  "val_parquet": [
+    "datasets/Salesforce__wikitext/wikitext-103-raw-v1/validation-00000-of-00001.parquet"
+  ],
+  "steps": 400,
+  "attempt_steps": 417,
+  "skipped_nonfinite_steps": 17,
+  "target_steps": 400,
+  "tokens_per_step": 1536,
+  "elapsed_sec": 550.7455048370175,
+  "mode_counts": {
+    "clean": 3293,
+    "write": 0,
+    "read": 0,
+    "both": 0
+  },
+  "teacher_generated_batches": 0,
+  "write_noise_stds": {
+    "ffn": 0.0,
+    "qkv": 0.0,
+    "out": 0.0
+  },
+  "read_noise_std": 0.0,
+  "student_adc_bits": 0,
+  "draft_adc_bits": 0,
+  "teacher_adc_bits": 0,
+  "teacher_is_clean": true,
+  "student_adc_stochastic_rounding": false,
+  "student_adc_threshold_jitter": 0.0,
+  "student_adc_learnable_clip": false,
+  "student_adc_init_clip_scale": 1.0,
+  "student_adc_final_clip_scale": null,
+  "student_adc_psum_splits": 1,
+  "weight_compactness_weight": 0.0,
+  "weight_compactness_rms_mult": 3.0,
+  "mode_probs": {
+    "clean": 1.0,
+    "write": 0.0,
+    "read": 0.0,
+    "both": 0.0
+  },
+  "train_buckets": null,
+  "train_last_n_layers": 0,
+  "trainable_stats": {
+    "trainable_tensors": 255,
+    "frozen_tensors": 0,
+    "trainable_params": 2031739904,
+    "frozen_params": 0
+  },
+  "teacher_generated_ratio": 0.0,
+  "teacher_generated_prompt_len": 64,
+  "teacher_generated_top_k": 1,
+  "last_clean_val_loss": null,
+  "last_clean_val_ppl": null,
+  "final_clean_val_loss": 7.407928895950318,
+  "final_clean_val_ppl": 1649.007568359375
+}

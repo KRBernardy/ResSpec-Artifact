@@ -1,0 +1,47 @@
+reuse_policy: reread
+library: song_analog_sramcim_2025_v1
+library_file: library_hyflexpim_song_2025.paper.json
+
+soc:
+  schedule: layer-pipelined
+  attention_cim_units: 128
+  attention_cim_mac_lanes_per_unit: 273
+  softmax_units: 2048
+  elementwise_units: 2048
+  kv_prompt_reuse_per_burst: true
+  draft_kv_memory_overlap: full
+  attention_kv_bits: 16
+  draft_attention_k_bits: 8
+  draft_attention_v_bits: 4
+  attention_cim_storage_bits_per_element: 16
+  draft_activation_bits: 8
+  verify_activation_bits: 16
+
+memory:
+  fabric:
+    read_bandwidth_GBps: 1000.0
+    write_bandwidth_GBps: 1000.0
+  kv_cache:
+    max_context_tokens: 8192
+    hbm:
+      value_bytes_per_elem: 1
+      scale_bytes: 2
+      scales_per_token_per_head: 2
+
+analog:
+  xbar_size: 128
+  num_columns_per_adc: 128
+  dac_bits: 8
+  adc:
+    num_columns_per_adc:
+      draft: 16
+      residual: 32
+    draft_bits: 5
+    residual_bits: 10
+  delta_readout:
+    draft:
+      enabled: true
+      dac_bits: 8
+    verify:
+      enabled: true
+      dac_bits: 8

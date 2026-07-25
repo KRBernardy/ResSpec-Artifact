@@ -1,0 +1,49 @@
+# Iso-parallel conventional bit-sliced ReRAM + SRAM-CIM attention baseline.
+#
+# This keeps the same SoC/memory/backend parallelism as
+# hardware_hyflexpim_song_2025.yaml and changes only the analog linear-layer
+# interface to a traditional bit-plane style: 1-bit input DAC slicing and 6-bit
+# ADC readout. It is a matched-workload calculator approximation, not an author
+# simulator.
+
+reuse_policy: reread
+library: song_analog_sramcim_2025_v1
+library_file: library_hyflexpim_song_2025.json
+
+soc:
+  schedule: layer-pipelined
+  attention_cim_units: 16
+  attention_cim_mac_lanes_per_unit: 273
+  softmax_units: 2048
+  elementwise_units: 2048
+  kv_prompt_reuse_per_burst: true
+  draft_kv_memory_overlap: full
+  # Same attention/KV precision contract as ResSpec: 8-bit draft K, 4-bit draft V, 16-bit verify KV.
+  attention_kv_bits: 16
+  draft_attention_k_bits: 8
+  draft_attention_v_bits: 4
+  attention_cim_storage_bits_per_element: 16
+  draft_activation_bits: 8
+  verify_activation_bits: 16
+
+memory:
+  fabric:
+    read_bandwidth_GBps: 1000.0
+    write_bandwidth_GBps: 1000.0
+  kv_cache:
+    max_context_tokens: 8192
+    hbm:
+      value_bytes_per_elem: 1
+      scale_bytes: 2
+      scales_per_token_per_head: 2
+
+analog:
+  xbar_size: 128
+  num_columns_per_adc: 128
+  dac_bits: 1
+  adc:
+    num_columns_per_adc:
+      draft: 16
+      residual: 32
+    draft_bits: 6
+    residual_bits: 6

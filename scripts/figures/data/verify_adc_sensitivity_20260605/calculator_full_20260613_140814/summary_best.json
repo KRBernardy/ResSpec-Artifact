@@ -1,0 +1,247 @@
+{
+  "rows": [
+    {
+      "acceptance_rate": 0.8181818181818182,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=21.32us/tok; thr=46905.77 tok/s; tok/J=2499.63; area=1132.32mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc6_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc6_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.78428927680798,
+      "adc_bits": "6/8",
+      "final_ppa": "lat=20.87us/tok; thr=47914.43 tok/s; tok/J=2740.45; area=524.64mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc6_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc6_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7790215588723052,
+      "adc_bits": "6/9",
+      "final_ppa": "lat=21.30us/tok; thr=46949.42 tok/s; tok/J=2618.03; area=724.88mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc6_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc6_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7613469985358712,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=21.71us/tok; thr=46069.35 tok/s; tok/J=2303.72; area=1258.69mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc7_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc7_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7897371714643304,
+      "adc_bits": "7/8",
+      "final_ppa": "lat=20.84us/tok; thr=47980.96 tok/s; tok/J=2713.20; area=651.01mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc7_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc7_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8030495552731893,
+      "adc_bits": "7/9",
+      "final_ppa": "lat=20.96us/tok; thr=47706.81 tok/s; tok/J=2633.13; area=851.25mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc7_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc7_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7794336810730254,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=21.51us/tok; thr=46496.42 tok/s; tok/J=2282.03; area=1402.54mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc8_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc8_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.799915931063472,
+      "adc_bits": "8/8",
+      "final_ppa": "lat=20.79us/tok; thr=48094.50 tok/s; tok/J=2658.73; area=794.85mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc8_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc8_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.8159588159588159,
+      "adc_bits": "8/9",
+      "final_ppa": "lat=20.87us/tok; thr=47915.84 tok/s; tok/J=2588.85; area=995.10mm^2",
+      "input_file": "k_sweep_llama3p2_1b_draftdelta_exactadc8_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Llama-3.2-1B",
+      "output_file": "k_sweep_llama3p2_1b_draftdelta_exactadc8_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7114517583408476,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=26.85us/tok; thr=37240.18 tok/s; tok/J=3230.29; area=526.82mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc6_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc6_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7065412186379928,
+      "adc_bits": "6/8",
+      "final_ppa": "lat=24.61us/tok; thr=40638.05 tok/s; tok/J=3416.79; area=306.79mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc6_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc6_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7135135135135134,
+      "adc_bits": "6/9",
+      "final_ppa": "lat=25.26us/tok; thr=39593.55 tok/s; tok/J=3366.11; area=379.30mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc6_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc6_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7367216117216118,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=26.47us/tok; thr=37781.41 tok/s; tok/J=3274.28; area=572.57mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc7_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc7_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7534626038781164,
+      "adc_bits": "7/8",
+      "final_ppa": "lat=23.91us/tok; thr=41828.60 tok/s; tok/J=3520.87; area=352.55mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc7_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc7_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7308394160583942,
+      "adc_bits": "7/9",
+      "final_ppa": "lat=25.04us/tok; thr=39929.10 tok/s; tok/J=3389.92; area=425.05mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc7_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc7_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6946651532349603,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=26.24us/tok; thr=38109.38 tok/s; tok/J=3010.88; area=624.65mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc8_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc8_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7523191094619667,
+      "adc_bits": "8/8",
+      "final_ppa": "lat=24.11us/tok; thr=41476.15 tok/s; tok/J=3470.97; area=404.63mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc8_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc8_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7430683918669132,
+      "adc_bits": "8/9",
+      "final_ppa": "lat=25.02us/tok; thr=39968.66 tok/s; tok/J=3377.85; area=477.13mm^2",
+      "input_file": "k_sweep_qwen0p6b_draftdelta_exactadc8_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 2,
+      "model": "Qwen3-0.6B",
+      "output_file": "k_sweep_qwen0p6b_draftdelta_exactadc8_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.94375,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=36.16us/tok; thr=27655.43 tok/s; tok/J=1603.31; area=1654.41mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc6_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc6_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9598853868194842,
+      "adc_bits": "6/8",
+      "final_ppa": "lat=34.85us/tok; thr=28692.28 tok/s; tok/J=1816.38; area=774.32mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc6_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc6_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9158536585365853,
+      "adc_bits": "6/9",
+      "final_ppa": "lat=36.00us/tok; thr=27774.15 tok/s; tok/J=1675.59; area=1064.33mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc6_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc6_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9620573355817875,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=35.85us/tok; thr=27894.40 tok/s; tok/J=1608.11; area=1837.43mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc7_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc7_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9677729677729676,
+      "adc_bits": "7/8",
+      "final_ppa": "lat=34.78us/tok; thr=28750.16 tok/s; tok/J=1804.70; area=957.34mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc7_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc7_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9596638655462185,
+      "adc_bits": "7/9",
+      "final_ppa": "lat=35.13us/tok; thr=28469.14 tok/s; tok/J=1713.45; area=1247.35mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc7_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc7_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9638047138047138,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=36.01us/tok; thr=27772.32 tok/s; tok/J=1575.47; area=2045.76mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc8_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc8_verifyadc10_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.972423802612482,
+      "adc_bits": "8/8",
+      "final_ppa": "lat=34.87us/tok; thr=28674.99 tok/s; tok/J=1768.07; area=1165.67mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc8_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 3,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc8_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9552675585284282,
+      "adc_bits": "8/9",
+      "final_ppa": "lat=35.42us/tok; thr=28234.81 tok/s; tok/J=1668.32; area=1455.68mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc8_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json",
+      "k": 4,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc8_verifyadc9_deltadac8_draftdeltadac8_l64_t32_s100.json"
+    }
+  ]
+}

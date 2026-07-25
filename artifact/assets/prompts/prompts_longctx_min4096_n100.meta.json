@@ -1,0 +1,1220 @@
+{
+  "advance_fraction": 0.5,
+  "checkpoint_paths": [
+    "checkpoints/Qwen/Qwen3-0.6B/model_wikitext_noise_ft_rel10_write_teacher_klmix_awp_qkvout_step50.pth",
+    "checkpoints/meta-llama/Llama-3.2-1B/model_wikitext_noise_ft_rel10_adc8_12_selftarget_qkvout_step50.pth",
+    "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth"
+  ],
+  "generated_count": 100,
+  "min_tokens": 4096,
+  "prompts": [
+    {
+      "char_length": 18569,
+      "consumed_lines": 50,
+      "prompt_index": 0,
+      "source_end_line_inclusive": 50,
+      "source_start_line": 1,
+      "token_lengths": {
+        "Llama-3.2-1B": 4143,
+        "Qwen3-0.6B": 4285,
+        "Qwen3-1.7B": 4285
+      }
+    },
+    {
+      "char_length": 19393,
+      "consumed_lines": 44,
+      "prompt_index": 1,
+      "source_end_line_inclusive": 69,
+      "source_start_line": 26,
+      "token_lengths": {
+        "Llama-3.2-1B": 4286,
+        "Qwen3-0.6B": 4374,
+        "Qwen3-1.7B": 4374
+      }
+    },
+    {
+      "char_length": 18916,
+      "consumed_lines": 37,
+      "prompt_index": 2,
+      "source_end_line_inclusive": 84,
+      "source_start_line": 48,
+      "token_lengths": {
+        "Llama-3.2-1B": 4240,
+        "Qwen3-0.6B": 4350,
+        "Qwen3-1.7B": 4350
+      }
+    },
+    {
+      "char_length": 18433,
+      "consumed_lines": 47,
+      "prompt_index": 3,
+      "source_end_line_inclusive": 112,
+      "source_start_line": 66,
+      "token_lengths": {
+        "Llama-3.2-1B": 4239,
+        "Qwen3-0.6B": 4416,
+        "Qwen3-1.7B": 4416
+      }
+    },
+    {
+      "char_length": 15974,
+      "consumed_lines": 40,
+      "prompt_index": 4,
+      "source_end_line_inclusive": 129,
+      "source_start_line": 90,
+      "token_lengths": {
+        "Llama-3.2-1B": 4164,
+        "Qwen3-0.6B": 4552,
+        "Qwen3-1.7B": 4552
+      }
+    },
+    {
+      "char_length": 15720,
+      "consumed_lines": 23,
+      "prompt_index": 5,
+      "source_end_line_inclusive": 132,
+      "source_start_line": 110,
+      "token_lengths": {
+        "Llama-3.2-1B": 4174,
+        "Qwen3-0.6B": 4590,
+        "Qwen3-1.7B": 4590
+      }
+    },
+    {
+      "char_length": 15252,
+      "consumed_lines": 23,
+      "prompt_index": 6,
+      "source_end_line_inclusive": 144,
+      "source_start_line": 122,
+      "token_lengths": {
+        "Llama-3.2-1B": 4097,
+        "Qwen3-0.6B": 4486,
+        "Qwen3-1.7B": 4486
+      }
+    },
+    {
+      "char_length": 17925,
+      "consumed_lines": 29,
+      "prompt_index": 7,
+      "source_end_line_inclusive": 162,
+      "source_start_line": 134,
+      "token_lengths": {
+        "Llama-3.2-1B": 4172,
+        "Qwen3-0.6B": 4378,
+        "Qwen3-1.7B": 4378
+      }
+    },
+    {
+      "char_length": 18151,
+      "consumed_lines": 27,
+      "prompt_index": 8,
+      "source_end_line_inclusive": 174,
+      "source_start_line": 148,
+      "token_lengths": {
+        "Llama-3.2-1B": 4105,
+        "Qwen3-0.6B": 4314,
+        "Qwen3-1.7B": 4314
+      }
+    },
+    {
+      "char_length": 19267,
+      "consumed_lines": 32,
+      "prompt_index": 9,
+      "source_end_line_inclusive": 193,
+      "source_start_line": 162,
+      "token_lengths": {
+        "Llama-3.2-1B": 4332,
+        "Qwen3-0.6B": 4568,
+        "Qwen3-1.7B": 4568
+      }
+    },
+    {
+      "char_length": 19794,
+      "consumed_lines": 32,
+      "prompt_index": 10,
+      "source_end_line_inclusive": 209,
+      "source_start_line": 178,
+      "token_lengths": {
+        "Llama-3.2-1B": 4371,
+        "Qwen3-0.6B": 4579,
+        "Qwen3-1.7B": 4579
+      }
+    },
+    {
+      "char_length": 19117,
+      "consumed_lines": 33,
+      "prompt_index": 11,
+      "source_end_line_inclusive": 226,
+      "source_start_line": 194,
+      "token_lengths": {
+        "Llama-3.2-1B": 4222,
+        "Qwen3-0.6B": 4372,
+        "Qwen3-1.7B": 4372
+      }
+    },
+    {
+      "char_length": 18024,
+      "consumed_lines": 30,
+      "prompt_index": 12,
+      "source_end_line_inclusive": 239,
+      "source_start_line": 210,
+      "token_lengths": {
+        "Llama-3.2-1B": 4096,
+        "Qwen3-0.6B": 4214,
+        "Qwen3-1.7B": 4214
+      }
+    },
+    {
+      "char_length": 17950,
+      "consumed_lines": 27,
+      "prompt_index": 13,
+      "source_end_line_inclusive": 251,
+      "source_start_line": 225,
+      "token_lengths": {
+        "Llama-3.2-1B": 4129,
+        "Qwen3-0.6B": 4246,
+        "Qwen3-1.7B": 4246
+      }
+    },
+    {
+      "char_length": 18953,
+      "consumed_lines": 27,
+      "prompt_index": 14,
+      "source_end_line_inclusive": 265,
+      "source_start_line": 239,
+      "token_lengths": {
+        "Llama-3.2-1B": 4173,
+        "Qwen3-0.6B": 4287,
+        "Qwen3-1.7B": 4287
+      }
+    },
+    {
+      "char_length": 19334,
+      "consumed_lines": 28,
+      "prompt_index": 15,
+      "source_end_line_inclusive": 280,
+      "source_start_line": 253,
+      "token_lengths": {
+        "Llama-3.2-1B": 4217,
+        "Qwen3-0.6B": 4336,
+        "Qwen3-1.7B": 4336
+      }
+    },
+    {
+      "char_length": 18716,
+      "consumed_lines": 36,
+      "prompt_index": 16,
+      "source_end_line_inclusive": 302,
+      "source_start_line": 267,
+      "token_lengths": {
+        "Llama-3.2-1B": 4202,
+        "Qwen3-0.6B": 4353,
+        "Qwen3-1.7B": 4353
+      }
+    },
+    {
+      "char_length": 17536,
+      "consumed_lines": 70,
+      "prompt_index": 17,
+      "source_end_line_inclusive": 354,
+      "source_start_line": 285,
+      "token_lengths": {
+        "Llama-3.2-1B": 4169,
+        "Qwen3-0.6B": 4428,
+        "Qwen3-1.7B": 4428
+      }
+    },
+    {
+      "char_length": 18188,
+      "consumed_lines": 60,
+      "prompt_index": 18,
+      "source_end_line_inclusive": 379,
+      "source_start_line": 320,
+      "token_lengths": {
+        "Llama-3.2-1B": 4138,
+        "Qwen3-0.6B": 4306,
+        "Qwen3-1.7B": 4306
+      }
+    },
+    {
+      "char_length": 18980,
+      "consumed_lines": 42,
+      "prompt_index": 19,
+      "source_end_line_inclusive": 391,
+      "source_start_line": 350,
+      "token_lengths": {
+        "Llama-3.2-1B": 4145,
+        "Qwen3-0.6B": 4234,
+        "Qwen3-1.7B": 4234
+      }
+    },
+    {
+      "char_length": 19799,
+      "consumed_lines": 41,
+      "prompt_index": 20,
+      "source_end_line_inclusive": 411,
+      "source_start_line": 371,
+      "token_lengths": {
+        "Llama-3.2-1B": 4352,
+        "Qwen3-0.6B": 4466,
+        "Qwen3-1.7B": 4466
+      }
+    },
+    {
+      "char_length": 18567,
+      "consumed_lines": 37,
+      "prompt_index": 21,
+      "source_end_line_inclusive": 427,
+      "source_start_line": 391,
+      "token_lengths": {
+        "Llama-3.2-1B": 4136,
+        "Qwen3-0.6B": 4281,
+        "Qwen3-1.7B": 4281
+      }
+    },
+    {
+      "char_length": 20184,
+      "consumed_lines": 38,
+      "prompt_index": 22,
+      "source_end_line_inclusive": 446,
+      "source_start_line": 409,
+      "token_lengths": {
+        "Llama-3.2-1B": 4417,
+        "Qwen3-0.6B": 4574,
+        "Qwen3-1.7B": 4574
+      }
+    },
+    {
+      "char_length": 18604,
+      "consumed_lines": 41,
+      "prompt_index": 23,
+      "source_end_line_inclusive": 468,
+      "source_start_line": 428,
+      "token_lengths": {
+        "Llama-3.2-1B": 4127,
+        "Qwen3-0.6B": 4273,
+        "Qwen3-1.7B": 4273
+      }
+    },
+    {
+      "char_length": 19422,
+      "consumed_lines": 48,
+      "prompt_index": 24,
+      "source_end_line_inclusive": 495,
+      "source_start_line": 448,
+      "token_lengths": {
+        "Llama-3.2-1B": 4239,
+        "Qwen3-0.6B": 4332,
+        "Qwen3-1.7B": 4332
+      }
+    },
+    {
+      "char_length": 19902,
+      "consumed_lines": 50,
+      "prompt_index": 25,
+      "source_end_line_inclusive": 521,
+      "source_start_line": 472,
+      "token_lengths": {
+        "Llama-3.2-1B": 4274,
+        "Qwen3-0.6B": 4341,
+        "Qwen3-1.7B": 4341
+      }
+    },
+    {
+      "char_length": 18553,
+      "consumed_lines": 42,
+      "prompt_index": 26,
+      "source_end_line_inclusive": 538,
+      "source_start_line": 497,
+      "token_lengths": {
+        "Llama-3.2-1B": 4100,
+        "Qwen3-0.6B": 4151,
+        "Qwen3-1.7B": 4151
+      }
+    },
+    {
+      "char_length": 18853,
+      "consumed_lines": 29,
+      "prompt_index": 27,
+      "source_end_line_inclusive": 546,
+      "source_start_line": 518,
+      "token_lengths": {
+        "Llama-3.2-1B": 4273,
+        "Qwen3-0.6B": 4326,
+        "Qwen3-1.7B": 4326
+      }
+    },
+    {
+      "char_length": 17756,
+      "consumed_lines": 25,
+      "prompt_index": 28,
+      "source_end_line_inclusive": 556,
+      "source_start_line": 532,
+      "token_lengths": {
+        "Llama-3.2-1B": 4183,
+        "Qwen3-0.6B": 4240,
+        "Qwen3-1.7B": 4240
+      }
+    },
+    {
+      "char_length": 17726,
+      "consumed_lines": 68,
+      "prompt_index": 29,
+      "source_end_line_inclusive": 611,
+      "source_start_line": 544,
+      "token_lengths": {
+        "Llama-3.2-1B": 4300,
+        "Qwen3-0.6B": 4409,
+        "Qwen3-1.7B": 4409
+      }
+    },
+    {
+      "char_length": 17793,
+      "consumed_lines": 56,
+      "prompt_index": 30,
+      "source_end_line_inclusive": 633,
+      "source_start_line": 578,
+      "token_lengths": {
+        "Llama-3.2-1B": 4215,
+        "Qwen3-0.6B": 4283,
+        "Qwen3-1.7B": 4283
+      }
+    },
+    {
+      "char_length": 17835,
+      "consumed_lines": 29,
+      "prompt_index": 31,
+      "source_end_line_inclusive": 634,
+      "source_start_line": 606,
+      "token_lengths": {
+        "Llama-3.2-1B": 4180,
+        "Qwen3-0.6B": 4235,
+        "Qwen3-1.7B": 4235
+      }
+    },
+    {
+      "char_length": 18734,
+      "consumed_lines": 35,
+      "prompt_index": 32,
+      "source_end_line_inclusive": 654,
+      "source_start_line": 620,
+      "token_lengths": {
+        "Llama-3.2-1B": 4239,
+        "Qwen3-0.6B": 4301,
+        "Qwen3-1.7B": 4301
+      }
+    },
+    {
+      "char_length": 18960,
+      "consumed_lines": 39,
+      "prompt_index": 33,
+      "source_end_line_inclusive": 676,
+      "source_start_line": 638,
+      "token_lengths": {
+        "Llama-3.2-1B": 4148,
+        "Qwen3-0.6B": 4264,
+        "Qwen3-1.7B": 4264
+      }
+    },
+    {
+      "char_length": 18905,
+      "consumed_lines": 46,
+      "prompt_index": 34,
+      "source_end_line_inclusive": 703,
+      "source_start_line": 658,
+      "token_lengths": {
+        "Llama-3.2-1B": 4259,
+        "Qwen3-0.6B": 4459,
+        "Qwen3-1.7B": 4459
+      }
+    },
+    {
+      "char_length": 16991,
+      "consumed_lines": 63,
+      "prompt_index": 35,
+      "source_end_line_inclusive": 743,
+      "source_start_line": 681,
+      "token_lengths": {
+        "Llama-3.2-1B": 4151,
+        "Qwen3-0.6B": 4415,
+        "Qwen3-1.7B": 4415
+      }
+    },
+    {
+      "char_length": 16817,
+      "consumed_lines": 45,
+      "prompt_index": 36,
+      "source_end_line_inclusive": 757,
+      "source_start_line": 713,
+      "token_lengths": {
+        "Llama-3.2-1B": 4219,
+        "Qwen3-0.6B": 4527,
+        "Qwen3-1.7B": 4527
+      }
+    },
+    {
+      "char_length": 17012,
+      "consumed_lines": 31,
+      "prompt_index": 37,
+      "source_end_line_inclusive": 765,
+      "source_start_line": 735,
+      "token_lengths": {
+        "Llama-3.2-1B": 4314,
+        "Qwen3-0.6B": 4634,
+        "Qwen3-1.7B": 4634
+      }
+    },
+    {
+      "char_length": 17063,
+      "consumed_lines": 30,
+      "prompt_index": 38,
+      "source_end_line_inclusive": 780,
+      "source_start_line": 751,
+      "token_lengths": {
+        "Llama-3.2-1B": 4167,
+        "Qwen3-0.6B": 4448,
+        "Qwen3-1.7B": 4448
+      }
+    },
+    {
+      "char_length": 17847,
+      "consumed_lines": 44,
+      "prompt_index": 39,
+      "source_end_line_inclusive": 809,
+      "source_start_line": 766,
+      "token_lengths": {
+        "Llama-3.2-1B": 4101,
+        "Qwen3-0.6B": 4334,
+        "Qwen3-1.7B": 4334
+      }
+    },
+    {
+      "char_length": 19783,
+      "consumed_lines": 39,
+      "prompt_index": 40,
+      "source_end_line_inclusive": 826,
+      "source_start_line": 788,
+      "token_lengths": {
+        "Llama-3.2-1B": 4299,
+        "Qwen3-0.6B": 4457,
+        "Qwen3-1.7B": 4457
+      }
+    },
+    {
+      "char_length": 20041,
+      "consumed_lines": 28,
+      "prompt_index": 41,
+      "source_end_line_inclusive": 835,
+      "source_start_line": 808,
+      "token_lengths": {
+        "Llama-3.2-1B": 4272,
+        "Qwen3-0.6B": 4361,
+        "Qwen3-1.7B": 4361
+      }
+    },
+    {
+      "char_length": 19007,
+      "consumed_lines": 28,
+      "prompt_index": 42,
+      "source_end_line_inclusive": 849,
+      "source_start_line": 822,
+      "token_lengths": {
+        "Llama-3.2-1B": 4142,
+        "Qwen3-0.6B": 4246,
+        "Qwen3-1.7B": 4246
+      }
+    },
+    {
+      "char_length": 18919,
+      "consumed_lines": 39,
+      "prompt_index": 43,
+      "source_end_line_inclusive": 874,
+      "source_start_line": 836,
+      "token_lengths": {
+        "Llama-3.2-1B": 4156,
+        "Qwen3-0.6B": 4268,
+        "Qwen3-1.7B": 4268
+      }
+    },
+    {
+      "char_length": 19625,
+      "consumed_lines": 38,
+      "prompt_index": 44,
+      "source_end_line_inclusive": 893,
+      "source_start_line": 856,
+      "token_lengths": {
+        "Llama-3.2-1B": 4097,
+        "Qwen3-0.6B": 4199,
+        "Qwen3-1.7B": 4199
+      }
+    },
+    {
+      "char_length": 19902,
+      "consumed_lines": 35,
+      "prompt_index": 45,
+      "source_end_line_inclusive": 909,
+      "source_start_line": 875,
+      "token_lengths": {
+        "Llama-3.2-1B": 4140,
+        "Qwen3-0.6B": 4269,
+        "Qwen3-1.7B": 4269
+      }
+    },
+    {
+      "char_length": 19259,
+      "consumed_lines": 38,
+      "prompt_index": 46,
+      "source_end_line_inclusive": 930,
+      "source_start_line": 893,
+      "token_lengths": {
+        "Llama-3.2-1B": 4097,
+        "Qwen3-0.6B": 4233,
+        "Qwen3-1.7B": 4233
+      }
+    },
+    {
+      "char_length": 18591,
+      "consumed_lines": 47,
+      "prompt_index": 47,
+      "source_end_line_inclusive": 958,
+      "source_start_line": 912,
+      "token_lengths": {
+        "Llama-3.2-1B": 4115,
+        "Qwen3-0.6B": 4228,
+        "Qwen3-1.7B": 4228
+      }
+    },
+    {
+      "char_length": 19138,
+      "consumed_lines": 36,
+      "prompt_index": 48,
+      "source_end_line_inclusive": 971,
+      "source_start_line": 936,
+      "token_lengths": {
+        "Llama-3.2-1B": 4400,
+        "Qwen3-0.6B": 4510,
+        "Qwen3-1.7B": 4510
+      }
+    },
+    {
+      "char_length": 18167,
+      "consumed_lines": 35,
+      "prompt_index": 49,
+      "source_end_line_inclusive": 988,
+      "source_start_line": 954,
+      "token_lengths": {
+        "Llama-3.2-1B": 4160,
+        "Qwen3-0.6B": 4304,
+        "Qwen3-1.7B": 4304
+      }
+    },
+    {
+      "char_length": 19926,
+      "consumed_lines": 37,
+      "prompt_index": 50,
+      "source_end_line_inclusive": 1008,
+      "source_start_line": 972,
+      "token_lengths": {
+        "Llama-3.2-1B": 4288,
+        "Qwen3-0.6B": 4480,
+        "Qwen3-1.7B": 4480
+      }
+    },
+    {
+      "char_length": 18976,
+      "consumed_lines": 28,
+      "prompt_index": 51,
+      "source_end_line_inclusive": 1017,
+      "source_start_line": 990,
+      "token_lengths": {
+        "Llama-3.2-1B": 4228,
+        "Qwen3-0.6B": 4436,
+        "Qwen3-1.7B": 4436
+      }
+    },
+    {
+      "char_length": 18502,
+      "consumed_lines": 29,
+      "prompt_index": 52,
+      "source_end_line_inclusive": 1032,
+      "source_start_line": 1004,
+      "token_lengths": {
+        "Llama-3.2-1B": 4208,
+        "Qwen3-0.6B": 4445,
+        "Qwen3-1.7B": 4445
+      }
+    },
+    {
+      "char_length": 17699,
+      "consumed_lines": 27,
+      "prompt_index": 53,
+      "source_end_line_inclusive": 1044,
+      "source_start_line": 1018,
+      "token_lengths": {
+        "Llama-3.2-1B": 4158,
+        "Qwen3-0.6B": 4426,
+        "Qwen3-1.7B": 4426
+      }
+    },
+    {
+      "char_length": 17162,
+      "consumed_lines": 27,
+      "prompt_index": 54,
+      "source_end_line_inclusive": 1058,
+      "source_start_line": 1032,
+      "token_lengths": {
+        "Llama-3.2-1B": 4107,
+        "Qwen3-0.6B": 4386,
+        "Qwen3-1.7B": 4386
+      }
+    },
+    {
+      "char_length": 18625,
+      "consumed_lines": 36,
+      "prompt_index": 55,
+      "source_end_line_inclusive": 1081,
+      "source_start_line": 1046,
+      "token_lengths": {
+        "Llama-3.2-1B": 4142,
+        "Qwen3-0.6B": 4312,
+        "Qwen3-1.7B": 4312
+      }
+    },
+    {
+      "char_length": 18197,
+      "consumed_lines": 58,
+      "prompt_index": 56,
+      "source_end_line_inclusive": 1121,
+      "source_start_line": 1064,
+      "token_lengths": {
+        "Llama-3.2-1B": 4229,
+        "Qwen3-0.6B": 4287,
+        "Qwen3-1.7B": 4287
+      }
+    },
+    {
+      "char_length": 18283,
+      "consumed_lines": 46,
+      "prompt_index": 57,
+      "source_end_line_inclusive": 1138,
+      "source_start_line": 1093,
+      "token_lengths": {
+        "Llama-3.2-1B": 4194,
+        "Qwen3-0.6B": 4279,
+        "Qwen3-1.7B": 4279
+      }
+    },
+    {
+      "char_length": 18830,
+      "consumed_lines": 34,
+      "prompt_index": 58,
+      "source_end_line_inclusive": 1149,
+      "source_start_line": 1116,
+      "token_lengths": {
+        "Llama-3.2-1B": 4177,
+        "Qwen3-0.6B": 4285,
+        "Qwen3-1.7B": 4285
+      }
+    },
+    {
+      "char_length": 18894,
+      "consumed_lines": 28,
+      "prompt_index": 59,
+      "source_end_line_inclusive": 1160,
+      "source_start_line": 1133,
+      "token_lengths": {
+        "Llama-3.2-1B": 4199,
+        "Qwen3-0.6B": 4282,
+        "Qwen3-1.7B": 4282
+      }
+    },
+    {
+      "char_length": 18647,
+      "consumed_lines": 32,
+      "prompt_index": 60,
+      "source_end_line_inclusive": 1178,
+      "source_start_line": 1147,
+      "token_lengths": {
+        "Llama-3.2-1B": 4110,
+        "Qwen3-0.6B": 4185,
+        "Qwen3-1.7B": 4185
+      }
+    },
+    {
+      "char_length": 19730,
+      "consumed_lines": 46,
+      "prompt_index": 61,
+      "source_end_line_inclusive": 1208,
+      "source_start_line": 1163,
+      "token_lengths": {
+        "Llama-3.2-1B": 4441,
+        "Qwen3-0.6B": 4576,
+        "Qwen3-1.7B": 4576
+      }
+    },
+    {
+      "char_length": 18493,
+      "consumed_lines": 31,
+      "prompt_index": 62,
+      "source_end_line_inclusive": 1216,
+      "source_start_line": 1186,
+      "token_lengths": {
+        "Llama-3.2-1B": 4150,
+        "Qwen3-0.6B": 4257,
+        "Qwen3-1.7B": 4257
+      }
+    },
+    {
+      "char_length": 18256,
+      "consumed_lines": 28,
+      "prompt_index": 63,
+      "source_end_line_inclusive": 1229,
+      "source_start_line": 1202,
+      "token_lengths": {
+        "Llama-3.2-1B": 4117,
+        "Qwen3-0.6B": 4208,
+        "Qwen3-1.7B": 4208
+      }
+    },
+    {
+      "char_length": 18329,
+      "consumed_lines": 30,
+      "prompt_index": 64,
+      "source_end_line_inclusive": 1245,
+      "source_start_line": 1216,
+      "token_lengths": {
+        "Llama-3.2-1B": 4098,
+        "Qwen3-0.6B": 4196,
+        "Qwen3-1.7B": 4196
+      }
+    },
+    {
+      "char_length": 18073,
+      "consumed_lines": 27,
+      "prompt_index": 65,
+      "source_end_line_inclusive": 1257,
+      "source_start_line": 1231,
+      "token_lengths": {
+        "Llama-3.2-1B": 4101,
+        "Qwen3-0.6B": 4219,
+        "Qwen3-1.7B": 4219
+      }
+    },
+    {
+      "char_length": 17057,
+      "consumed_lines": 90,
+      "prompt_index": 66,
+      "source_end_line_inclusive": 1334,
+      "source_start_line": 1245,
+      "token_lengths": {
+        "Llama-3.2-1B": 4098,
+        "Qwen3-0.6B": 4313,
+        "Qwen3-1.7B": 4313
+      }
+    },
+    {
+      "char_length": 19402,
+      "consumed_lines": 162,
+      "prompt_index": 67,
+      "source_end_line_inclusive": 1451,
+      "source_start_line": 1290,
+      "token_lengths": {
+        "Llama-3.2-1B": 4352,
+        "Qwen3-0.6B": 4488,
+        "Qwen3-1.7B": 4488
+      }
+    },
+    {
+      "char_length": 19186,
+      "consumed_lines": 84,
+      "prompt_index": 68,
+      "source_end_line_inclusive": 1454,
+      "source_start_line": 1371,
+      "token_lengths": {
+        "Llama-3.2-1B": 4208,
+        "Qwen3-0.6B": 4281,
+        "Qwen3-1.7B": 4281
+      }
+    },
+    {
+      "char_length": 19640,
+      "consumed_lines": 53,
+      "prompt_index": 69,
+      "source_end_line_inclusive": 1465,
+      "source_start_line": 1413,
+      "token_lengths": {
+        "Llama-3.2-1B": 4247,
+        "Qwen3-0.6B": 4306,
+        "Qwen3-1.7B": 4306
+      }
+    },
+    {
+      "char_length": 19192,
+      "consumed_lines": 31,
+      "prompt_index": 70,
+      "source_end_line_inclusive": 1469,
+      "source_start_line": 1439,
+      "token_lengths": {
+        "Llama-3.2-1B": 4161,
+        "Qwen3-0.6B": 4230,
+        "Qwen3-1.7B": 4230
+      }
+    },
+    {
+      "char_length": 19636,
+      "consumed_lines": 34,
+      "prompt_index": 71,
+      "source_end_line_inclusive": 1488,
+      "source_start_line": 1455,
+      "token_lengths": {
+        "Llama-3.2-1B": 4320,
+        "Qwen3-0.6B": 4456,
+        "Qwen3-1.7B": 4456
+      }
+    },
+    {
+      "char_length": 18510,
+      "consumed_lines": 36,
+      "prompt_index": 72,
+      "source_end_line_inclusive": 1507,
+      "source_start_line": 1472,
+      "token_lengths": {
+        "Llama-3.2-1B": 4136,
+        "Qwen3-0.6B": 4331,
+        "Qwen3-1.7B": 4331
+      }
+    },
+    {
+      "char_length": 19152,
+      "consumed_lines": 32,
+      "prompt_index": 73,
+      "source_end_line_inclusive": 1521,
+      "source_start_line": 1490,
+      "token_lengths": {
+        "Llama-3.2-1B": 4138,
+        "Qwen3-0.6B": 4291,
+        "Qwen3-1.7B": 4291
+      }
+    },
+    {
+      "char_length": 20143,
+      "consumed_lines": 22,
+      "prompt_index": 74,
+      "source_end_line_inclusive": 1527,
+      "source_start_line": 1506,
+      "token_lengths": {
+        "Llama-3.2-1B": 4225,
+        "Qwen3-0.6B": 4325,
+        "Qwen3-1.7B": 4325
+      }
+    },
+    {
+      "char_length": 19640,
+      "consumed_lines": 16,
+      "prompt_index": 75,
+      "source_end_line_inclusive": 1532,
+      "source_start_line": 1517,
+      "token_lengths": {
+        "Llama-3.2-1B": 4156,
+        "Qwen3-0.6B": 4251,
+        "Qwen3-1.7B": 4251
+      }
+    },
+    {
+      "char_length": 20066,
+      "consumed_lines": 25,
+      "prompt_index": 76,
+      "source_end_line_inclusive": 1549,
+      "source_start_line": 1525,
+      "token_lengths": {
+        "Llama-3.2-1B": 4313,
+        "Qwen3-0.6B": 4400,
+        "Qwen3-1.7B": 4400
+      }
+    },
+    {
+      "char_length": 20548,
+      "consumed_lines": 33,
+      "prompt_index": 77,
+      "source_end_line_inclusive": 1569,
+      "source_start_line": 1537,
+      "token_lengths": {
+        "Llama-3.2-1B": 4268,
+        "Qwen3-0.6B": 4340,
+        "Qwen3-1.7B": 4340
+      }
+    },
+    {
+      "char_length": 19400,
+      "consumed_lines": 26,
+      "prompt_index": 78,
+      "source_end_line_inclusive": 1578,
+      "source_start_line": 1553,
+      "token_lengths": {
+        "Llama-3.2-1B": 4157,
+        "Qwen3-0.6B": 4251,
+        "Qwen3-1.7B": 4251
+      }
+    },
+    {
+      "char_length": 19292,
+      "consumed_lines": 18,
+      "prompt_index": 79,
+      "source_end_line_inclusive": 1583,
+      "source_start_line": 1566,
+      "token_lengths": {
+        "Llama-3.2-1B": 4365,
+        "Qwen3-0.6B": 4455,
+        "Qwen3-1.7B": 4455
+      }
+    },
+    {
+      "char_length": 17710,
+      "consumed_lines": 14,
+      "prompt_index": 80,
+      "source_end_line_inclusive": 1588,
+      "source_start_line": 1575,
+      "token_lengths": {
+        "Llama-3.2-1B": 4254,
+        "Qwen3-0.6B": 4372,
+        "Qwen3-1.7B": 4372
+      }
+    },
+    {
+      "char_length": 17475,
+      "consumed_lines": 24,
+      "prompt_index": 81,
+      "source_end_line_inclusive": 1605,
+      "source_start_line": 1582,
+      "token_lengths": {
+        "Llama-3.2-1B": 4212,
+        "Qwen3-0.6B": 4319,
+        "Qwen3-1.7B": 4319
+      }
+    },
+    {
+      "char_length": 18782,
+      "consumed_lines": 45,
+      "prompt_index": 82,
+      "source_end_line_inclusive": 1638,
+      "source_start_line": 1594,
+      "token_lengths": {
+        "Llama-3.2-1B": 4260,
+        "Qwen3-0.6B": 4408,
+        "Qwen3-1.7B": 4408
+      }
+    },
+    {
+      "char_length": 18157,
+      "consumed_lines": 42,
+      "prompt_index": 83,
+      "source_end_line_inclusive": 1657,
+      "source_start_line": 1616,
+      "token_lengths": {
+        "Llama-3.2-1B": 4144,
+        "Qwen3-0.6B": 4347,
+        "Qwen3-1.7B": 4347
+      }
+    },
+    {
+      "char_length": 17729,
+      "consumed_lines": 39,
+      "prompt_index": 84,
+      "source_end_line_inclusive": 1675,
+      "source_start_line": 1637,
+      "token_lengths": {
+        "Llama-3.2-1B": 4117,
+        "Qwen3-0.6B": 4352,
+        "Qwen3-1.7B": 4352
+      }
+    },
+    {
+      "char_length": 18965,
+      "consumed_lines": 35,
+      "prompt_index": 85,
+      "source_end_line_inclusive": 1691,
+      "source_start_line": 1657,
+      "token_lengths": {
+        "Llama-3.2-1B": 4235,
+        "Qwen3-0.6B": 4404,
+        "Qwen3-1.7B": 4404
+      }
+    },
+    {
+      "char_length": 19872,
+      "consumed_lines": 50,
+      "prompt_index": 86,
+      "source_end_line_inclusive": 1724,
+      "source_start_line": 1675,
+      "token_lengths": {
+        "Llama-3.2-1B": 4247,
+        "Qwen3-0.6B": 4375,
+        "Qwen3-1.7B": 4375
+      }
+    },
+    {
+      "char_length": 20076,
+      "consumed_lines": 39,
+      "prompt_index": 87,
+      "source_end_line_inclusive": 1738,
+      "source_start_line": 1700,
+      "token_lengths": {
+        "Llama-3.2-1B": 4200,
+        "Qwen3-0.6B": 4292,
+        "Qwen3-1.7B": 4292
+      }
+    },
+    {
+      "char_length": 19963,
+      "consumed_lines": 25,
+      "prompt_index": 88,
+      "source_end_line_inclusive": 1744,
+      "source_start_line": 1720,
+      "token_lengths": {
+        "Llama-3.2-1B": 4207,
+        "Qwen3-0.6B": 4248,
+        "Qwen3-1.7B": 4248
+      }
+    },
+    {
+      "char_length": 19352,
+      "consumed_lines": 21,
+      "prompt_index": 89,
+      "source_end_line_inclusive": 1752,
+      "source_start_line": 1732,
+      "token_lengths": {
+        "Llama-3.2-1B": 4111,
+        "Qwen3-0.6B": 4122,
+        "Qwen3-1.7B": 4122
+      }
+    },
+    {
+      "char_length": 19841,
+      "consumed_lines": 21,
+      "prompt_index": 90,
+      "source_end_line_inclusive": 1762,
+      "source_start_line": 1742,
+      "token_lengths": {
+        "Llama-3.2-1B": 4213,
+        "Qwen3-0.6B": 4253,
+        "Qwen3-1.7B": 4253
+      }
+    },
+    {
+      "char_length": 20243,
+      "consumed_lines": 22,
+      "prompt_index": 91,
+      "source_end_line_inclusive": 1773,
+      "source_start_line": 1752,
+      "token_lengths": {
+        "Llama-3.2-1B": 4395,
+        "Qwen3-0.6B": 4456,
+        "Qwen3-1.7B": 4456
+      }
+    },
+    {
+      "char_length": 20072,
+      "consumed_lines": 19,
+      "prompt_index": 92,
+      "source_end_line_inclusive": 1781,
+      "source_start_line": 1763,
+      "token_lengths": {
+        "Llama-3.2-1B": 4388,
+        "Qwen3-0.6B": 4445,
+        "Qwen3-1.7B": 4445
+      }
+    },
+    {
+      "char_length": 20075,
+      "consumed_lines": 23,
+      "prompt_index": 93,
+      "source_end_line_inclusive": 1795,
+      "source_start_line": 1773,
+      "token_lengths": {
+        "Llama-3.2-1B": 4371,
+        "Qwen3-0.6B": 4479,
+        "Qwen3-1.7B": 4479
+      }
+    },
+    {
+      "char_length": 19032,
+      "consumed_lines": 27,
+      "prompt_index": 94,
+      "source_end_line_inclusive": 1811,
+      "source_start_line": 1785,
+      "token_lengths": {
+        "Llama-3.2-1B": 4100,
+        "Qwen3-0.6B": 4246,
+        "Qwen3-1.7B": 4246
+      }
+    },
+    {
+      "char_length": 20403,
+      "consumed_lines": 30,
+      "prompt_index": 95,
+      "source_end_line_inclusive": 1828,
+      "source_start_line": 1799,
+      "token_lengths": {
+        "Llama-3.2-1B": 4212,
+        "Qwen3-0.6B": 4359,
+        "Qwen3-1.7B": 4359
+      }
+    },
+    {
+      "char_length": 20937,
+      "consumed_lines": 39,
+      "prompt_index": 96,
+      "source_end_line_inclusive": 1852,
+      "source_start_line": 1814,
+      "token_lengths": {
+        "Llama-3.2-1B": 4219,
+        "Qwen3-0.6B": 4384,
+        "Qwen3-1.7B": 4384
+      }
+    },
+    {
+      "char_length": 19323,
+      "consumed_lines": 44,
+      "prompt_index": 97,
+      "source_end_line_inclusive": 1877,
+      "source_start_line": 1834,
+      "token_lengths": {
+        "Llama-3.2-1B": 4216,
+        "Qwen3-0.6B": 4341,
+        "Qwen3-1.7B": 4341
+      }
+    },
+    {
+      "char_length": 18219,
+      "consumed_lines": 50,
+      "prompt_index": 98,
+      "source_end_line_inclusive": 1905,
+      "source_start_line": 1856,
+      "token_lengths": {
+        "Llama-3.2-1B": 4112,
+        "Qwen3-0.6B": 4176,
+        "Qwen3-1.7B": 4176
+      }
+    },
+    {
+      "char_length": 18891,
+      "consumed_lines": 57,
+      "prompt_index": 99,
+      "source_end_line_inclusive": 1937,
+      "source_start_line": 1881,
+      "token_lengths": {
+        "Llama-3.2-1B": 4135,
+        "Qwen3-0.6B": 4206,
+        "Qwen3-1.7B": 4206
+      }
+    }
+  ],
+  "source": "out/wikitext103_test_prompts_full.txt",
+  "source_line_count": 2891,
+  "target_count": 100,
+  "tokenizer_paths": {
+    "Llama-3.2-1B": "checkpoints/meta-llama/Llama-3.2-1B/tokenizer.model",
+    "Qwen3-0.6B": "checkpoints/Qwen/Qwen3-0.6B/tokenizer.json",
+    "Qwen3-1.7B": "checkpoints/Qwen/Qwen3-1.7B/tokenizer.json"
+  }
+}

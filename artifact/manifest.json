@@ -1,0 +1,193 @@
+{
+  "schema_version": 2,
+  "artifact_status": "from-simulator-through-paper",
+  "source_date_epoch": 1781753254,
+  "default_command": "./artifact/run.sh",
+  "experiment_counts": {
+    "main_wikitext": 9,
+    "mt_bench": 12,
+    "verify_adc": 27,
+    "prompt_length": 6,
+    "delta_ablation": 9,
+    "no_delta_ablation": 9,
+    "standalone_draft": 1,
+    "gpu_baseline": 3,
+    "total": 76
+  },
+  "secondary_measurements": {
+    "decode_delta_cdf": 1,
+    "verify_adc_quality_model_modes": 12,
+    "clean_vs_noise_quality_evaluations": 6,
+    "clean_vs_noise_acceptance_runs": 12
+  },
+  "historical_projections": [
+    {
+      "result_family": "main_wikitext",
+      "simulator": "12-bit absolute verifier",
+      "calculator": "10-bit delta verifier with 8-bit feedback DAC"
+    },
+    {
+      "result_family": "prompt_length",
+      "simulator": "12-bit absolute verifier",
+      "calculator": "10-bit delta verifier with 8-bit feedback DAC"
+    },
+    {
+      "result_family": "delta_ablation",
+      "simulator": "8-bit delta verifier",
+      "calculator": "10-bit delta verifier"
+    },
+    {
+      "result_family": "no_delta_ablation",
+      "simulator": "12-bit absolute verifier",
+      "calculator": "10-bit absolute verifier"
+    }
+  ],
+  "figures": [
+    {
+      "paper_id": "fig:delta_motivation",
+      "script": "scripts/figures/figure_delta_readout_panel_a.py",
+      "arguments": [
+        "--input-json",
+        "{data_root}/qwen0p6b_decode_stats.json",
+        "--output-dir",
+        "{output_dir}"
+      ],
+      "outputs": [
+        "fig_delta_readout_panel_a.pdf",
+        "fig_delta_readout_panel_a.png"
+      ]
+    },
+    {
+      "paper_id": "fig:overall-best",
+      "script": "scripts/figures/figure_overall_best.py",
+      "arguments": [
+        "--sweep-root",
+        "{data_root}/current_workload_ppa_L64_T32",
+        "--gpu-root",
+        "{data_root}/GPU_baseline",
+        "--xformer-root",
+        "{data_root}/xformer_stage_decoder_calibrated/decoder_stage_level_l64",
+        "--output-dir",
+        "{output_dir}"
+      ],
+      "outputs": [
+        "fig_overall_best.pdf",
+        "fig_overall_best.png"
+      ]
+    },
+    {
+      "paper_id": "fig:draft-adc-fixed-k",
+      "script": "scripts/figures/figure_adc_k_sweep_matrix.py",
+      "arguments": [
+        "--input-root",
+        "{data_root}/current_workload_ppa_L64_T32",
+        "--mt-bench-root",
+        "{data_root}/mt_bench_hwtrue",
+        "--k",
+        "5",
+        "--output-dir",
+        "{output_dir}"
+      ],
+      "outputs": [
+        "fig_draft_adc_fixed_k.pdf",
+        "fig_draft_adc_fixed_k.png"
+      ]
+    },
+    {
+      "paper_id": "fig:prompt-length-k-sweep",
+      "script": "scripts/figures/figure_prompt_length_k_sweep.py",
+      "arguments": [
+        "--sweep-root",
+        "{data_root}/prompt-length-K_sweep_matrix",
+        "--output-dir",
+        "{output_dir}"
+      ],
+      "outputs": [
+        "fig_prompt_length_k_sweep.pdf",
+        "fig_prompt_length_k_sweep.png"
+      ]
+    },
+    {
+      "paper_id": "fig:k-sweep-prompt-matrix",
+      "script": "scripts/figures/figure_k_sweep_prompt_matrix.py",
+      "arguments": [
+        "--sweep-root",
+        "{data_root}/current_workload_ppa_L64_T32",
+        "--mt-bench-root",
+        "{data_root}/mt_bench_hwtrue",
+        "--output-dir",
+        "{output_dir}"
+      ],
+      "outputs": [
+        "fig_k_sweep_prompt_matrix.pdf",
+        "fig_k_sweep_prompt_matrix.png"
+      ]
+    },
+    {
+      "paper_id": "fig:clean-vs-noisetuned",
+      "script": "scripts/figures/figure_reference_and_delta.py",
+      "arguments": [
+        "--main-table",
+        "{data_root}/clean_vs_noisetuned/paper_clean_vs_noise_resistance_main_table.csv",
+        "--delta-dir",
+        "{data_root}/delta_vs_no-delta/delta_verify10",
+        "--no-delta-dir",
+        "{data_root}/delta_vs_no-delta/no_delta_verify10",
+        "--output-dir",
+        "{output_dir}"
+      ],
+      "outputs": [
+        "fig_reference_and_delta.pdf",
+        "fig_reference_and_delta.png"
+      ]
+    },
+    {
+      "paper_id": "fig:hardware-breakdown",
+      "script": "scripts/figures/figure_hardware_breakdown.py",
+      "arguments": [
+        "--input-csv",
+        "{data_root}/qwen3_1p7b_hyflexpim_6_10_k8_breakdown_tidy.csv",
+        "--energy-csv",
+        "{data_root}/qwen3_1p7b_hyflexpim_6_10_k8_total_energy_components.csv",
+        "--stage-csv",
+        "{data_root}/qwen3_1p7b_hyflexpim_6_10_k8_stage_latency.csv",
+        "--output-dir",
+        "{output_dir}"
+      ],
+      "outputs": [
+        "fig_hardware_breakdown.pdf",
+        "fig_hardware_breakdown.png"
+      ]
+    }
+  ],
+  "generated_table_sources": [
+    "tables/attention_cim_provisioning_mt.csv",
+    "tables/long_context_attention_cim_sensitivity.csv",
+    "tables/standalone_draft_legacy.csv",
+    "tables/verify_adc_sensitivity.csv",
+    "tables/pipeline_overhang.csv",
+    "no_pipeline_ablation/qwen3_1p7b_6_10_l64_no_pipeline.csv"
+  ],
+  "paper_table_fragments": [
+    {
+      "paper_id": "tab:attn-provision",
+      "source": "tables/attention_cim_provisioning_mt.csv",
+      "output": "paper/generated/attention_cim_provisioning_mt.tex"
+    },
+    {
+      "paper_id": "tab:standalone-draft",
+      "source": "tables/standalone_draft_legacy.csv",
+      "output": "paper/generated/standalone_draft_legacy.tex"
+    },
+    {
+      "paper_id": "tab:verify-adc-sensitivity",
+      "source": "tables/verify_adc_sensitivity.csv",
+      "output": "paper/generated/verify_adc_sensitivity.tex"
+    },
+    {
+      "paper_id": "tab:long-context-attn",
+      "source": "tables/long_context_attention_cim_sensitivity.csv",
+      "output": "paper/generated/long_context_attention_cim_sensitivity.tex"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "model.pth": {
+    "counts": [
+      955,
+      261,
+      91,
+      53,
+      32,
+      88
+    ],
+    "total_bursts": 1480,
+    "mean_accepted": 0.7905405405405406,
+    "meta": {
+      "processed_prompts": 83,
+      "skipped_short_prompts": 17,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_cons_step400.pth": {
+    "counts": [
+      53,
+      31,
+      38,
+      26,
+      31,
+      383
+    ],
+    "total_bursts": 562,
+    "mean_accepted": 3.9572953736654806,
+    "meta": {
+      "processed_prompts": 83,
+      "skipped_short_prompts": 17,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_klmix_lr5e6_t2_step25.pth": {
+    "counts": [
+      799,
+      299,
+      98,
+      48,
+      37,
+      99
+    ],
+    "total_bursts": 1380,
+    "mean_accepted": 0.9289855072463769,
+    "meta": {
+      "processed_prompts": 83,
+      "skipped_short_prompts": 17,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  },
+  "model_wikitext_noise_ft_rel10_write_teacher_klmix_lr5e6_t2_step50.pth": {
+    "counts": [
+      800,
+      321,
+      118,
+      56,
+      28,
+      80
+    ],
+    "total_bursts": 1403,
+    "mean_accepted": 0.8816821097647898,
+    "meta": {
+      "processed_prompts": 83,
+      "skipped_short_prompts": 17,
+      "truncated_prompts": 82,
+      "num_samples_per_prompt": 1
+    }
+  }
+}

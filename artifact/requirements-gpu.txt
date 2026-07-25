@@ -1,0 +1,9 @@
+# PyTorch is installed separately from its cu124 index by run.sh.
+sentencepiece==0.2.1
+tiktoken==0.12.0
+blobfile==3.1.0
+safetensors==0.7.0
+huggingface-hub==1.6.0
+transformers==5.3.0
+pyarrow==16.1.0
+pandas==2.2.2

@@ -1,0 +1,823 @@
+{
+  "area_breakdown_mm2": {
+    "off_chip_hbm_mm2": 5916.6,
+    "on_chip_components": {
+      "adc_draft_mm2": 47.1820204443742,
+      "adc_residual_mm2": 23.5910102221871,
+      "arrays_mm2": 13.824000000000002,
+      "attention_cim_mac_mm2": 1.64352,
+      "attention_cim_sram_mm2": 111.2868,
+      "dac_mm2": 1.44,
+      "digital_overhead_mm2": 0.545784,
+      "fabric_mm2": 0.01464,
+      "input_registers_mm2": 0.18719999999999998,
+      "io_buffers_mm2": 0.0,
+      "mux_mm2": 0.0,
+      "output_registers_mm2": 0.37151999999999996,
+      "snh_mm2": 0.025920000000000002,
+      "sram_mm2": 18.5478,
+      "subarray_switches_mm2": 0.0,
+      "tia_mm2": 0.0,
+      "write_drivers_mm2": 0.0
+    },
+    "on_chip_mm2": 218.6602146665613
+  },
+  "generated_at": "2026-06-14T08:43:43.450747+00:00",
+  "hardware_knobs": {
+    "library": "song_analog_sramcim_2025_v1",
+    "mode": "knob-based",
+    "reuse_policy": "reread",
+    "schedule": "layer-pipelined"
+  },
+  "hardware_mode": "knob-based",
+  "model_knobs": {
+    "activation_bits": 8,
+    "d_ff": 4096,
+    "d_model": 1024,
+    "draft_policy": {
+      "default": {
+        "ffn": "draft",
+        "qkv": "draft",
+        "wo": "draft"
+      },
+      "per_layer": {}
+    },
+    "ffn_expansion": 4.0,
+    "ffn_type": "mlp",
+    "n_heads": 16,
+    "n_kv_heads": 16,
+    "n_layers": 24,
+    "name": "bert-large-xformer-workload"
+  },
+  "notes": [
+    "This report evaluates BERT/encoder-style full-sequence inference on the configured hardware.",
+    "The same HardwareConfig/component library is reused; only workload and timing semantics differ from the decoder calculator."
+  ],
+  "paths": {
+    "hardware": "examples/hardware_traditional_bitslice_1bdac_6badc_iso_parallel.yaml",
+    "model": "/tmp/resspec_xformer_encoder_20260614/model_bert_large_xformer.yaml"
+  },
+  "points": [
+    {
+      "breakdown": {
+        "activation_counts": {
+          "adc_draft_conversions": 14495514624.0,
+          "adc_residual_conversions": 14495514624.0,
+          "array_activations": 452984832.0,
+          "dac_conversions": 14495514624.0
+        },
+        "channels": {
+          "compute_energy_pj": 337982569595.3695,
+          "compute_latency_ns": 55848648.47802716,
+          "movement_energy_pj": 0.0,
+          "movement_latency_ns": 0.0
+        },
+        "components": {
+          "adc_draft_energy_pj": 8193200423.179447,
+          "adc_draft_latency_ns": 4501133.284462403,
+          "adc_residual_energy_pj": 8193200423.179447,
+          "adc_residual_latency_ns": 9002266.568924805,
+          "arrays_energy_pj": 1075485081.6,
+          "arrays_latency_ns": 5898240.0,
+          "attention_cim_sram_energy_pj": 241406941593.59998,
+          "attention_cim_sram_latency_ns": 37767740.418925695,
+          "attention_engine_energy_pj": 43380726615.2448,
+          "attention_engine_latency_ns": 3451313.0057142507,
+          "buffers_add_energy_pj": 20554639736.831997,
+          "buffers_add_latency_ns": 589824.0,
+          "control_energy_pj": 13550919951.928984,
+          "control_latency_ns": 18063.36,
+          "dac_energy_pj": 1316973772.8,
+          "dac_latency_ns": 1474560.0,
+          "elementwise_unit_energy_pj": 0.0,
+          "elementwise_unit_latency_ns": 0.0,
+          "fabric_energy_pj": 0.0,
+          "fabric_latency_ns": 0.0,
+          "hbm_energy_pj": 0.0,
+          "hbm_latency_ns": 0.0,
+          "input_registers_energy_pj": 23003136.0,
+          "input_registers_latency_ns": 0.0,
+          "io_buffers_energy_pj": 0.0,
+          "io_buffers_latency_ns": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "mux_energy_pj": 0.0,
+          "mux_latency_ns": 0.0,
+          "output_registers_energy_pj": 93782016.0,
+          "output_registers_latency_ns": 0.0,
+          "snh_energy_pj": 530.8416,
+          "snh_latency_ns": 0.0,
+          "softmax_unit_energy_pj": 193696314.1632,
+          "softmax_unit_latency_ns": 57507.84,
+          "sram_energy_pj": 0.0,
+          "sram_latency_ns": 0.0,
+          "subarray_switches_energy_pj": 0.0,
+          "subarray_switches_latency_ns": 0.0,
+          "tia_energy_pj": 0.0,
+          "tia_latency_ns": 0.0,
+          "write_drivers_energy_pj": 0.0,
+          "write_drivers_latency_ns": 0.0
+        },
+        "dpu_features": {
+          "attention_pv_energy_pj": 21690363307.6224,
+          "attention_pv_latency_ns": 1725656.5028571254,
+          "attention_pv_ops": 3623878656.0,
+          "attention_qk_energy_pj": 21690363307.6224,
+          "attention_qk_latency_ns": 1725656.5028571254,
+          "attention_qk_ops": 3623878656.0,
+          "attention_softmax_energy_pj": 193696314.1632,
+          "attention_softmax_latency_ns": 57507.84,
+          "attention_softmax_ops": 56623104.0,
+          "ffn_activation_energy_pj": 0.0,
+          "ffn_activation_latency_ns": 0.0,
+          "ffn_activation_ops": 0.0,
+          "ffn_gate_multiply_energy_pj": 0.0,
+          "ffn_gate_multiply_latency_ns": 0.0,
+          "ffn_gate_multiply_ops": 0.0,
+          "kv_cache_update_energy_pj": 0.0,
+          "kv_cache_update_latency_ns": 0.0,
+          "kv_cache_update_ops": 0.0
+        },
+        "energy_pj": 337982569595.36945,
+        "latency_ns": 55848648.47802716,
+        "memory_traffic": {
+          "fabric_read_bytes": 0.0,
+          "fabric_write_bytes": 0.0,
+          "hbm_read_bytes": 0.0,
+          "hbm_write_bytes": 0.0,
+          "sram_read_bytes": 0.0,
+          "sram_write_bytes": 0.0
+        },
+        "stages": {
+          "buffers_add_energy_pj": 20554639736.831997,
+          "buffers_add_latency_ns": 589824.0,
+          "control_energy_pj": 13550919951.928984,
+          "control_latency_ns": 18063.36,
+          "digital_mm2": 0.0,
+          "elementwise_energy_pj": 0.0,
+          "elementwise_latency_ns": 0.0,
+          "ffn_energy_pj": 12597096922.40033,
+          "ffn_latency_ns": 6982099.926693605,
+          "ffn_mm2": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "pv_energy_pj": 142393834104.4224,
+          "pv_latency_ns": 20609526.712319974,
+          "qk_energy_pj": 142393834104.4224,
+          "qk_latency_ns": 20609526.712319974,
+          "qkv_energy_pj": 4723911345.900124,
+          "qkv_latency_ns": 3491049.9633468026,
+          "qkv_mm2": 0.0,
+          "softmax_energy_pj": 193696314.1632,
+          "softmax_latency_ns": 57507.84,
+          "wo_energy_pj": 1574637115.3000412,
+          "wo_latency_ns": 3491049.9633468026,
+          "wo_mm2": 0.0
+        }
+      },
+      "dataflow": "traditional",
+      "metrics": {
+        "effective_tops_2op_per_mac": 4.413363231322852,
+        "effective_tops_per_w_2op_per_mac": 0.7292694768463496,
+        "energy_pj_per_sequence": 337982569595.36945,
+        "latency_ns_per_sequence": 55848648.47802716,
+        "sequences_per_joule": 2.958732461254418,
+        "sequences_per_s": 17.905536252921777
+      },
+      "notes": [
+        "Encoder path charges full-sequence linear layers and LxL self-attention; decoder KV-cache traffic is not modeled."
+      ],
+      "sequence_block": null,
+      "sequence_length": 384,
+      "workload": {
+        "attention_pv_macs": 3623878656.0,
+        "attention_qk_macs": 3623878656.0,
+        "attention_softmax_ops": 56623104.0,
+        "linear_macs": 115964116992.0,
+        "model": "bert-large-xformer-workload",
+        "sequence_block": null,
+        "sequence_length": 384,
+        "total_macs": 123211874304.0,
+        "total_ops_2op_per_mac_plus_softmax": 246480371712.0
+      }
+    },
+    {
+      "breakdown": {
+        "activation_counts": {
+          "adc_draft_conversions": 14495514624.0,
+          "adc_residual_conversions": 14495514624.0,
+          "array_activations": 452984832.0,
+          "dac_conversions": 14495514624.0
+        },
+        "channels": {
+          "compute_energy_pj": 337282652598.99786,
+          "compute_latency_ns": 55848648.478027165,
+          "movement_energy_pj": 0.0,
+          "movement_latency_ns": 0.0
+        },
+        "components": {
+          "adc_draft_energy_pj": 8193200423.179447,
+          "adc_draft_latency_ns": 4501133.284462403,
+          "adc_residual_energy_pj": 8193200423.179447,
+          "adc_residual_latency_ns": 9002266.568924805,
+          "arrays_energy_pj": 1075485081.6,
+          "arrays_latency_ns": 5898240.0,
+          "attention_cim_sram_energy_pj": 241406941593.59998,
+          "attention_cim_sram_latency_ns": 37767740.41892565,
+          "attention_engine_energy_pj": 43380726615.2448,
+          "attention_engine_latency_ns": 3451313.005714292,
+          "buffers_add_energy_pj": 20554639736.831997,
+          "buffers_add_latency_ns": 589824.0,
+          "control_energy_pj": 12851002955.557344,
+          "control_latency_ns": 18063.36,
+          "dac_energy_pj": 1316973772.8,
+          "dac_latency_ns": 1474560.0,
+          "elementwise_unit_energy_pj": 0.0,
+          "elementwise_unit_latency_ns": 0.0,
+          "fabric_energy_pj": 0.0,
+          "fabric_latency_ns": 0.0,
+          "hbm_energy_pj": 0.0,
+          "hbm_latency_ns": 0.0,
+          "input_registers_energy_pj": 23003136.0,
+          "input_registers_latency_ns": 0.0,
+          "io_buffers_energy_pj": 0.0,
+          "io_buffers_latency_ns": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "mux_energy_pj": 0.0,
+          "mux_latency_ns": 0.0,
+          "output_registers_energy_pj": 93782016.0,
+          "output_registers_latency_ns": 0.0,
+          "snh_energy_pj": 530.8416,
+          "snh_latency_ns": 0.0,
+          "softmax_unit_energy_pj": 193696314.1632,
+          "softmax_unit_latency_ns": 57507.84000000001,
+          "sram_energy_pj": 0.0,
+          "sram_latency_ns": 0.0,
+          "subarray_switches_energy_pj": 0.0,
+          "subarray_switches_latency_ns": 0.0,
+          "tia_energy_pj": 0.0,
+          "tia_latency_ns": 0.0,
+          "write_drivers_energy_pj": 0.0,
+          "write_drivers_latency_ns": 0.0
+        },
+        "dpu_features": {
+          "attention_pv_energy_pj": 21690363307.6224,
+          "attention_pv_latency_ns": 1725656.502857146,
+          "attention_pv_ops": 3623878656.0,
+          "attention_qk_energy_pj": 21690363307.6224,
+          "attention_qk_latency_ns": 1725656.502857146,
+          "attention_qk_ops": 3623878656.0,
+          "attention_softmax_energy_pj": 193696314.1632,
+          "attention_softmax_latency_ns": 57507.84000000001,
+          "attention_softmax_ops": 56623104.0,
+          "ffn_activation_energy_pj": 0.0,
+          "ffn_activation_latency_ns": 0.0,
+          "ffn_activation_ops": 0.0,
+          "ffn_gate_multiply_energy_pj": 0.0,
+          "ffn_gate_multiply_latency_ns": 0.0,
+          "ffn_gate_multiply_ops": 0.0,
+          "kv_cache_update_energy_pj": 0.0,
+          "kv_cache_update_latency_ns": 0.0,
+          "kv_cache_update_ops": 0.0
+        },
+        "energy_pj": 337282652598.99774,
+        "latency_ns": 52964016.17523815,
+        "memory_traffic": {
+          "fabric_read_bytes": 0.0,
+          "fabric_write_bytes": 0.0,
+          "hbm_read_bytes": 0.0,
+          "hbm_write_bytes": 0.0,
+          "sram_read_bytes": 0.0,
+          "sram_write_bytes": 0.0
+        },
+        "stages": {
+          "buffers_add_energy_pj": 20554639736.831997,
+          "buffers_add_latency_ns": 589824.0,
+          "control_energy_pj": 12851002955.557344,
+          "control_latency_ns": 18063.36,
+          "digital_mm2": 0.0,
+          "elementwise_energy_pj": 0.0,
+          "elementwise_latency_ns": 0.0,
+          "ffn_energy_pj": 12597096922.40033,
+          "ffn_latency_ns": 6982099.926693605,
+          "ffn_mm2": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "pv_energy_pj": 142393834104.42236,
+          "pv_latency_ns": 20912313.10225103,
+          "qk_energy_pj": 142393834104.42236,
+          "qk_latency_ns": 20912313.10225103,
+          "qkv_energy_pj": 4723911345.900124,
+          "qkv_latency_ns": 0.0,
+          "qkv_mm2": 0.0,
+          "softmax_energy_pj": 193696314.1632,
+          "softmax_latency_ns": 58352.72069567964,
+          "wo_energy_pj": 1574637115.3000412,
+          "wo_latency_ns": 3491049.9633468026,
+          "wo_mm2": 0.0
+        }
+      },
+      "dataflow": "sequence_blocked",
+      "metrics": {
+        "effective_tops_2op_per_mac": 4.653732656837965,
+        "effective_tops_per_w_2op_per_mac": 0.7307828309955969,
+        "energy_pj_per_sequence": 337282652598.99774,
+        "latency_ns_per_sequence": 52964016.17523815,
+        "sequences_per_joule": 2.9648723179039997,
+        "sequences_per_s": 18.88074342193714
+      },
+      "notes": [
+        "Encoder path charges full-sequence linear layers and LxL self-attention; decoder KV-cache traffic is not modeled.",
+        "Sequence-blocked latency overlaps QKV projection for the next block with attention for the current block; it is an X-Former-style approximation, not an author simulator reproduction."
+      ],
+      "sequence_block": 64,
+      "sequence_length": 384,
+      "workload": {
+        "attention_pv_macs": 3623878656.0,
+        "attention_qk_macs": 3623878656.0,
+        "attention_softmax_ops": 56623104.0,
+        "linear_macs": 115964116992.0,
+        "model": "bert-large-xformer-workload",
+        "sequence_block": 64,
+        "sequence_length": 384,
+        "total_macs": 123211874304.0,
+        "total_ops_2op_per_mac_plus_softmax": 246480371712.0
+      }
+    },
+    {
+      "breakdown": {
+        "activation_counts": {
+          "adc_draft_conversions": 19327352832.0,
+          "adc_residual_conversions": 19327352832.0,
+          "array_activations": 603979776.0,
+          "dac_conversions": 19327352832.0
+        },
+        "channels": {
+          "compute_energy_pj": 581753009950.0822,
+          "compute_latency_ns": 92810002.9772131,
+          "movement_energy_pj": 0.0,
+          "movement_latency_ns": 0.0
+        },
+        "components": {
+          "adc_draft_energy_pj": 10924267230.90593,
+          "adc_draft_latency_ns": 6001511.04594987,
+          "adc_residual_energy_pj": 10924267230.90593,
+          "adc_residual_latency_ns": 12003022.09189974,
+          "arrays_energy_pj": 1433980108.8,
+          "arrays_latency_ns": 7864320.0,
+          "attention_cim_sram_energy_pj": 429167896166.39996,
+          "attention_cim_sram_latency_ns": 67142649.63364899,
+          "attention_engine_energy_pj": 77121291760.43521,
+          "attention_engine_latency_ns": 6135667.5657144915,
+          "buffers_add_energy_pj": 27406186315.775997,
+          "buffers_add_latency_ns": 786432.0,
+          "control_energy_pj": 22519092859.71369,
+          "control_latency_ns": 24084.48,
+          "dac_energy_pj": 1755965030.3999999,
+          "dac_latency_ns": 1966080.0,
+          "elementwise_unit_energy_pj": 0.0,
+          "elementwise_unit_latency_ns": 0.0,
+          "fabric_energy_pj": 0.0,
+          "fabric_latency_ns": 0.0,
+          "hbm_energy_pj": 0.0,
+          "hbm_latency_ns": 0.0,
+          "input_registers_energy_pj": 30670848.0,
+          "input_registers_latency_ns": 0.0,
+          "io_buffers_energy_pj": 0.0,
+          "io_buffers_latency_ns": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "mux_energy_pj": 0.0,
+          "mux_latency_ns": 0.0,
+          "output_registers_energy_pj": 125042688.0,
+          "output_registers_latency_ns": 0.0,
+          "snh_energy_pj": 707.7888,
+          "snh_latency_ns": 0.0,
+          "softmax_unit_energy_pj": 344349002.9568,
+          "softmax_unit_latency_ns": 102236.16,
+          "sram_energy_pj": 0.0,
+          "sram_latency_ns": 0.0,
+          "subarray_switches_energy_pj": 0.0,
+          "subarray_switches_latency_ns": 0.0,
+          "tia_energy_pj": 0.0,
+          "tia_latency_ns": 0.0,
+          "write_drivers_energy_pj": 0.0,
+          "write_drivers_latency_ns": 0.0
+        },
+        "dpu_features": {
+          "attention_pv_energy_pj": 38560645880.217606,
+          "attention_pv_latency_ns": 3067833.7828572458,
+          "attention_pv_ops": 6442450944.0,
+          "attention_qk_energy_pj": 38560645880.217606,
+          "attention_qk_latency_ns": 3067833.7828572458,
+          "attention_qk_ops": 6442450944.0,
+          "attention_softmax_energy_pj": 344349002.9568,
+          "attention_softmax_latency_ns": 102236.16,
+          "attention_softmax_ops": 100663296.0,
+          "ffn_activation_energy_pj": 0.0,
+          "ffn_activation_latency_ns": 0.0,
+          "ffn_activation_ops": 0.0,
+          "ffn_gate_multiply_energy_pj": 0.0,
+          "ffn_gate_multiply_latency_ns": 0.0,
+          "ffn_gate_multiply_ops": 0.0,
+          "kv_cache_update_energy_pj": 0.0,
+          "kv_cache_update_latency_ns": 0.0,
+          "kv_cache_update_ops": 0.0
+        },
+        "energy_pj": 581753009950.0823,
+        "latency_ns": 92810002.9772131,
+        "memory_traffic": {
+          "fabric_read_bytes": 0.0,
+          "fabric_write_bytes": 0.0,
+          "hbm_read_bytes": 0.0,
+          "hbm_write_bytes": 0.0,
+          "sram_read_bytes": 0.0,
+          "sram_write_bytes": 0.0
+        },
+        "stages": {
+          "buffers_add_energy_pj": 27406186315.775997,
+          "buffers_add_latency_ns": 786432.0,
+          "control_energy_pj": 22519092859.71369,
+          "control_latency_ns": 24084.48,
+          "digital_mm2": 0.0,
+          "elementwise_energy_pj": 0.0,
+          "elementwise_latency_ns": 0.0,
+          "ffn_energy_pj": 16796129229.867107,
+          "ffn_latency_ns": 9309466.568924807,
+          "ffn_mm2": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "pv_energy_pj": 253144593963.41757,
+          "pv_latency_ns": 36639158.59968174,
+          "qk_energy_pj": 253144593963.41757,
+          "qk_latency_ns": 36639158.59968174,
+          "qkv_energy_pj": 6298548461.200165,
+          "qkv_latency_ns": 4654733.2844624035,
+          "qkv_mm2": 0.0,
+          "softmax_energy_pj": 344349002.9568,
+          "softmax_latency_ns": 102236.16,
+          "wo_energy_pj": 2099516153.7333884,
+          "wo_latency_ns": 4654733.2844624035,
+          "wo_mm2": 0.0
+        }
+      },
+      "dataflow": "traditional",
+      "metrics": {
+        "effective_tops_2op_per_mac": 3.6106895984722294,
+        "effective_tops_per_w_2op_per_mac": 0.5760315918481524,
+        "energy_pj_per_sequence": 581753009950.0823,
+        "latency_ns_per_sequence": 92810002.9772131,
+        "sequences_per_joule": 1.7189425458852472,
+        "sequences_per_s": 10.774700656410085
+      },
+      "notes": [
+        "Encoder path charges full-sequence linear layers and LxL self-attention; decoder KV-cache traffic is not modeled."
+      ],
+      "sequence_block": null,
+      "sequence_length": 512,
+      "workload": {
+        "attention_pv_macs": 6442450944.0,
+        "attention_qk_macs": 6442450944.0,
+        "attention_softmax_ops": 100663296.0,
+        "linear_macs": 154618822656.0,
+        "model": "bert-large-xformer-workload",
+        "sequence_block": null,
+        "sequence_length": 512,
+        "total_macs": 167503724544.0,
+        "total_ops_2op_per_mac_plus_softmax": 335108112384.0
+      }
+    },
+    {
+      "breakdown": {
+        "activation_counts": {
+          "adc_draft_conversions": 19327352832.0,
+          "adc_residual_conversions": 19327352832.0,
+          "array_activations": 603979776.0,
+          "dac_conversions": 19327352832.0
+        },
+        "channels": {
+          "compute_energy_pj": 580770740941.6158,
+          "compute_latency_ns": 92810002.97720952,
+          "movement_energy_pj": 0.0,
+          "movement_latency_ns": 0.0
+        },
+        "components": {
+          "adc_draft_energy_pj": 10924267230.90593,
+          "adc_draft_latency_ns": 6001511.04594987,
+          "adc_residual_energy_pj": 10924267230.90593,
+          "adc_residual_latency_ns": 12003022.09189974,
+          "arrays_energy_pj": 1433980108.8,
+          "arrays_latency_ns": 7864320.0,
+          "attention_cim_sram_energy_pj": 429167896166.4,
+          "attention_cim_sram_latency_ns": 67142649.63364561,
+          "attention_engine_energy_pj": 77121291760.4352,
+          "attention_engine_latency_ns": 6135667.565714298,
+          "buffers_add_energy_pj": 27406186315.775997,
+          "buffers_add_latency_ns": 786432.0,
+          "control_energy_pj": 21536823851.247467,
+          "control_latency_ns": 24084.48,
+          "dac_energy_pj": 1755965030.3999999,
+          "dac_latency_ns": 1966080.0,
+          "elementwise_unit_energy_pj": 0.0,
+          "elementwise_unit_latency_ns": 0.0,
+          "fabric_energy_pj": 0.0,
+          "fabric_latency_ns": 0.0,
+          "hbm_energy_pj": 0.0,
+          "hbm_latency_ns": 0.0,
+          "input_registers_energy_pj": 30670848.0,
+          "input_registers_latency_ns": 0.0,
+          "io_buffers_energy_pj": 0.0,
+          "io_buffers_latency_ns": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "mux_energy_pj": 0.0,
+          "mux_latency_ns": 0.0,
+          "output_registers_energy_pj": 125042688.0,
+          "output_registers_latency_ns": 0.0,
+          "snh_energy_pj": 707.7888,
+          "snh_latency_ns": 0.0,
+          "softmax_unit_energy_pj": 344349002.9568,
+          "softmax_unit_latency_ns": 102236.16,
+          "sram_energy_pj": 0.0,
+          "sram_latency_ns": 0.0,
+          "subarray_switches_energy_pj": 0.0,
+          "subarray_switches_latency_ns": 0.0,
+          "tia_energy_pj": 0.0,
+          "tia_latency_ns": 0.0,
+          "write_drivers_energy_pj": 0.0,
+          "write_drivers_latency_ns": 0.0
+        },
+        "dpu_features": {
+          "attention_pv_energy_pj": 38560645880.2176,
+          "attention_pv_latency_ns": 3067833.782857149,
+          "attention_pv_ops": 6442450944.0,
+          "attention_qk_energy_pj": 38560645880.2176,
+          "attention_qk_latency_ns": 3067833.782857149,
+          "attention_qk_ops": 6442450944.0,
+          "attention_softmax_energy_pj": 344349002.9568,
+          "attention_softmax_latency_ns": 102236.16,
+          "attention_softmax_ops": 100663296.0,
+          "ffn_activation_energy_pj": 0.0,
+          "ffn_activation_latency_ns": 0.0,
+          "ffn_activation_ops": 0.0,
+          "ffn_gate_multiply_energy_pj": 0.0,
+          "ffn_gate_multiply_latency_ns": 0.0,
+          "ffn_gate_multiply_ops": 0.0,
+          "kv_cache_update_energy_pj": 0.0,
+          "kv_cache_update_latency_ns": 0.0,
+          "kv_cache_update_ops": 0.0
+        },
+        "energy_pj": 580770740941.616,
+        "latency_ns": 88761687.35330491,
+        "memory_traffic": {
+          "fabric_read_bytes": 0.0,
+          "fabric_write_bytes": 0.0,
+          "hbm_read_bytes": 0.0,
+          "hbm_write_bytes": 0.0,
+          "sram_read_bytes": 0.0,
+          "sram_write_bytes": 0.0
+        },
+        "stages": {
+          "buffers_add_energy_pj": 27406186315.775997,
+          "buffers_add_latency_ns": 786432.0,
+          "control_energy_pj": 21536823851.247467,
+          "control_latency_ns": 24084.48,
+          "digital_mm2": 0.0,
+          "elementwise_energy_pj": 0.0,
+          "elementwise_latency_ns": 0.0,
+          "ffn_energy_pj": 16796129229.867107,
+          "ffn_latency_ns": 9309466.568924807,
+          "ffn_mm2": 0.0,
+          "kv_cache_energy_pj": 0.0,
+          "kv_cache_latency_ns": 0.0,
+          "pv_energy_pj": 253144593963.41754,
+          "pv_latency_ns": 36941944.98961101,
+          "qk_energy_pj": 253144593963.41754,
+          "qk_latency_ns": 36941944.98961101,
+          "qkv_energy_pj": 6298548461.200165,
+          "qkv_latency_ns": 0.0,
+          "qkv_mm2": 0.0,
+          "softmax_energy_pj": 344349002.9568,
+          "softmax_latency_ns": 103081.04069567964,
+          "wo_energy_pj": 2099516153.7333884,
+          "wo_latency_ns": 4654733.2844624035,
+          "wo_mm2": 0.0
+        }
+      },
+      "dataflow": "sequence_blocked",
+      "metrics": {
+        "effective_tops_2op_per_mac": 3.775368882411435,
+        "effective_tops_per_w_2op_per_mac": 0.5770058454402887,
+        "energy_pj_per_sequence": 580770740941.616,
+        "latency_ns_per_sequence": 88761687.35330491,
+        "sequences_per_joule": 1.7218498273151273,
+        "sequences_per_s": 11.266122015229653
+      },
+      "notes": [
+        "Encoder path charges full-sequence linear layers and LxL self-attention; decoder KV-cache traffic is not modeled.",
+        "Sequence-blocked latency overlaps QKV projection for the next block with attention for the current block; it is an X-Former-style approximation, not an author simulator reproduction."
+      ],
+      "sequence_block": 64,
+      "sequence_length": 512,
+      "workload": {
+        "attention_pv_macs": 6442450944.0,
+        "attention_qk_macs": 6442450944.0,
+        "attention_softmax_ops": 100663296.0,
+        "linear_macs": 154618822656.0,
+        "model": "bert-large-xformer-workload",
+        "sequence_block": 64,
+        "sequence_length": 512,
+        "total_macs": 167503724544.0,
+        "total_ops_2op_per_mac_plus_softmax": 335108112384.0
+      }
+    }
+  ],
+  "resolved_library": {
+    "adc_draft": {
+      "area_mm2_per_unit": 0.0003199735544458971,
+      "bits": 6,
+      "energy_pj_per_conversion": 0.565223149070823,
+      "latency_ns_per_conversion": 0.7154358680188502
+    },
+    "adc_residual": {
+      "area_mm2_per_unit": 0.0003199735544458971,
+      "bits": 6,
+      "energy_pj_per_conversion": 0.565223149070823,
+      "latency_ns_per_conversion": 0.7154358680188502
+    },
+    "analog_periphery": {
+      "input_registers": {
+        "area_mm2_per_unit": 2.5390625e-06,
+        "energy_pj_per_op": 0.000396728515625,
+        "latency_ns_per_op": 0.0
+      },
+      "io_buffers": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      },
+      "mux": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      },
+      "output_registers": {
+        "area_mm2_per_unit": 5.0390625e-06,
+        "energy_pj_per_op": 0.0008087158203125,
+        "latency_ns_per_op": 0.0
+      },
+      "snh": {
+        "area_mm2_per_unit": 1.171875e-07,
+        "energy_pj_per_op": 1.8310546875000002e-08,
+        "latency_ns_per_op": 0.0
+      },
+      "subarray_switches": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      },
+      "tia": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      },
+      "write_drivers": {
+        "area_mm2_per_unit": 0.0,
+        "energy_pj_per_op": 0.0,
+        "latency_ns_per_op": 0.0
+      }
+    },
+    "dac": {
+      "area_mm2_per_unit": 6.103515625e-07,
+      "bits": 1,
+      "energy_pj_per_conversion": 0.0908538818359375,
+      "latency_ns_per_conversion": 2.5
+    },
+    "digital": {
+      "attention": {
+        "energy_pj_per_mac": 5.9854,
+        "latency_ns_per_mac": 2.08
+      },
+      "digital_overhead_area_mm2_per_layer": 0.022741,
+      "elementwise": {
+        "energy_pj_per_mac": 3.6208,
+        "latency_ns_per_mac": 2.05
+      },
+      "features": null,
+      "kv_cache": {
+        "energy_pj_per_mac": 10.2172,
+        "latency_ns_per_mac": 2.13
+      },
+      "softmax": {
+        "energy_pj_per_mac": 3.4208,
+        "latency_ns_per_mac": 2.08
+      }
+    },
+    "digital_feature_mapping": {
+      "attention_pv": "mapped:digital.attention",
+      "attention_qk": "mapped:digital.attention",
+      "attention_softmax": "mapped:digital.softmax",
+      "ffn_activation": "mapped:digital.elementwise",
+      "ffn_gate_multiply": "mapped:digital.elementwise",
+      "kv_cache_update": "mapped:digital.kv_cache"
+    },
+    "leakage_power": {
+      "adc_draft_nw": 32.20902527793195,
+      "adc_residual_nw": 32.20902527793195,
+      "arrays_nw": 91.12174474446854,
+      "attention_engine_nw": 62.789,
+      "buffers_add_nw": 8.687,
+      "control_nw": 32.677099999999996,
+      "dac_nw": 251.4134112694286,
+      "elementwise_unit_nw": 48.6942,
+      "fabric_nw": 143.5084,
+      "hbm_nw": 242635600.0,
+      "input_registers_nw": 0.0,
+      "io_buffers_nw": 0.0,
+      "kv_cache_nw": 109.9762,
+      "mux_nw": 7.486772072025123,
+      "output_registers_nw": 0.0,
+      "snh_nw": 3.915587264949687,
+      "softmax_unit_nw": 40.4176,
+      "sram_nw": 0.0,
+      "subarray_switches_nw": 0.0,
+      "tia_nw": 3.915587264949687,
+      "write_drivers_nw": 0.0
+    },
+    "memory": {
+      "attention_cim_sram": {
+        "area_mm2": 18.5478,
+        "capacity_bytes": 2097152,
+        "read_bandwidth_GBps": 22.09227667815005,
+        "read_energy_pj_per_byte": 16.65390625,
+        "read_latency_ns": 3.80895,
+        "write_bandwidth_GBps": 22.09227667815005,
+        "write_energy_pj_per_byte": 18.19015625,
+        "write_latency_ns": 3.80895
+      },
+      "fabric": {
+        "area_mm2": 0.01464,
+        "capacity_bytes": null,
+        "read_bandwidth_GBps": 16.0,
+        "read_energy_pj_per_byte": 0.08246875,
+        "read_latency_ns": 2.0,
+        "write_bandwidth_GBps": 16.0,
+        "write_energy_pj_per_byte": 0.08246875,
+        "write_latency_ns": 2.0
+      },
+      "hbm": {
+        "area_mm2": 5916.6,
+        "capacity_bytes": null,
+        "read_bandwidth_GBps": 256.0,
+        "read_energy_pj_per_byte": 28.571428571428573,
+        "read_latency_ns": 29.634600163,
+        "write_bandwidth_GBps": 256.0,
+        "write_energy_pj_per_byte": 28.571428571428573,
+        "write_latency_ns": 29.634600163
+      },
+      "sram": {
+        "area_mm2": 18.5478,
+        "capacity_bytes": 2097152,
+        "read_bandwidth_GBps": 22.09227667815005,
+        "read_energy_pj_per_byte": 16.65390625,
+        "read_latency_ns": 3.80895,
+        "write_bandwidth_GBps": 22.09227667815005,
+        "write_energy_pj_per_byte": 18.19015625,
+        "write_latency_ns": 3.80895
+      }
+    },
+    "name": "song_analog_sramcim_2025_v1",
+    "soc": {
+      "attention_cim_mac_area_mm2_per_unit": 0.00428,
+      "attention_cim_storage_bits_per_element": null,
+      "buffers_add": {
+        "area_mm2_per_unit": 0.000779,
+        "draft": {
+          "area_mm2_per_unit": null,
+          "energy_pj_per_op": null,
+          "latency_ns_per_op": 0.1
+        },
+        "energy_pj_per_op": 0.709,
+        "latency_ns_per_op": 0.5,
+        "verify": {
+          "area_mm2_per_unit": null,
+          "energy_pj_per_op": null,
+          "latency_ns_per_op": 0.5
+        }
+      },
+      "control": {
+        "energy_pj_per_burst": 0.7604,
+        "energy_pj_per_token": 0.1178,
+        "latency_ns_per_burst": 1.85,
+        "latency_ns_per_token": 1.96
+      },
+      "draft_activation_bits": null,
+      "verify_activation_bits": null,
+      "verify_setup": {
+        "energy_pj_per_burst": 0.1724,
+        "latency_ns_per_burst": 1.99
+      }
+    }
+  }
+}

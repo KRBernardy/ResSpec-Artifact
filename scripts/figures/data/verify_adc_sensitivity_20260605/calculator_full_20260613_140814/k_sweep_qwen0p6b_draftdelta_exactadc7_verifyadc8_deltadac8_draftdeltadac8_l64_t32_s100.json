@@ -1,0 +1,364 @@
+{
+  "best_by_prompt_length": [
+    {
+      "best_throughput": {
+        "baseline": {
+          "energy_pj_per_token": 235140472.77883813,
+          "latency_ns_per_token": 39840.170173035614,
+          "throughput_tokens_per_s": 25100.294392738662,
+          "tokens_per_joule": 4252.777023802925
+        },
+        "expected_accepted_tokens": 1.5069252077562327,
+        "expected_committed_tokens": 2.5069252077562325,
+        "histogram_source": "measured",
+        "k": 2,
+        "l_prompt": 64,
+        "speculative": {
+          "energy_pj_per_token": 284020338.5498905,
+          "latency_ns_per_token": 23907.08938806202,
+          "throughput_tokens_per_s": 41828.59668811666,
+          "tokens_per_joule": 3520.8746144929396
+        },
+        "synthetic_histogram": {
+          "0": 0.20498614958448755,
+          "1": 0.08310249307479224,
+          "2": 0.7119113573407202
+        },
+        "throughput_speedup_vs_baseline": 1.6664584101538418,
+        "tokens_per_joule_speedup_vs_baseline": 0.8279001214468793
+      },
+      "best_tokens_per_joule": {
+        "baseline": {
+          "energy_pj_per_token": 235140472.77883813,
+          "latency_ns_per_token": 39840.170173035614,
+          "throughput_tokens_per_s": 25100.294392738662,
+          "tokens_per_joule": 4252.777023802925
+        },
+        "expected_accepted_tokens": 0.8146374829001368,
+        "expected_committed_tokens": 1.8146374829001368,
+        "histogram_source": "measured",
+        "k": 1,
+        "l_prompt": 64,
+        "speculative": {
+          "energy_pj_per_token": 259897021.8622637,
+          "latency_ns_per_token": 25213.488143233946,
+          "throughput_tokens_per_s": 39661.31121244129,
+          "tokens_per_joule": 3847.677794976677
+        },
+        "synthetic_histogram": {
+          "0": 0.1853625170998632,
+          "1": 0.8146374829001368
+        },
+        "throughput_speedup_vs_baseline": 1.5801133879893865,
+        "tokens_per_joule_speedup_vs_baseline": 0.9047447758114533
+      },
+      "l_prompt": 64
+    }
+  ],
+  "generated_at": "2026-06-13T06:27:48.816021+00:00",
+  "paths": {
+    "hardware": "examples/hardware_hyflexpim_song_2025.yaml",
+    "model": "historical/selfspec-calculator/examples/model_qwen3_0p6b.yaml",
+    "stats": "historical/selfspec-calculator/inputs/verify_adc_sensitivity_20260605_full_20260613_140814/k_sweep_qwen0p6b_draftdelta_exactadc7_verifyadc8_deltadac8_draftdeltadac8_l64_t32_s100.json"
+  },
+  "points": [
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 0.8146374829001368,
+      "expected_committed_tokens": 1.8146374829001368,
+      "histogram_source": "measured",
+      "k": 1,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 259897021.8622637,
+        "latency_ns_per_token": 25213.488143233946,
+        "throughput_tokens_per_s": 39661.31121244129,
+        "tokens_per_joule": 3847.677794976677
+      },
+      "synthetic_histogram": {
+        "0": 0.1853625170998632,
+        "1": 0.8146374829001368
+      },
+      "throughput_speedup_vs_baseline": 1.5801133879893865,
+      "tokens_per_joule_speedup_vs_baseline": 0.9047447758114533
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 1.5069252077562327,
+      "expected_committed_tokens": 2.5069252077562325,
+      "histogram_source": "measured",
+      "k": 2,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 284020338.5498905,
+        "latency_ns_per_token": 23907.08938806202,
+        "throughput_tokens_per_s": 41828.59668811666,
+        "tokens_per_joule": 3520.8746144929396
+      },
+      "synthetic_histogram": {
+        "0": 0.20498614958448755,
+        "1": 0.08310249307479224,
+        "2": 0.7119113573407202
+      },
+      "throughput_speedup_vs_baseline": 1.6664584101538418,
+      "tokens_per_joule_speedup_vs_baseline": 0.8279001214468793
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 2.034870641169854,
+      "expected_committed_tokens": 3.034870641169854,
+      "histogram_source": "measured",
+      "k": 3,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 314023571.46623987,
+        "latency_ns_per_token": 24500.94001792964,
+        "throughput_tokens_per_s": 40814.76054666499,
+        "tokens_per_joule": 3184.474322519156
+      },
+      "synthetic_histogram": {
+        "0": 0.22272215973003376,
+        "1": 0.1046119235095613,
+        "2": 0.08773903262092239,
+        "3": 0.5849268841394826
+      },
+      "throughput_speedup_vs_baseline": 1.6260670057508335,
+      "tokens_per_joule_speedup_vs_baseline": 0.7487987977492246
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 2.4968866749688665,
+      "expected_committed_tokens": 3.4968866749688665,
+      "histogram_source": "measured",
+      "k": 4,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 341567065.3572368,
+        "latency_ns_per_token": 25506.82663953817,
+        "throughput_tokens_per_s": 39205.190599833324,
+        "tokens_per_joule": 2927.6827347335843
+      },
+      "synthetic_histogram": {
+        "0": 0.23412204234122042,
+        "1": 0.11706102117061021,
+        "2": 0.08094645080946451,
+        "3": 0.053549190535491904,
+        "4": 0.5143212951432129
+      },
+      "throughput_speedup_vs_baseline": 1.561941465163656,
+      "tokens_per_joule_speedup_vs_baseline": 0.6884167023916967
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 2.87568306010929,
+      "expected_committed_tokens": 3.87568306010929,
+      "histogram_source": "measured",
+      "k": 5,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 370234198.70958924,
+        "latency_ns_per_token": 26900.42548173722,
+        "throughput_tokens_per_s": 37174.13320019429,
+        "tokens_per_joule": 2700.9930565177137
+      },
+      "synthetic_histogram": {
+        "0": 0.25546448087431695,
+        "1": 0.1133879781420765,
+        "2": 0.09153005464480875,
+        "3": 0.04644808743169399,
+        "4": 0.025956284153005466,
+        "5": 0.4672131147540984
+      },
+      "throughput_speedup_vs_baseline": 1.4810237927308334,
+      "tokens_per_joule_speedup_vs_baseline": 0.6351127842819343
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 3.1436950146627565,
+      "expected_committed_tokens": 4.1436950146627565,
+      "histogram_source": "measured",
+      "k": 6,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 403789381.89132375,
+        "latency_ns_per_token": 28749.894189010938,
+        "throughput_tokens_per_s": 34782.73670941821,
+        "tokens_per_joule": 2476.5386234676694
+      },
+      "synthetic_histogram": {
+        "0": 0.27419354838709675,
+        "1": 0.11436950146627566,
+        "2": 0.10263929618768329,
+        "3": 0.054252199413489736,
+        "4": 0.024926686217008796,
+        "5": 0.016129032258064516,
+        "6": 0.41348973607038125
+      },
+      "throughput_speedup_vs_baseline": 1.3857501495871145,
+      "tokens_per_joule_speedup_vs_baseline": 0.5823344627772408
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 3.364329268292683,
+      "expected_committed_tokens": 4.364329268292683,
+      "histogram_source": "measured",
+      "k": 7,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 437500417.42931515,
+        "latency_ns_per_token": 30723.735478795705,
+        "throughput_tokens_per_s": 32548.12555882601,
+        "tokens_per_joule": 2285.712104861169
+      },
+      "synthetic_histogram": {
+        "0": 0.2926829268292683,
+        "1": 0.11585365853658537,
+        "2": 0.10518292682926829,
+        "3": 0.05945121951219512,
+        "4": 0.022865853658536585,
+        "5": 0.018292682926829267,
+        "6": 0.022865853658536585,
+        "7": 0.3628048780487805
+      },
+      "throughput_speedup_vs_baseline": 1.2967228610769583,
+      "tokens_per_joule_speedup_vs_baseline": 0.5374634249733685
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 3.702702702702703,
+      "expected_committed_tokens": 4.7027027027027035,
+      "histogram_source": "measured",
+      "k": 8,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 456727966.71138656,
+        "latency_ns_per_token": 31968.027255799258,
+        "throughput_tokens_per_s": 31281.254610998618,
+        "tokens_per_joule": 2189.4871189964056
+      },
+      "synthetic_histogram": {
+        "0": 0.2972972972972973,
+        "1": 0.11605723370429252,
+        "2": 0.0985691573926868,
+        "3": 0.06359300476947535,
+        "4": 0.01589825119236884,
+        "5": 0.025437201907790145,
+        "6": 0.025437201907790145,
+        "7": 0.006359300476947536,
+        "8": 0.35135135135135137
+      },
+      "throughput_speedup_vs_baseline": 1.24625050692824,
+      "tokens_per_joule_speedup_vs_baseline": 0.514837036303991
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 3.814935064935065,
+      "expected_committed_tokens": 4.8149350649350655,
+      "histogram_source": "measured",
+      "k": 9,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 493852754.1199304,
+        "latency_ns_per_token": 34313.00749540229,
+        "throughput_tokens_per_s": 29143.466952991315,
+        "tokens_per_joule": 2024.895055575925
+      },
+      "synthetic_histogram": {
+        "0": 0.30194805194805197,
+        "1": 0.12987012987012986,
+        "2": 0.12012987012987013,
+        "3": 0.05519480519480519,
+        "4": 0.021103896103896104,
+        "5": 0.016233766233766232,
+        "6": 0.021103896103896104,
+        "7": 0.008116883116883116,
+        "8": 0.006493506493506494,
+        "9": 0.3198051948051948
+      },
+      "throughput_speedup_vs_baseline": 1.1610806828394138,
+      "tokens_per_joule_speedup_vs_baseline": 0.47613478069565474
+    },
+    {
+      "baseline": {
+        "energy_pj_per_token": 235140472.77883813,
+        "latency_ns_per_token": 39840.170173035614,
+        "throughput_tokens_per_s": 25100.294392738662,
+        "tokens_per_joule": 4252.777023802925
+      },
+      "expected_accepted_tokens": 4.032040472175379,
+      "expected_committed_tokens": 5.032040472175379,
+      "histogram_source": "measured",
+      "k": 10,
+      "l_prompt": 64,
+      "speculative": {
+        "energy_pj_per_token": 518564888.2481733,
+        "latency_ns_per_token": 36024.957318817615,
+        "throughput_tokens_per_s": 27758.53392830116,
+        "tokens_per_joule": 1928.3989769886289
+      },
+      "synthetic_histogram": {
+        "0": 0.31703204047217537,
+        "1": 0.13490725126475547,
+        "10": 0.30354131534569984,
+        "2": 0.09443507588532883,
+        "3": 0.05902192242833052,
+        "4": 0.025295109612141653,
+        "5": 0.023608768971332208,
+        "6": 0.02866779089376054,
+        "7": 0.006745362563237774,
+        "8": 0.003372681281618887,
+        "9": 0.003372681281618887
+      },
+      "throughput_speedup_vs_baseline": 1.105904715457501,
+      "tokens_per_joule_speedup_vs_baseline": 0.453444647155334
+    }
+  ],
+  "prompt_lengths": [
+    64
+  ]
+}

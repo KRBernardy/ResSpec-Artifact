@@ -1,0 +1,2 @@
+workload_type,dataflow,sequence_length,context_length,decode_tokens,latency_ms,latency_ms_per_token,sequences_per_s,tokens_per_s,effective_tops_2op_per_mac,total_ops_2op_per_mac_plus_softmax,timing_model,stage_latencies_ms
+decoder,traditional,,48,32,1.75484871816821,0.05483902244275656,,18235.19011564885,35.64090957383874,62544404480.0,stage_level,"{""kv_load"": 0.033292287999999996, ""kv_write"": 0.0005242879999999999, ""projection"": 1.5919209876543212, ""pv"": 0.06346141493055556, ""qk"": 0.06346141493055556, ""softmax"": 0.002188324652777778}"

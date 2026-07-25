@@ -1,0 +1,86 @@
+{
+  "aggregation": {
+    "num_samples_per_prompt": 1,
+    "processed_prompts": 84,
+    "skipped_short_prompts": 16,
+    "total_prompts_loaded": 100,
+    "truncated_prompts": 82
+  },
+  "created_at": "2026-03-23T06:10:08.832049Z",
+  "dataset": {
+    "format": ".txt",
+    "limit": 100,
+    "prompt_field": "prompt",
+    "prompts_path": "out/wikitext103_test_prompts_300.txt",
+    "shuffle": false
+  },
+  "env": {
+    "platform": "Linux-5.15.0-171-generic-x86_64-with-glibc2.35",
+    "python": "3.12.7"
+  },
+  "generation": {
+    "bos_included": true,
+    "max_new_tokens": 32,
+    "num_samples_per_prompt": 1,
+    "prompt_length": 64,
+    "prompt_length_policy": "truncate_or_skip_short",
+    "speculate_k": 5,
+    "temperature": 0.0,
+    "top_k": 200
+  },
+  "git": {
+    "commit": "9d93b84addd49c097e34af9a58771894b23efbed",
+    "dirty": true
+  },
+  "knobs": {
+    "attention_backend": "flex",
+    "device": "cuda:0",
+    "draft_adc_bits": 6,
+    "draft_dequantize_int8": false,
+    "draft_device": "cuda:0",
+    "draft_fake_act_quant_int8": false,
+    "draft_noise_level_stds": null,
+    "draft_noise_levels": null,
+    "draft_noise_seed": 1234,
+    "draft_noise_std": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "draft_post_matmul_quant_bits": 0,
+    "int8_act_quant": false,
+    "post_matmul_quant_bits": 0,
+    "read_noise_std": 0.0,
+    "verify_adc_bits": 12
+  },
+  "model": {
+    "checkpoint_path": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+    "draft_checkpoint_path": "checkpoints/Qwen/Qwen3-1.7B/model_wikitext_noise_ft_rel10_write_cons_step400.pth",
+    "tokenizer_path": "checkpoints/Qwen/Qwen3-1.7B/tokenizer.json"
+  },
+  "paths": {
+    "out_dir": "out/corrected_qwen3_1p7b_oldtuned_targetself_adc6_s100_flex_cuda1",
+    "prompts": "out/wikitext103_test_prompts_300.txt",
+    "stats": "out/corrected_qwen3_1p7b_oldtuned_targetself_adc6_s100_flex_cuda1/stats_Lprompt_64.json",
+    "stats_meta": "out/corrected_qwen3_1p7b_oldtuned_targetself_adc6_s100_flex_cuda1/stats_meta_Lprompt_64.json"
+  },
+  "run_id": "corrected_qwen3_1p7b_oldtuned_targetself_adc6_s100_flex_cuda1",
+  "seeds": {
+    "base_seed": 1234,
+    "scheme": "seed = base_seed + prompt_idx * num_samples + sample_idx"
+  },
+  "stats": {
+    "acceptance_probs": [
+      0.05471698113207547,
+      0.03773584905660377,
+      0.024528301886792454,
+      0.022641509433962263,
+      0.03018867924528302,
+      0.8301886792452831
+    ],
+    "counts_kind": "counts",
+    "k": 5,
+    "mean_accepted": 4.426415094339623,
+    "total_bursts": 530.0
+  }
+}

@@ -1,0 +1,35 @@
+# Conventional bit-sliced ReRAM + SRAM-CIM attention baseline.
+#
+# This variant uses the precision contract typical of bit-plane ReRAM CIM:
+# 1-bit input DAC slicing, low-resolution ADC per analog readout, and digital
+# shift/add accumulation. It is a matched-workload calculator approximation,
+# not an author simulator.
+
+reuse_policy: reread
+library: science_adi9405_v1_neurosim
+
+soc:
+  schedule: serialized
+  attention_cim_units: 32
+  attention_cim_mac_lanes_per_unit: 1
+  softmax_units: 1
+  elementwise_units: 1
+  attention_kv_bits: 16
+  verify_activation_bits: 12
+  attention_cim_storage_bits_per_element: 16
+
+memory:
+  kv_cache:
+    max_context_tokens: 8192
+    hbm:
+      value_bytes_per_elem: 1
+      scale_bytes: 2
+      scales_per_token_per_head: 2
+
+analog:
+  xbar_size: 128
+  num_columns_per_adc: 128
+  dac_bits: 1
+  adc:
+    draft_bits: 6
+    residual_bits: 6

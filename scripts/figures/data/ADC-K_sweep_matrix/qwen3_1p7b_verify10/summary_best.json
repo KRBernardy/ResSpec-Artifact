@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "acceptance_rate": 0.9352727272727274,
+      "adc_bits": "6/10",
+      "final_ppa": "lat=3993.47us/tok; thr=250.41 tok/s; tok/J=442.16; area=2701.97mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_approxadc6_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_approxadc6_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.9346715328467153,
+      "adc_bits": "7/10",
+      "final_ppa": "lat=4090.63us/tok; thr=244.46 tok/s; tok/J=435.94; area=2900.24mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_approxadc7_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_approxadc7_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.924187725631769,
+      "adc_bits": "8/10",
+      "final_ppa": "lat=4323.84us/tok; thr=231.28 tok/s; tok/J=420.19; area=3125.93mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_approxadc8_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_approxadc8_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.6922054915854738,
+      "adc_bits": "4/10",
+      "final_ppa": "lat=7206.93us/tok; thr=138.76 tok/s; tok/J=328.25; area=2592.02mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json",
+      "k": 2,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc4_verify12_draftdac8_k1to10_s100.json"
+    },
+    {
+      "acceptance_rate": 0.7517964071856287,
+      "adc_bits": "5/10",
+      "final_ppa": "lat=4795.78us/tok; thr=208.52 tok/s; tok/J=366.41; area=2635.41mm^2",
+      "input_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json",
+      "k": 10,
+      "model": "Qwen3-1.7B",
+      "output_file": "k_sweep_qwen3_1p7b_draftdelta_exactadc5_verify12_draftdac8_k1to10_s100.json"
+    }
+  ]
+}
